@@ -1,0 +1,26 @@
+Job title: Junior Data Analyst
+(Fictional job description, for testing only)
+
+About the role
+Example Retail is looking for a junior data analyst to support its operations team in Hyderabad.
+
+Responsibilities:
+- Write SQL queries to extract and check sales and stock data
+- Build and maintain Power BI dashboards for store managers
+- Document data definitions and report logic
+- Present weekly findings to stakeholders
+
+Requirements:
+- 0 to 2 years of experience in data analysis
+- Strong SQL and MS Excel skills
+- Experience with Power BI or Tableau
+- Working knowledge of statistics
+- Good communication skills
+
+Nice to have:
+- Python with Pandas
+- Exposure to ETL or data warehousing
+- AWS
+
+Education:
+- Bachelor's degree in computer science, statistics or a related field

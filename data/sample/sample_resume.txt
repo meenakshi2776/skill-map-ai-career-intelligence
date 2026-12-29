@@ -1,0 +1,30 @@
+ASHA VERMA (fictional sample resume, for testing only)
+Hyderabad, India
+
+OBJECTIVE
+Final-year computer science student looking for a data analyst or junior data science role.
+
+TECHNICAL SKILLS
+Languages: Python, SQL, C
+Libraries: Pandas, NumPy, Scikit-learn, Matplotlib
+Tools: MS Excel, Tableau, Git, Jupyter
+Databases: MySQL
+
+PROJECTS
+Bus delay study: Cleaned 48,000 public transport records with Pandas and built a Tableau dashboard of delays by route.
+House price model: Trained regression models in scikit-learn and compared them with a median baseline using cross validation.
+Library database: Designed a MySQL schema for a college library and wrote SQL queries for overdue reports.
+
+EXPERIENCE
+Data intern, Example Retail Pvt Ltd, May 2026 to July 2026
+Prepared weekly sales reports in Excel and wrote SQL queries to check stock data.
+Presented findings to the store team.
+
+EDUCATION
+B.Tech in Computer Science, Example Institute of Technology, 2023 to 2027, CGPA 8.1
+
+CERTIFICATIONS
+Introduction to SQL, online course certificate, 2025
+
+STRENGTHS
+Problem solving, teamwork, communication skills
