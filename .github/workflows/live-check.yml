@@ -1,0 +1,29 @@
+name: Live check
+
+# Opens the deployed app in Chromium and walks through every page. Run it by hand after a deployment.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/check_live.py, .github/workflows/live-check.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install playwright pymupdf==2.3
+      - run: playwright install --with-deps chromium
+      - run: python scripts/check_live.py https://skillmap-ai-czu4.onrender.com --screenshots live
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-screenshots
+          path: live
