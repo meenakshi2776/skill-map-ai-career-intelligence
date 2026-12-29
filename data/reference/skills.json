@@ -1,0 +1,4685 @@
+[
+ {
+  "name": "Python",
+  "category": "Programming",
+  "aliases": [
+   "python",
+   "python3",
+   "python 2.7",
+   "core python"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Python"
+  ],
+  "stage": 1,
+  "resource": "The Python Tutorial",
+  "url": "https://docs.python.org/3/tutorial/",
+  "why": "General-purpose language used for scripting, back ends, data work and machine learning.",
+  "project": "Write a command-line tool that cleans a messy CSV, reports the problems it found and has unit tests."
+ },
+ {
+  "name": "Java",
+  "category": "Programming",
+  "aliases": [
+   "java",
+   "core java",
+   "java 8",
+   "java8",
+   "java se",
+   "j2se"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Oracle Java"
+  ],
+  "stage": 1,
+  "resource": "Dev.java Learn",
+  "url": "https://dev.java/learn/",
+  "why": "Statically typed language behind a large share of enterprise back ends and older Android apps.",
+  "project": "Build a library-loan system with classes, collections, exceptions and JUnit tests."
+ },
+ {
+  "name": "C",
+  "category": "Programming",
+  "aliases": [],
+  "exact_aliases": [
+   "C"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "C"
+  ],
+  "stage": 2,
+  "resource": "C reference",
+  "url": "https://en.cppreference.com/w/c",
+  "why": "Low-level language used where memory and hardware control matter.",
+  "project": "Implement a dynamic array and a hash map, then check both for memory leaks."
+ },
+ {
+  "name": "C++",
+  "category": "Programming",
+  "aliases": [
+   "c++",
+   "cpp",
+   "c++11",
+   "c++14"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [
+   "C"
+  ],
+  "onet": [
+   "C++"
+  ],
+  "stage": 2,
+  "resource": "C++ reference",
+  "url": "https://en.cppreference.com/w/",
+  "why": "Used for performance-critical software such as engines, trading systems and embedded devices.",
+  "project": "Write a small matrix library and compare its speed with a naive version."
+ },
+ {
+  "name": "C#",
+  "category": "Programming",
+  "aliases": [
+   "c#",
+   "c sharp"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "C#"
+  ],
+  "stage": 1,
+  "resource": "C# documentation",
+  "url": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+  "why": "Main language of the .NET platform for web, desktop and game development.",
+  "project": "Build a console expense tracker that saves to a file, then expose it as an API."
+ },
+ {
+  "name": "JavaScript",
+  "category": "Programming",
+  "aliases": [
+   "javascript",
+   "java script",
+   "ecmascript",
+   "es6",
+   "js"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "JavaScript",
+   "JavaScript framework software"
+  ],
+  "stage": 1,
+  "resource": "MDN JavaScript Guide",
+  "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+  "why": "The language browsers run, also used on servers through Node.js.",
+  "project": "Build a filterable job-listing table with plain JavaScript and no framework."
+ },
+ {
+  "name": "TypeScript",
+  "category": "Programming",
+  "aliases": [
+   "typescript"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "JavaScript"
+  ],
+  "implies": [
+   "JavaScript"
+  ],
+  "onet": [
+   "TypeScript"
+  ],
+  "stage": 2,
+  "resource": "TypeScript Handbook",
+  "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+  "why": "Adds static types to JavaScript, which catches mistakes in larger codebases.",
+  "project": "Convert one of your JavaScript projects to strict TypeScript and note the bugs it exposes."
+ },
+ {
+  "name": "R",
+  "category": "Programming",
+  "aliases": [
+   "r programming",
+   "r language",
+   "rstudio",
+   "r studio",
+   "tidyverse",
+   "ggplot2"
+  ],
+  "exact_aliases": [
+   "R"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "R"
+  ],
+  "stage": 2,
+  "resource": "R for Data Science",
+  "url": "https://r4ds.hadley.nz/",
+  "why": "Statistical language with strong modelling and plotting libraries.",
+  "project": "Analyse a public health dataset and publish the write-up as an R Markdown report."
+ },
+ {
+  "name": "Go",
+  "category": "Programming",
+  "aliases": [
+   "golang"
+  ],
+  "exact_aliases": [
+   "Go"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Go"
+  ],
+  "stage": 2,
+  "resource": "A Tour of Go",
+  "url": "https://go.dev/tour/",
+  "why": "Compiled language popular for network services and cloud tooling.",
+  "project": "Write a concurrent link checker with a time limit per request."
+ },
+ {
+  "name": "PHP",
+  "category": "Programming",
+  "aliases": [
+   "php",
+   "php5",
+   "php7"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "HTML"
+  ],
+  "implies": [],
+  "onet": [
+   "PHP"
+  ],
+  "stage": 1,
+  "resource": "PHP Manual",
+  "url": "https://www.php.net/manual/en/",
+  "why": "Server-side language that runs a large share of websites.",
+  "project": "Build a small blog with login, posts and prepared SQL statements."
+ },
+ {
+  "name": "Ruby",
+  "category": "Programming",
+  "aliases": [
+   "ruby"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Ruby"
+  ],
+  "stage": 2,
+  "resource": "Ruby documentation",
+  "url": "https://www.ruby-lang.org/en/documentation/",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Scala",
+  "category": "Programming",
+  "aliases": [
+   "scala"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Java"
+  ],
+  "implies": [],
+  "onet": [
+   "Scala"
+  ],
+  "stage": 3,
+  "resource": "Scala documentation",
+  "url": "https://docs.scala-lang.org/",
+  "why": "Runs on the JVM and is common in Spark data pipelines.",
+  "project": "Rewrite a small Spark job in Scala and compare it with the Python version."
+ },
+ {
+  "name": "Swift",
+  "category": "Programming",
+  "aliases": [
+   "swift programming",
+   "swiftui"
+  ],
+  "exact_aliases": [
+   "Swift"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Swift"
+  ],
+  "stage": 2,
+  "resource": "The Swift Programming Language",
+  "url": "https://docs.swift.org/swift-book/",
+  "why": "Language for iPhone, iPad and Mac apps.",
+  "project": "Build a habit tracker app that stores its data on the device."
+ },
+ {
+  "name": "Kotlin",
+  "category": "Programming",
+  "aliases": [
+   "kotlin"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Java"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "Kotlin documentation",
+  "url": "https://kotlinlang.org/docs/home.html",
+  "why": "Google's recommended language for Android apps.",
+  "project": "Build a weather app that caches the last result for offline use."
+ },
+ {
+  "name": "Objective-C",
+  "category": "Programming",
+  "aliases": [
+   "objective c",
+   "objectivec",
+   "obj c"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Perl",
+  "category": "Programming",
+  "aliases": [
+   "perl"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Perl"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Rust",
+  "category": "Programming",
+  "aliases": [
+   "rust programming",
+   "rust language"
+  ],
+  "exact_aliases": [
+   "Rust"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 3,
+  "resource": "The Rust Programming Language",
+  "url": "https://doc.rust-lang.org/book/",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "MATLAB",
+  "category": "Programming",
+  "aliases": [
+   "matlab"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "The MathWorks MATLAB"
+  ],
+  "stage": 2,
+  "resource": "MATLAB Onramp",
+  "url": "https://matlabacademy.mathworks.com/",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "VBA",
+  "category": "Programming",
+  "aliases": [
+   "vba",
+   "visual basic for applications",
+   "excel macros",
+   "vb macros"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Excel"
+  ],
+  "implies": [],
+  "onet": [
+   "Microsoft Visual Basic for Applications VBA"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Visual Basic",
+  "category": "Programming",
+  "aliases": [
+   "visual basic",
+   "vb.net",
+   "vb6",
+   "vb"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Microsoft Visual Basic"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Shell scripting",
+  "category": "Programming",
+  "aliases": [
+   "shell script",
+   "shell scripts",
+   "shell scripting",
+   "bash",
+   "unix shell",
+   "korn shell",
+   "ksh",
+   "bash scripting"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Linux"
+  ],
+  "implies": [],
+  "onet": [
+   "Bash",
+   "Shell script",
+   "UNIX Shell"
+  ],
+  "stage": 2,
+  "resource": "Bash Reference Manual",
+  "url": "https://www.gnu.org/software/bash/manual/",
+  "why": "Automates repetitive server and build tasks.",
+  "project": "Write a backup script with logging, rotation and a failure alert."
+ },
+ {
+  "name": "PowerShell",
+  "category": "Programming",
+  "aliases": [
+   "powershell",
+   "power shell"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Microsoft PowerShell"
+  ],
+  "stage": 2,
+  "resource": "PowerShell documentation",
+  "url": "https://learn.microsoft.com/en-us/powershell/",
+  "why": "Automation language for Windows servers and Azure.",
+  "project": "Script a report of inactive accounts from sample user data."
+ },
+ {
+  "name": "COBOL",
+  "category": "Programming",
+  "aliases": [
+   "cobol"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Data structures and algorithms",
+  "category": "Programming",
+  "aliases": [
+   "data structures",
+   "algorithms",
+   "data structure",
+   "algorithm design",
+   "dsa"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "Open Data Structures",
+  "url": "https://opendatastructures.org/",
+  "why": "Underpins efficient code and many technical interviews.",
+  "project": "Implement a graph search and use it to solve a route-finding problem."
+ },
+ {
+  "name": "Object-oriented programming",
+  "category": "Programming",
+  "aliases": [
+   "object oriented programming",
+   "oop",
+   "oops",
+   "object oriented design",
+   "object oriented",
+   "ooad",
+   "oops concepts"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "Organises larger programs into reusable, testable parts.",
+  "project": "Refactor a procedural script into classes and add unit tests."
+ },
+ {
+  "name": "Design patterns",
+  "category": "Programming",
+  "aliases": [
+   "design patterns",
+   "design pattern"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Object-oriented programming"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 3,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "SQL",
+  "category": "Data & analytics",
+  "aliases": [
+   "sql",
+   "structured query language",
+   "sql queries",
+   "ansi sql"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Structured query language SQL"
+  ],
+  "stage": 1,
+  "resource": "PostgreSQL SQL tutorial",
+  "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+  "why": "The standard way to query business data, asked for in analyst, data and back-end roles alike.",
+  "project": "Load a public dataset into a database and answer ten business questions using joins and window functions."
+ },
+ {
+  "name": "Excel",
+  "category": "Data & analytics",
+  "aliases": [
+   "ms excel",
+   "microsoft excel",
+   "advanced excel",
+   "excel spreadsheets",
+   "pivot tables",
+   "pivot table",
+   "vlookup",
+   "excel sheets"
+  ],
+  "exact_aliases": [
+   "Excel",
+   "EXCEL"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Microsoft Excel"
+  ],
+  "stage": 1,
+  "resource": "Excel help and learning",
+  "url": "https://support.microsoft.com/en-us/excel",
+  "why": "Still the everyday analysis tool in most companies.",
+  "project": "Build a monthly sales workbook with pivot tables, lookups and a one-page summary."
+ },
+ {
+  "name": "Power BI",
+  "category": "Data & analytics",
+  "aliases": [
+   "power bi",
+   "powerbi",
+   "power query",
+   "dax"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Excel",
+   "SQL"
+  ],
+  "implies": [
+   "Business intelligence",
+   "Data visualization"
+  ],
+  "onet": [
+   "Microsoft Power BI"
+  ],
+  "stage": 2,
+  "resource": "Power BI learning",
+  "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi",
+  "why": "Turns data models into dashboards that managers use directly.",
+  "project": "Model a sales dataset as a star schema and publish a three-page report."
+ },
+ {
+  "name": "Tableau",
+  "category": "Data & analytics",
+  "aliases": [
+   "tableau",
+   "tableau desktop",
+   "tableau server"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL"
+  ],
+  "implies": [
+   "Business intelligence",
+   "Data visualization"
+  ],
+  "onet": [
+   "Tableau"
+  ],
+  "stage": 2,
+  "resource": "Tableau free training videos",
+  "url": "https://www.tableau.com/learn/training",
+  "why": "Widely used tool for interactive dashboards.",
+  "project": "Publish a Tableau Public dashboard that answers one clear question."
+ },
+ {
+  "name": "Looker",
+  "category": "Data & analytics",
+  "aliases": [
+   "looker",
+   "lookml"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL"
+  ],
+  "implies": [
+   "Business intelligence",
+   "Data visualization"
+  ],
+  "onet": [
+   "Google Looker Analytics"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Qlik",
+  "category": "Data & analytics",
+  "aliases": [
+   "qlikview",
+   "qlik view",
+   "qlik sense",
+   "qliksense",
+   "qlik"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [
+   "Business intelligence",
+   "Data visualization"
+  ],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "SSRS",
+  "category": "Data & analytics",
+  "aliases": [
+   "ssrs",
+   "sql server reporting services"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL"
+  ],
+  "implies": [],
+  "onet": [
+   "Microsoft SQL Server Reporting Services SSRS"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Crystal Reports",
+  "category": "Data & analytics",
+  "aliases": [
+   "crystal reports",
+   "crystal report"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Cognos",
+  "category": "Data & analytics",
+  "aliases": [
+   "cognos"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [
+   "Business intelligence",
+   "Data visualization"
+  ],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "MicroStrategy",
+  "category": "Data & analytics",
+  "aliases": [
+   "microstrategy"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [
+   "Business intelligence",
+   "Data visualization"
+  ],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "BusinessObjects",
+  "category": "Data & analytics",
+  "aliases": [
+   "business objects",
+   "businessobjects",
+   "sap bo",
+   "bobj"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [
+   "Business intelligence",
+   "Data visualization"
+  ],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "SAS",
+  "category": "Data & analytics",
+  "aliases": [
+   "sas programming",
+   "base sas"
+  ],
+  "exact_aliases": [
+   "SAS"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "SAS"
+  ],
+  "stage": 2,
+  "resource": "SAS documentation",
+  "url": "https://documentation.sas.com/",
+  "why": "Used for statistical work in banking, insurance and clinical research.",
+  "project": "Reproduce a published summary table from a public dataset."
+ },
+ {
+  "name": "SPSS",
+  "category": "Data & analytics",
+  "aliases": [
+   "spss"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "IBM SPSS Statistics"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Statistics",
+  "category": "Data & analytics",
+  "aliases": [
+   "statistics",
+   "statistical analysis",
+   "statistical modeling",
+   "statistical modelling",
+   "statistical methods",
+   "hypothesis testing",
+   "regression analysis",
+   "statistical techniques"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "OpenIntro Statistics",
+  "url": "https://www.openintro.org/book/os/",
+  "why": "Lets you tell a real effect from noise, the basis of analysis and modelling.",
+  "project": "Analyse a public A/B test dataset and state what the evidence does and does not show."
+ },
+ {
+  "name": "Data analysis",
+  "category": "Data & analytics",
+  "aliases": [
+   "data analysis",
+   "data analytics",
+   "analyzing data",
+   "analyse data",
+   "analyze data",
+   "data analyses",
+   "exploratory data analysis"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "Kaggle Learn: Pandas",
+  "url": "https://www.kaggle.com/learn/pandas",
+  "why": "Turns raw records into an answer someone can act on.",
+  "project": "Pick one public dataset, ask one question and write a two-page analysis with charts."
+ },
+ {
+  "name": "Data visualization",
+  "category": "Data & analytics",
+  "aliases": [
+   "data visualization",
+   "data visualisation",
+   "visualizations",
+   "data visualizations",
+   "dashboards",
+   "dashboarding",
+   "matplotlib",
+   "seaborn",
+   "d3.js",
+   "d3"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Data analysis"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "From Data to Viz",
+  "url": "https://www.data-to-viz.com/",
+  "why": "Makes findings quick to read for people who will not open the data.",
+  "project": "Redesign a cluttered public chart and explain each change."
+ },
+ {
+  "name": "Data modeling",
+  "category": "Data & analytics",
+  "aliases": [
+   "data modeling",
+   "data modelling",
+   "data model",
+   "data models",
+   "dimensional modeling",
+   "star schema",
+   "er modeling",
+   "dimensional modelling"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "Power BI star schema guidance",
+  "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+  "why": "Decides how tables relate, which controls how reliable and fast reporting is.",
+  "project": "Design a star schema for an online shop and load sample data into it."
+ },
+ {
+  "name": "Data mining",
+  "category": "Data & analytics",
+  "aliases": [
+   "data mining"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Statistics"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Data warehousing",
+  "category": "Data & analytics",
+  "aliases": [
+   "data warehouse",
+   "data warehousing",
+   "data warehouses",
+   "dwh",
+   "datawarehouse",
+   "edw"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "ETL",
+  "category": "Data & analytics",
+  "aliases": [
+   "etl",
+   "elt",
+   "data pipelines",
+   "data pipeline",
+   "extract transform load",
+   "data integration"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "Apache Airflow tutorials",
+  "url": "https://airflow.apache.org/docs/apache-airflow/stable/tutorial/",
+  "why": "Moves and cleans data so analysts and models can rely on it.",
+  "project": "Build a daily job that pulls a public API, validates the rows and loads them into a database."
+ },
+ {
+  "name": "Informatica",
+  "category": "Data & analytics",
+  "aliases": [
+   "informatica",
+   "informatica powercenter",
+   "powercenter"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "ETL"
+  ],
+  "implies": [
+   "ETL"
+  ],
+  "onet": [
+   "Informatica software"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "SSIS",
+  "category": "Data & analytics",
+  "aliases": [
+   "ssis",
+   "sql server integration services"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL",
+   "ETL"
+  ],
+  "implies": [
+   "ETL"
+  ],
+  "onet": [
+   "Microsoft SQL Server Integration Services SSIS"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Pandas",
+  "category": "Data & analytics",
+  "aliases": [
+   "pandas"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Python"
+  ],
+  "implies": [
+   "Python"
+  ],
+  "onet": [
+   "pandas"
+  ],
+  "stage": 2,
+  "resource": "pandas getting started",
+  "url": "https://pandas.pydata.org/docs/getting_started/",
+  "why": "Standard Python library for tabular data.",
+  "project": "Merge three related public tables and document every cleaning decision."
+ },
+ {
+  "name": "NumPy",
+  "category": "Data & analytics",
+  "aliases": [
+   "numpy"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Python"
+  ],
+  "implies": [
+   "Python"
+  ],
+  "onet": [
+   "NumPy"
+  ],
+  "stage": 2,
+  "resource": "NumPy quickstart",
+  "url": "https://numpy.org/doc/stable/user/quickstart.html",
+  "why": "Fast array maths that most Python data libraries build on.",
+  "project": "Implement linear regression with NumPy only and check it against scikit-learn."
+ },
+ {
+  "name": "Hadoop",
+  "category": "Data & analytics",
+  "aliases": [
+   "hadoop",
+   "hdfs",
+   "mapreduce",
+   "map reduce",
+   "cloudera",
+   "hortonworks"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Java",
+   "Linux"
+  ],
+  "implies": [],
+  "onet": [
+   "Apache Hadoop"
+  ],
+  "stage": 3,
+  "resource": "Apache Hadoop documentation",
+  "url": "https://hadoop.apache.org/docs/stable/",
+  "why": "Older big-data platform still running in many large companies.",
+  "project": "Run a word count and a join on a single-node cluster in Docker."
+ },
+ {
+  "name": "Spark",
+  "category": "Data & analytics",
+  "aliases": [
+   "apache spark",
+   "pyspark",
+   "spark sql",
+   "spark streaming"
+  ],
+  "exact_aliases": [
+   "Spark",
+   "SPARK"
+  ],
+  "prerequisites": [
+   "Python",
+   "SQL"
+  ],
+  "implies": [],
+  "onet": [
+   "Apache Spark"
+  ],
+  "stage": 3,
+  "resource": "Spark quick start",
+  "url": "https://spark.apache.org/docs/latest/quick-start.html",
+  "why": "Processes datasets too large for one machine.",
+  "project": "Aggregate a multi-gigabyte public dataset with PySpark and explain the execution plan."
+ },
+ {
+  "name": "Hive",
+  "category": "Data & analytics",
+  "aliases": [
+   "apache hive",
+   "hiveql"
+  ],
+  "exact_aliases": [
+   "Hive",
+   "HIVE"
+  ],
+  "prerequisites": [
+   "SQL",
+   "Hadoop"
+  ],
+  "implies": [],
+  "onet": [
+   "Apache Hive"
+  ],
+  "stage": 3,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Kafka",
+  "category": "Data & analytics",
+  "aliases": [
+   "kafka",
+   "apache kafka"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Apache Kafka"
+  ],
+  "stage": 3,
+  "resource": "Apache Kafka quickstart",
+  "url": "https://kafka.apache.org/quickstart",
+  "why": "Carries streams of events between systems.",
+  "project": "Stream simulated orders through a topic and keep a running total."
+ },
+ {
+  "name": "Airflow",
+  "category": "Data & analytics",
+  "aliases": [
+   "airflow",
+   "apache airflow"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Python",
+   "ETL"
+  ],
+  "implies": [],
+  "onet": [
+   "Apache Airflow"
+  ],
+  "stage": 3,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Snowflake",
+  "category": "Data & analytics",
+  "aliases": [
+   "snowflake"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL"
+  ],
+  "implies": [],
+  "onet": [
+   "Snowflake"
+  ],
+  "stage": 2,
+  "resource": "Snowflake quickstarts",
+  "url": "https://docs.snowflake.com/en/user-guide-getting-started",
+  "why": "Cloud data warehouse common in current analytics teams.",
+  "project": "Load a public dataset, model it in layers and track the query cost."
+ },
+ {
+  "name": "Databricks",
+  "category": "Data & analytics",
+  "aliases": [
+   "databricks"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Spark"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 3,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Google Analytics",
+  "category": "Data & analytics",
+  "aliases": [
+   "google analytics"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Google Analytics"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "A/B testing",
+  "category": "Data & analytics",
+  "aliases": [
+   "a b testing",
+   "ab testing",
+   "split testing"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Statistics"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Big data",
+  "category": "Data & analytics",
+  "aliases": [
+   "big data",
+   "bigdata"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 3,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Business intelligence",
+  "category": "Data & analytics",
+  "aliases": [
+   "business intelligence",
+   "bi tools",
+   "bi reporting",
+   "bi solutions"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Data governance",
+  "category": "Data & analytics",
+  "aliases": [
+   "data governance",
+   "data quality",
+   "master data management",
+   "mdm",
+   "master data"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Machine learning",
+  "category": "Machine learning",
+  "aliases": [
+   "machine learning",
+   "ml models",
+   "ml algorithms",
+   "predictive modeling",
+   "predictive modelling",
+   "predictive analytics",
+   "statistical learning",
+   "supervised learning"
+  ],
+  "exact_aliases": [
+   "ML"
+  ],
+  "prerequisites": [
+   "Python",
+   "Statistics"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "Google Machine Learning Crash Course",
+  "url": "https://developers.google.com/machine-learning/crash-course",
+  "why": "Builds models that learn patterns from data instead of hand-written rules.",
+  "project": "Train a model on a public tabular dataset, compare it with a simple baseline and explain its errors."
+ },
+ {
+  "name": "Deep learning",
+  "category": "Machine learning",
+  "aliases": [
+   "deep learning",
+   "neural networks",
+   "neural network",
+   "cnn",
+   "rnn",
+   "lstm",
+   "convolutional neural networks"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Machine learning"
+  ],
+  "implies": [
+   "Machine learning"
+  ],
+  "onet": [],
+  "stage": 3,
+  "resource": "Dive into Deep Learning",
+  "url": "https://d2l.ai/",
+  "why": "Handles images, audio and text where hand-made features fall short.",
+  "project": "Fine-tune an image classifier and report results per class, not only overall accuracy."
+ },
+ {
+  "name": "NLP",
+  "category": "Machine learning",
+  "aliases": [
+   "natural language processing",
+   "nlp",
+   "text mining",
+   "text analytics",
+   "computational linguistics"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Machine learning"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 3,
+  "resource": "spaCy course",
+  "url": "https://course.spacy.io/",
+  "why": "Lets software work with text such as reviews, tickets and documents.",
+  "project": "Classify support messages by topic and compare TF-IDF with an embedding model."
+ },
+ {
+  "name": "Computer vision",
+  "category": "Machine learning",
+  "aliases": [
+   "computer vision",
+   "image processing",
+   "opencv",
+   "object detection",
+   "image recognition"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Deep learning"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 3,
+  "resource": "OpenCV tutorials",
+  "url": "https://docs.opencv.org/4.x/d9/df8/tutorial_root.html",
+  "why": "Extracts information from images and video.",
+  "project": "Detect and count objects in a short video and measure the error rate."
+ },
+ {
+  "name": "Scikit-learn",
+  "category": "Machine learning",
+  "aliases": [
+   "scikit learn",
+   "sklearn",
+   "scikit"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Python",
+   "Pandas"
+  ],
+  "implies": [
+   "Machine learning",
+   "Python"
+  ],
+  "onet": [
+   "Scikit-learn"
+  ],
+  "stage": 2,
+  "resource": "scikit-learn user guide",
+  "url": "https://scikit-learn.org/stable/user_guide.html",
+  "why": "The default Python toolkit for classical machine learning.",
+  "project": "Build one pipeline with preprocessing, cross-validation and a held-out test."
+ },
+ {
+  "name": "TensorFlow",
+  "category": "Machine learning",
+  "aliases": [
+   "tensorflow",
+   "tensor flow",
+   "keras"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Machine learning",
+   "Python"
+  ],
+  "implies": [
+   "Deep learning",
+   "Machine learning"
+  ],
+  "onet": [
+   "TensorFlow"
+  ],
+  "stage": 3,
+  "resource": "TensorFlow tutorials",
+  "url": "https://www.tensorflow.org/tutorials",
+  "why": "Framework for training and serving neural networks.",
+  "project": "Train a small text or image model and export it for use in an app."
+ },
+ {
+  "name": "PyTorch",
+  "category": "Machine learning",
+  "aliases": [
+   "pytorch"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Machine learning",
+   "Python"
+  ],
+  "implies": [
+   "Deep learning",
+   "Machine learning",
+   "Python"
+  ],
+  "onet": [
+   "PyTorch"
+  ],
+  "stage": 3,
+  "resource": "PyTorch tutorials",
+  "url": "https://docs.pytorch.org/tutorials/",
+  "why": "Widely used deep learning framework in research and production.",
+  "project": "Write your own training loop, then add early stopping and checkpoints."
+ },
+ {
+  "name": "Hugging Face",
+  "category": "Machine learning",
+  "aliases": [
+   "hugging face",
+   "huggingface",
+   "transformers library"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "PyTorch",
+   "NLP"
+  ],
+  "implies": [],
+  "onet": [
+   "Hugging Face"
+  ],
+  "stage": 3,
+  "resource": "Hugging Face course",
+  "url": "https://huggingface.co/learn",
+  "why": "Hub and libraries for using pretrained language and vision models.",
+  "project": "Fine-tune a small pretrained model on a public text dataset and publish a model card."
+ },
+ {
+  "name": "Generative AI",
+  "category": "Machine learning",
+  "aliases": [
+   "generative ai",
+   "genai",
+   "gen ai",
+   "large language models",
+   "large language model",
+   "llms",
+   "llm",
+   "prompt engineering",
+   "retrieval augmented generation",
+   "langchain"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Python",
+   "NLP"
+  ],
+  "implies": [],
+  "onet": [
+   "LangChain",
+   "Vector database software"
+  ],
+  "stage": 3,
+  "resource": "Hugging Face LLM course",
+  "url": "https://huggingface.co/learn",
+  "why": "Covers building features on top of large language models.",
+  "project": "Build a question-answering tool over your own notes and measure how often its answers are supported."
+ },
+ {
+  "name": "MLOps",
+  "category": "Machine learning",
+  "aliases": [
+   "mlops",
+   "ml ops",
+   "model deployment",
+   "mlflow",
+   "kubeflow",
+   "sagemaker"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Machine learning",
+   "Docker"
+  ],
+  "implies": [],
+  "onet": [
+   "Amazon Web Services AWS SageMaker"
+  ],
+  "stage": 3,
+  "resource": "MLflow documentation",
+  "url": "https://mlflow.org/docs/latest/",
+  "why": "Keeps models versioned, deployed and monitored after training.",
+  "project": "Serve a model through an API, log its predictions and add a drift check."
+ },
+ {
+  "name": "Artificial intelligence",
+  "category": "Machine learning",
+  "aliases": [
+   "artificial intelligence"
+  ],
+  "exact_aliases": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Recommender systems",
+  "category": "Machine learning",
+  "aliases": [
+   "recommender systems",
+   "recommendation engine",
+   "recommendation systems",
+   "recommender system"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Machine learning"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 3,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Time series",
+  "category": "Machine learning",
+  "aliases": [
+   "time series",
+   "forecasting models",
+   "time series analysis"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Statistics"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 3,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "MySQL",
+  "category": "Databases",
+  "aliases": [
+   "mysql",
+   "my sql",
+   "mariadb"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL"
+  ],
+  "implies": [
+   "SQL"
+  ],
+  "onet": [
+   "MySQL"
+  ],
+  "stage": 1,
+  "resource": "MySQL tutorial",
+  "url": "https://dev.mysql.com/doc/refman/8.4/en/tutorial.html",
+  "why": "Common open-source database behind web applications.",
+  "project": "Design a normalised schema for a booking system and add indexes that speed up its slowest query."
+ },
+ {
+  "name": "PostgreSQL",
+  "category": "Databases",
+  "aliases": [
+   "postgresql",
+   "postgres",
+   "postgre"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL"
+  ],
+  "implies": [
+   "SQL"
+  ],
+  "onet": [
+   "PostgreSQL"
+  ],
+  "stage": 1,
+  "resource": "PostgreSQL tutorial",
+  "url": "https://www.postgresql.org/docs/current/tutorial.html",
+  "why": "Full-featured open-source database used by many product teams.",
+  "project": "Move a small app from SQLite to PostgreSQL and compare query plans."
+ },
+ {
+  "name": "SQL Server",
+  "category": "Databases",
+  "aliases": [
+   "sql server",
+   "ms sql",
+   "mssql",
+   "microsoft sql server",
+   "ms sql server",
+   "sqlserver"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL"
+  ],
+  "implies": [
+   "SQL"
+  ],
+  "onet": [
+   "Microsoft SQL Server"
+  ],
+  "stage": 2,
+  "resource": "SQL Server documentation",
+  "url": "https://learn.microsoft.com/en-us/sql/sql-server/",
+  "why": "Microsoft's database, usual in .NET and enterprise environments.",
+  "project": "Write stored procedures for an inventory database and test them."
+ },
+ {
+  "name": "T-SQL",
+  "category": "Databases",
+  "aliases": [
+   "t sql",
+   "tsql",
+   "transact sql"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL"
+  ],
+  "implies": [
+   "SQL"
+  ],
+  "onet": [
+   "Transact-SQL"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Oracle Database",
+  "category": "Databases",
+  "aliases": [
+   "oracle database",
+   "oracle db",
+   "oracle 11g",
+   "oracle 10g",
+   "oracle 12c",
+   "oracle dba",
+   "oracle sql",
+   "oracle 9i"
+  ],
+  "exact_aliases": [
+   "Oracle",
+   "ORACLE"
+  ],
+  "prerequisites": [
+   "SQL"
+  ],
+  "implies": [
+   "SQL"
+  ],
+  "onet": [
+   "Oracle Database"
+  ],
+  "stage": 2,
+  "resource": "Oracle Database documentation",
+  "url": "https://docs.oracle.com/en/database/",
+  "why": "Runs core systems in banking, telecom and government.",
+  "project": "Recreate a small HR schema and write reports with analytic functions."
+ },
+ {
+  "name": "PL/SQL",
+  "category": "Databases",
+  "aliases": [
+   "pl sql",
+   "plsql"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "SQL",
+   "Oracle Database"
+  ],
+  "implies": [
+   "SQL"
+  ],
+  "onet": [
+   "Oracle PL/SQL"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "MongoDB",
+  "category": "Databases",
+  "aliases": [
+   "mongodb",
+   "mongo db",
+   "mongo"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [
+   "NoSQL"
+  ],
+  "onet": [
+   "MongoDB"
+  ],
+  "stage": 2,
+  "resource": "MongoDB manual",
+  "url": "https://www.mongodb.com/docs/manual/",
+  "why": "Stores flexible JSON-like documents.",
+  "project": "Model a product catalogue as documents and justify what you embedded and what you referenced."
+ },
+ {
+  "name": "NoSQL",
+  "category": "Databases",
+  "aliases": [
+   "nosql",
+   "no sql"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "NoSQL"
+  ],
+  "stage": 2,
+  "resource": "MongoDB manual",
+  "url": "https://www.mongodb.com/docs/manual/",
+  "why": "Covers databases that trade joins for scale or flexible structure.",
+  "project": "Store the same data in a relational and a document database and compare queries."
+ },
+ {
+  "name": "Redis",
+  "category": "Databases",
+  "aliases": [
+   "redis"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Redis"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Cassandra",
+  "category": "Databases",
+  "aliases": [
+   "cassandra"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Apache Cassandra"
+  ],
+  "stage": 3,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "DB2",
+  "category": "Databases",
+  "aliases": [
+   "db2"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "IBM DB2"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Teradata",
+  "category": "Databases",
+  "aliases": [
+   "teradata"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Teradata Database"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Elasticsearch",
+  "category": "Databases",
+  "aliases": [
+   "elasticsearch",
+   "elastic search",
+   "elk",
+   "elk stack"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Elasticsearch"
+  ],
+  "stage": 3,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "DynamoDB",
+  "category": "Databases",
+  "aliases": [
+   "dynamodb"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Amazon DynamoDB"
+  ],
+  "stage": 3,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "SQLite",
+  "category": "Databases",
+  "aliases": [
+   "sqlite"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [
+   "SQL"
+  ],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Database administration",
+  "category": "Databases",
+  "aliases": [
+   "database administration",
+   "database administrator",
+   "dba",
+   "database design",
+   "database management",
+   "database structures",
+   "database schemas"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "HTML",
+  "category": "Web & APIs",
+  "aliases": [
+   "html",
+   "html5",
+   "xhtml",
+   "dhtml"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Hypertext markup language HTML"
+  ],
+  "stage": 1,
+  "resource": "MDN: Structuring content with HTML",
+  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content",
+  "why": "The structure of every web page.",
+  "project": "Mark up a multi-section article that works with a screen reader."
+ },
+ {
+  "name": "CSS",
+  "category": "Web & APIs",
+  "aliases": [
+   "css",
+   "css3",
+   "cascading style sheets"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "HTML"
+  ],
+  "implies": [],
+  "onet": [
+   "Cascading style sheets CSS"
+  ],
+  "stage": 1,
+  "resource": "MDN: CSS styling basics",
+  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics",
+  "why": "Controls layout and appearance across screen sizes.",
+  "project": "Rebuild a real page layout with grid and flexbox so it works from phone to desktop."
+ },
+ {
+  "name": "Sass",
+  "category": "Web & APIs",
+  "aliases": [
+   "sass",
+   "scss"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "CSS"
+  ],
+  "implies": [
+   "CSS"
+  ],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Bootstrap",
+  "category": "Web & APIs",
+  "aliases": [
+   "bootstrap",
+   "twitter bootstrap"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "CSS"
+  ],
+  "implies": [
+   "CSS"
+  ],
+  "onet": [
+   "Bootstrap"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "React",
+  "category": "Web & APIs",
+  "aliases": [
+   "react.js",
+   "reactjs",
+   "react js",
+   "redux",
+   "react native"
+  ],
+  "exact_aliases": [
+   "React",
+   "REACT",
+   "ReactJs"
+  ],
+  "prerequisites": [
+   "JavaScript"
+  ],
+  "implies": [
+   "JavaScript"
+  ],
+  "onet": [
+   "React"
+  ],
+  "stage": 2,
+  "resource": "React documentation",
+  "url": "https://react.dev/learn",
+  "why": "Popular library for building interfaces from components.",
+  "project": "Build a job-application tracker with filtering, forms and saved state."
+ },
+ {
+  "name": "Angular",
+  "category": "Web & APIs",
+  "aliases": [
+   "angular",
+   "angular.js",
+   "angularjs",
+   "angular js",
+   "angular 2",
+   "angular2"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "JavaScript",
+   "TypeScript"
+  ],
+  "implies": [
+   "JavaScript"
+  ],
+  "onet": [
+   "Google Angular"
+  ],
+  "stage": 2,
+  "resource": "Angular documentation",
+  "url": "https://angular.dev/overview",
+  "why": "Full front-end framework favoured in larger organisations.",
+  "project": "Build an admin screen with routing, form validation and an API service."
+ },
+ {
+  "name": "Vue.js",
+  "category": "Web & APIs",
+  "aliases": [
+   "vue.js",
+   "vuejs"
+  ],
+  "exact_aliases": [
+   "Vue"
+  ],
+  "prerequisites": [
+   "JavaScript"
+  ],
+  "implies": [
+   "JavaScript"
+  ],
+  "onet": [
+   "Vue.js"
+  ],
+  "stage": 2,
+  "resource": "Vue guide",
+  "url": "https://vuejs.org/guide/introduction.html",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "jQuery",
+  "category": "Web & APIs",
+  "aliases": [
+   "jquery"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "JavaScript"
+  ],
+  "implies": [
+   "JavaScript"
+  ],
+  "onet": [
+   "jQuery"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Backbone.js",
+  "category": "Web & APIs",
+  "aliases": [
+   "backbone.js",
+   "backbonejs"
+  ],
+  "exact_aliases": [
+   "Backbone"
+  ],
+  "prerequisites": [
+   "JavaScript"
+  ],
+  "implies": [
+   "JavaScript"
+  ],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Node.js",
+  "category": "Web & APIs",
+  "aliases": [
+   "node.js",
+   "nodejs",
+   "node js",
+   "express.js",
+   "expressjs"
+  ],
+  "exact_aliases": [
+   "Node"
+  ],
+  "prerequisites": [
+   "JavaScript"
+  ],
+  "implies": [
+   "JavaScript"
+  ],
+  "onet": [
+   "Node.js"
+  ],
+  "stage": 2,
+  "resource": "Node.js learn",
+  "url": "https://nodejs.org/en/learn",
+  "why": "Runs JavaScript on the server.",
+  "project": "Write an API with login, validation and automated tests."
+ },
+ {
+  "name": "AJAX",
+  "category": "Web & APIs",
+  "aliases": [
+   "ajax"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "JavaScript"
+  ],
+  "implies": [],
+  "onet": [
+   "AJAX"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "JSON",
+  "category": "Web & APIs",
+  "aliases": [
+   "json"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "JavaScript Object Notation JSON"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "XML",
+  "category": "Web & APIs",
+  "aliases": [
+   "xml",
+   "xslt",
+   "xsd"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Extensible markup language XML"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "REST APIs",
+  "category": "Web & APIs",
+  "aliases": [
+   "restful",
+   "rest api",
+   "rest apis",
+   "restful api",
+   "restful apis",
+   "restful web services",
+   "restful services",
+   "rest services",
+   "api development",
+   "api design",
+   "api integration",
+   "apis",
+   "web api"
+  ],
+  "exact_aliases": [
+   "API",
+   "REST"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "RESTful API"
+  ],
+  "stage": 2,
+  "resource": "MDN: HTTP overview",
+  "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+  "why": "The usual way applications exchange data.",
+  "project": "Design and document an API for a to-do service, including its error responses."
+ },
+ {
+  "name": "SOAP",
+  "category": "Web & APIs",
+  "aliases": [
+   "soap",
+   "wsdl"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Web services",
+  "category": "Web & APIs",
+  "aliases": [
+   "web services",
+   "web service",
+   "webservices"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "GraphQL",
+  "category": "Web & APIs",
+  "aliases": [
+   "graphql"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "JavaScript"
+  ],
+  "implies": [],
+  "onet": [
+   "GraphQL"
+  ],
+  "stage": 3,
+  "resource": "GraphQL learn",
+  "url": "https://graphql.org/learn/",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "FastAPI",
+  "category": "Web & APIs",
+  "aliases": [
+   "fastapi",
+   "fast api"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Python"
+  ],
+  "implies": [
+   "Python",
+   "REST APIs"
+  ],
+  "onet": [],
+  "stage": 2,
+  "resource": "FastAPI tutorial",
+  "url": "https://fastapi.tiangolo.com/tutorial/",
+  "why": "Python framework for typed, self-documenting APIs.",
+  "project": "Put a machine-learning model or dataset behind an API with input validation."
+ },
+ {
+  "name": "Django",
+  "category": "Web & APIs",
+  "aliases": [
+   "django",
+   "drf"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Python"
+  ],
+  "implies": [
+   "Python"
+  ],
+  "onet": [
+   "Django"
+  ],
+  "stage": 2,
+  "resource": "Django tutorial",
+  "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/",
+  "why": "Python framework with an admin site, database layer and login built in.",
+  "project": "Build a multi-user notes app with permissions and tests."
+ },
+ {
+  "name": "Flask",
+  "category": "Web & APIs",
+  "aliases": [
+   "flask"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Python"
+  ],
+  "implies": [
+   "Python"
+  ],
+  "onet": [],
+  "stage": 2,
+  "resource": "Flask tutorial",
+  "url": "https://flask.palletsprojects.com/en/stable/tutorial/",
+  "why": "Small Python web framework that suits services and prototypes.",
+  "project": "Build a URL shortener with a database and deploy it."
+ },
+ {
+  "name": "Spring",
+  "category": "Web & APIs",
+  "aliases": [
+   "spring framework",
+   "spring mvc",
+   "spring core"
+  ],
+  "exact_aliases": [
+   "Spring",
+   "SPRING"
+  ],
+  "prerequisites": [
+   "Java"
+  ],
+  "implies": [
+   "Java"
+  ],
+  "onet": [
+   "Spring Framework"
+  ],
+  "stage": 2,
+  "resource": "Spring guides",
+  "url": "https://spring.io/guides",
+  "why": "Standard framework for Java back ends.",
+  "project": "Build a layered REST service with a database and integration tests."
+ },
+ {
+  "name": "Spring Boot",
+  "category": "Web & APIs",
+  "aliases": [
+   "spring boot",
+   "springboot"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Java",
+   "Spring"
+  ],
+  "implies": [
+   "Spring",
+   "Java"
+  ],
+  "onet": [
+   "Spring Boot"
+  ],
+  "stage": 2,
+  "resource": "Spring Boot guide",
+  "url": "https://spring.io/guides/gs/spring-boot",
+  "why": "Removes most of the setup from Spring services.",
+  "project": "Package an order service with health checks and run it in Docker."
+ },
+ {
+  "name": "Hibernate",
+  "category": "Web & APIs",
+  "aliases": [
+   "hibernate",
+   "jpa"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Java",
+   "SQL"
+  ],
+  "implies": [
+   "Java"
+  ],
+  "onet": [
+   "Hibernate ORM"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Java EE",
+  "category": "Web & APIs",
+  "aliases": [
+   "j2ee",
+   "java ee",
+   "jee",
+   "java j2ee",
+   "ejb",
+   "servlets",
+   "servlet",
+   "jsp",
+   "jsf",
+   "struts"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Java"
+  ],
+  "implies": [
+   "Java"
+  ],
+  "onet": [
+   "Oracle Java 2 Platform Enterprise Edition J2EE"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": ".NET",
+  "category": "Web & APIs",
+  "aliases": [
+   ".net",
+   "dotnet",
+   "dot net",
+   ".net framework",
+   ".net core",
+   "asp .net",
+   "wcf",
+   "wpf",
+   "linq"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "C#"
+  ],
+  "implies": [],
+  "onet": [
+   "Microsoft .NET Framework"
+  ],
+  "stage": 2,
+  "resource": ".NET documentation",
+  "url": "https://learn.microsoft.com/en-us/dotnet/",
+  "why": "Microsoft's platform for web, desktop and cloud software.",
+  "project": "Build a REST API with Entity Framework and tests."
+ },
+ {
+  "name": "ASP.NET",
+  "category": "Web & APIs",
+  "aliases": [
+   "asp.net",
+   "asp.net mvc",
+   "asp.net core",
+   "mvc.net"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "C#"
+  ],
+  "implies": [
+   ".NET"
+  ],
+  "onet": [
+   "Microsoft ASP.NET"
+  ],
+  "stage": 2,
+  "resource": "ASP.NET Core documentation",
+  "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+  "why": "Builds web applications and APIs on .NET.",
+  "project": "Create an appointment-booking site with login and validation."
+ },
+ {
+  "name": "Ruby on Rails",
+  "category": "Web & APIs",
+  "aliases": [
+   "ruby on rails",
+   "rails",
+   "ror"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Ruby"
+  ],
+  "implies": [
+   "Ruby"
+  ],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Laravel",
+  "category": "Web & APIs",
+  "aliases": [
+   "laravel"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "PHP"
+  ],
+  "implies": [
+   "PHP"
+  ],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "CodeIgniter",
+  "category": "Web & APIs",
+  "aliases": [
+   "codeigniter",
+   "code igniter",
+   "cakephp",
+   "zend"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "PHP"
+  ],
+  "implies": [
+   "PHP"
+  ],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "WordPress",
+  "category": "Web & APIs",
+  "aliases": [
+   "wordpress",
+   "word press"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "PHP"
+  ],
+  "implies": [],
+  "onet": [
+   "WordPress"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Drupal",
+  "category": "Web & APIs",
+  "aliases": [
+   "drupal"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "PHP"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Joomla",
+  "category": "Web & APIs",
+  "aliases": [
+   "joomla"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "PHP"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Magento",
+  "category": "Web & APIs",
+  "aliases": [
+   "magento"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "PHP"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Microservices",
+  "category": "Web & APIs",
+  "aliases": [
+   "microservices",
+   "micro services",
+   "microservice",
+   "service oriented architecture",
+   "soa"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "REST APIs"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 3,
+  "resource": "Microservices guide",
+  "url": "https://martinfowler.com/microservices/",
+  "why": "Splits a system into services that teams can release separately.",
+  "project": "Split a small app into two services and handle one of them being down."
+ },
+ {
+  "name": "Android development",
+  "category": "Web & APIs",
+  "aliases": [
+   "android",
+   "android sdk",
+   "android studio"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Java"
+  ],
+  "implies": [],
+  "onet": [
+   "Google Android"
+  ],
+  "stage": 2,
+  "resource": "Android developer courses",
+  "url": "https://developer.android.com/courses",
+  "why": "Builds apps for Android phones.",
+  "project": "Publish a small app with local storage and a clear privacy note."
+ },
+ {
+  "name": "iOS development",
+  "category": "Web & APIs",
+  "aliases": [
+   "ios",
+   "xcode",
+   "ios sdk",
+   "cocoa touch"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Swift"
+  ],
+  "implies": [],
+  "onet": [
+   "Apple iOS"
+  ],
+  "stage": 2,
+  "resource": "Apple developer tutorials",
+  "url": "https://developer.apple.com/tutorials/app-dev-training",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "UX design",
+  "category": "Web & APIs",
+  "aliases": [
+   "ux",
+   "user experience",
+   "ux design",
+   "ui ux",
+   "wireframes",
+   "wireframing",
+   "usability testing",
+   "user research",
+   "interaction design"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "Laws of UX",
+  "url": "https://lawsofux.com/",
+  "why": "Shapes a product around what people need to get done.",
+  "project": "Test a public website with five people and redesign its weakest step."
+ },
+ {
+  "name": "UI design",
+  "category": "Web & APIs",
+  "aliases": [
+   "ui design",
+   "user interface design",
+   "ui development",
+   "visual design"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Figma",
+  "category": "Web & APIs",
+  "aliases": [
+   "figma"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Figma"
+  ],
+  "stage": 1,
+  "resource": "Figma help center",
+  "url": "https://help.figma.com/",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Photoshop",
+  "category": "Web & APIs",
+  "aliases": [
+   "photoshop",
+   "adobe photoshop"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Adobe Photoshop"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Illustrator",
+  "category": "Web & APIs",
+  "aliases": [
+   "adobe illustrator"
+  ],
+  "exact_aliases": [
+   "Illustrator"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Adobe Illustrator"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Responsive design",
+  "category": "Web & APIs",
+  "aliases": [
+   "responsive design",
+   "responsive web design",
+   "mobile first",
+   "responsive web development",
+   "responsive designs",
+   "responsive websites"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "CSS"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "MDN: Responsive design",
+  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+  "why": "Keeps one site usable on phones and large screens.",
+  "project": "Take a desktop-only page and make it work at 360 pixels wide."
+ },
+ {
+  "name": "Web accessibility",
+  "category": "Web & APIs",
+  "aliases": [
+   "web accessibility",
+   "wcag",
+   "accessibility standards",
+   "section 508"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "HTML"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "SEO",
+  "category": "Web & APIs",
+  "aliases": [
+   "seo",
+   "search engine optimization"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "AWS",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "aws",
+   "amazon web services",
+   "ec2",
+   "s3",
+   "amazon ec2",
+   "aws lambda",
+   "cloudformation",
+   "redshift"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Linux"
+  ],
+  "implies": [],
+  "onet": [
+   "Amazon Web Services AWS software",
+   "Amazon Elastic Compute Cloud EC2",
+   "Amazon Web Services AWS CloudFormation",
+   "Amazon Redshift"
+  ],
+  "stage": 2,
+  "resource": "AWS Skill Builder",
+  "url": "https://skillbuilder.aws/",
+  "why": "Largest public cloud, asked for across engineering and data roles.",
+  "project": "Host a small app with a managed database, then set a budget alert and tear it all down."
+ },
+ {
+  "name": "Azure",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "azure",
+   "microsoft azure",
+   "windows azure"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Microsoft Azure software"
+  ],
+  "stage": 2,
+  "resource": "Microsoft Learn: Azure",
+  "url": "https://learn.microsoft.com/en-us/training/azure/",
+  "why": "Microsoft's cloud, common where companies already use Windows and Office.",
+  "project": "Deploy an API with a database and restrict access through roles."
+ },
+ {
+  "name": "Google Cloud",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "google cloud",
+   "gcp",
+   "google cloud platform",
+   "bigquery",
+   "google app engine"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "Google Cloud documentation",
+  "url": "https://cloud.google.com/docs/get-started",
+  "why": "Google's cloud, strong in data and machine learning services.",
+  "project": "Load a public dataset into BigQuery and schedule a daily summary query."
+ },
+ {
+  "name": "Cloud computing",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "cloud computing",
+   "cloud technologies",
+   "cloud infrastructure",
+   "cloud services",
+   "cloud architecture",
+   "cloud platforms",
+   "iaas",
+   "paas"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Docker",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "docker",
+   "containerization"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Linux"
+  ],
+  "implies": [],
+  "onet": [
+   "Docker"
+  ],
+  "stage": 2,
+  "resource": "Docker get started",
+  "url": "https://docs.docker.com/get-started/",
+  "why": "Packages an app so it runs the same everywhere.",
+  "project": "Containerise a web app and its database with a compose file."
+ },
+ {
+  "name": "Kubernetes",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "kubernetes",
+   "k8s",
+   "openshift"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Docker"
+  ],
+  "implies": [
+   "Docker"
+  ],
+  "onet": [
+   "Kubernetes",
+   "Red Hat OpenShift"
+  ],
+  "stage": 3,
+  "resource": "Kubernetes basics",
+  "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+  "why": "Runs and heals groups of containers in production.",
+  "project": "Deploy an app to a local cluster, then practise a rolling update and rollback."
+ },
+ {
+  "name": "Terraform",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "terraform",
+   "infrastructure as code"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "AWS"
+  ],
+  "implies": [],
+  "onet": [
+   "IBM Terraform"
+  ],
+  "stage": 3,
+  "resource": "Terraform tutorials",
+  "url": "https://developer.hashicorp.com/terraform/tutorials",
+  "why": "Describes cloud resources as reviewable code.",
+  "project": "Define a network and a server in code, destroy them and rebuild them."
+ },
+ {
+  "name": "Ansible",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "ansible"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Linux"
+  ],
+  "implies": [],
+  "onet": [
+   "Ansible software"
+  ],
+  "stage": 2,
+  "resource": "Ansible getting started",
+  "url": "https://docs.ansible.com/ansible/latest/getting_started/index.html",
+  "why": "Configures many servers from one description.",
+  "project": "Configure two virtual machines identically from one playbook."
+ },
+ {
+  "name": "Puppet",
+  "category": "Cloud & DevOps",
+  "aliases": [],
+  "exact_aliases": [
+   "Puppet",
+   "PUPPET"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Puppet"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Chef",
+  "category": "Cloud & DevOps",
+  "aliases": [],
+  "exact_aliases": [
+   "Chef"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Chef"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Jenkins",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "jenkins",
+   "hudson"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Git"
+  ],
+  "implies": [],
+  "onet": [
+   "Jenkins CI"
+  ],
+  "stage": 2,
+  "resource": "Jenkins tutorials",
+  "url": "https://www.jenkins.io/doc/tutorials/",
+  "why": "Runs builds, tests and releases automatically.",
+  "project": "Create a pipeline that tests and packages a project on each commit."
+ },
+ {
+  "name": "CI/CD",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "ci cd",
+   "continuous integration",
+   "continuous delivery",
+   "continuous deployment",
+   "github actions",
+   "gitlab ci"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Git"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "GitHub Actions documentation",
+  "url": "https://docs.github.com/en/actions",
+  "why": "Catches faults early and makes releases routine.",
+  "project": "Add a workflow that runs linting and tests on each pull request."
+ },
+ {
+  "name": "Git",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "git",
+   "version control",
+   "source control"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Git"
+  ],
+  "stage": 1,
+  "resource": "Pro Git book",
+  "url": "https://git-scm.com/book/en/v2",
+  "why": "Tracks code changes and lets teams work in parallel.",
+  "project": "Practise branches, a merge conflict and a revert in a real project."
+ },
+ {
+  "name": "GitHub",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "github",
+   "git hub"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [
+   "Git"
+  ],
+  "onet": [
+   "GitHub"
+  ],
+  "stage": 1,
+  "resource": "GitHub Skills",
+  "url": "https://skills.github.com/",
+  "why": "Where most open-source and many company projects are hosted and reviewed.",
+  "project": "Contribute a documentation fix to an open-source project."
+ },
+ {
+  "name": "GitLab",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "gitlab",
+   "bitbucket"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [
+   "Git"
+  ],
+  "onet": [
+   "GitLab",
+   "Atlassian Bitbucket"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "SVN",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "svn",
+   "subversion",
+   "tfs",
+   "team foundation server",
+   "clearcase",
+   "perforce"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Apache Subversion SVN",
+   "Microsoft Team Foundation Server"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Linux",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "linux",
+   "red hat",
+   "redhat",
+   "rhel",
+   "ubuntu",
+   "centos"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Linux",
+   "Red Hat Enterprise Linux"
+  ],
+  "stage": 1,
+  "resource": "Linux Journey",
+  "url": "https://linuxjourney.com/",
+  "why": "Runs most servers and cloud machines.",
+  "project": "Set up a server with a firewall, a non-root user and a web service that restarts itself."
+ },
+ {
+  "name": "Unix",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "unix",
+   "solaris",
+   "aix",
+   "hp ux"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "UNIX"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Windows Server",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "windows server",
+   "active directory",
+   "windows server 2008",
+   "windows server 2012"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Microsoft Windows Server",
+   "Microsoft Active Directory"
+  ],
+  "stage": 2,
+  "resource": "Windows Server documentation",
+  "url": "https://learn.microsoft.com/en-us/windows-server/",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "VMware",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "vmware",
+   "vsphere",
+   "esxi",
+   "virtualization",
+   "hyper v",
+   "hyperv"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "System monitoring",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "nagios",
+   "prometheus",
+   "grafana",
+   "new relic",
+   "datadog",
+   "system monitoring"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Linux"
+  ],
+  "implies": [],
+  "onet": [
+   "Prometheus",
+   "Grafana Labs Grafana Cloud"
+  ],
+  "stage": 3,
+  "resource": "Prometheus getting started",
+  "url": "https://prometheus.io/docs/prometheus/latest/getting_started/",
+  "why": "Shows a problem before users report it.",
+  "project": "Add metrics and one meaningful alert to a running app."
+ },
+ {
+  "name": "Maven",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "maven",
+   "gradle"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Java"
+  ],
+  "implies": [],
+  "onet": [
+   "Apache Maven"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "DevOps",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "devops",
+   "dev ops",
+   "site reliability"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Serverless",
+  "category": "Cloud & DevOps",
+  "aliases": [
+   "serverless",
+   "azure functions",
+   "cloud functions"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 3,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Information security",
+  "category": "Security & networking",
+  "aliases": [
+   "information security",
+   "cyber security",
+   "cybersecurity",
+   "network security",
+   "it security",
+   "application security",
+   "infosec"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "OWASP Top Ten",
+  "url": "https://owasp.org/www-project-top-ten/",
+  "why": "Protects systems and data from misuse.",
+  "project": "Threat-model a small web app and fix its three largest risks."
+ },
+ {
+  "name": "Penetration testing",
+  "category": "Security & networking",
+  "aliases": [
+   "penetration testing",
+   "pen testing",
+   "ethical hacking",
+   "penetration tests",
+   "metasploit",
+   "kali linux"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Networking",
+   "Linux"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 3,
+  "resource": "OWASP Web Security Testing Guide",
+  "url": "https://owasp.org/www-project-web-security-testing-guide/",
+  "why": "Finds weaknesses before attackers do, with permission.",
+  "project": "Work through a deliberately vulnerable practice app and write a professional report."
+ },
+ {
+  "name": "Vulnerability management",
+  "category": "Security & networking",
+  "aliases": [
+   "vulnerability assessment",
+   "vulnerability management",
+   "vulnerability scanning",
+   "nessus",
+   "qualys",
+   "vulnerability assessments"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Information security"
+  ],
+  "implies": [],
+  "onet": [
+   "Tenable Nessus"
+  ],
+  "stage": 2,
+  "resource": "OWASP Vulnerability Management Guide",
+  "url": "https://owasp.org/www-project-vulnerability-management-guide/",
+  "why": "Finds, ranks and tracks the fixing of known weaknesses.",
+  "project": "Scan your own test machine and rank the findings by real risk."
+ },
+ {
+  "name": "SIEM",
+  "category": "Security & networking",
+  "aliases": [
+   "siem",
+   "arcsight",
+   "qradar",
+   "security information and event management"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Information security"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "Splunk free training",
+  "url": "https://www.splunk.com/en_us/training/free-courses/overview.html",
+  "why": "Collects security logs in one place so incidents can be spotted.",
+  "project": "Load sample logs and write three detection rules with a note on false alarms."
+ },
+ {
+  "name": "Splunk",
+  "category": "Security & networking",
+  "aliases": [
+   "splunk"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Splunk Enterprise"
+  ],
+  "stage": 2,
+  "resource": "Splunk free training",
+  "url": "https://www.splunk.com/en_us/training/free-courses/overview.html",
+  "why": "Searches and charts machine logs, often used in security teams.",
+  "project": "Build a login-failure dashboard from sample log data."
+ },
+ {
+  "name": "Incident response",
+  "category": "Security & networking",
+  "aliases": [
+   "incident response",
+   "incident handling",
+   "security incidents",
+   "security incident"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Information security"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "NIST Computer Security Incident Handling",
+  "url": "https://csrc.nist.gov/projects/incident-response",
+  "why": "Sets out what to do when something goes wrong.",
+  "project": "Write and rehearse a one-page playbook for a phishing incident."
+ },
+ {
+  "name": "Firewalls",
+  "category": "Security & networking",
+  "aliases": [
+   "firewall",
+   "firewalls",
+   "palo alto",
+   "checkpoint",
+   "check point",
+   "cisco asa",
+   "fortinet"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Networking"
+  ],
+  "implies": [],
+  "onet": [
+   "Firewall software"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Intrusion detection",
+  "category": "Security & networking",
+  "aliases": [
+   "ids ips",
+   "intrusion detection",
+   "intrusion prevention",
+   "snort"
+  ],
+  "exact_aliases": [
+   "IDS",
+   "IPS"
+  ],
+  "prerequisites": [
+   "Networking"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Identity and access management",
+  "category": "Security & networking",
+  "aliases": [
+   "identity management",
+   "access management",
+   "iam",
+   "single sign on",
+   "sso",
+   "ldap",
+   "identity and access management"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Information security"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Encryption",
+  "category": "Security & networking",
+  "aliases": [
+   "encryption",
+   "cryptography",
+   "pki",
+   "ssl",
+   "tls"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Risk assessment",
+  "category": "Security & networking",
+  "aliases": [
+   "risk assessment",
+   "risk management",
+   "risk assessments",
+   "risk analysis"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "NIST Risk Management Framework",
+  "url": "https://csrc.nist.gov/projects/risk-management",
+  "why": "Decides which threats deserve time and money.",
+  "project": "Build a risk register for a small online shop."
+ },
+ {
+  "name": "Security compliance",
+  "category": "Security & networking",
+  "aliases": [
+   "iso 27001",
+   "pci dss",
+   "pci",
+   "hipaa",
+   "sox",
+   "nist",
+   "gdpr",
+   "fisma",
+   "security compliance"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Information security"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "NIST Cybersecurity Framework",
+  "url": "https://www.nist.gov/cyberframework",
+  "why": "Links security work to legal and customer requirements.",
+  "project": "Map a small company's controls to the NIST framework and list the gaps."
+ },
+ {
+  "name": "Networking",
+  "category": "Security & networking",
+  "aliases": [
+   "networking",
+   "tcp ip",
+   "lan",
+   "wan",
+   "network administration",
+   "network engineering",
+   "network protocols"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "Cisco Networking Academy",
+  "url": "https://www.netacad.com/",
+  "why": "Explains how machines reach each other, needed for cloud and security work.",
+  "project": "Plan and test a small segmented network in a simulator."
+ },
+ {
+  "name": "Routing and switching",
+  "category": "Security & networking",
+  "aliases": [
+   "routing and switching",
+   "bgp",
+   "ospf",
+   "routers",
+   "switches",
+   "routing",
+   "switching",
+   "eigrp",
+   "mpls"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Networking"
+  ],
+  "implies": [],
+  "onet": [
+   "Border Gateway Protocol BGP"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "DNS and DHCP",
+  "category": "Security & networking",
+  "aliases": [
+   "dns",
+   "dhcp"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Networking"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "VPN",
+  "category": "Security & networking",
+  "aliases": [
+   "vpn",
+   "ipsec"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Networking"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Cisco",
+  "category": "Security & networking",
+  "aliases": [
+   "cisco",
+   "ccna",
+   "ccnp",
+   "cisco ios"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Networking"
+  ],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Agile",
+  "category": "Business & process",
+  "aliases": [
+   "agile",
+   "agile methodology",
+   "agile methodologies",
+   "agile development",
+   "kanban",
+   "safe agile"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "Agile Manifesto principles",
+  "url": "https://agilemanifesto.org/principles.html",
+  "why": "Delivers work in small steps with regular feedback.",
+  "project": "Run a two-week personal project with a backlog and a written review."
+ },
+ {
+  "name": "Scrum",
+  "category": "Business & process",
+  "aliases": [
+   "scrum",
+   "scrum master",
+   "sprint planning"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [
+   "Agile"
+  ],
+  "onet": [],
+  "stage": 1,
+  "resource": "The Scrum Guide",
+  "url": "https://scrumguides.org/scrum-guide.html",
+  "why": "Common way for software teams to plan and review work.",
+  "project": "Plan three sprints for a group project and record what changed after each review."
+ },
+ {
+  "name": "JIRA",
+  "category": "Business & process",
+  "aliases": [
+   "jira",
+   "confluence"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Atlassian JIRA",
+   "Atlassian Confluence"
+  ],
+  "stage": 1,
+  "resource": "Jira guides",
+  "url": "https://www.atlassian.com/software/jira/guides",
+  "why": "Tracks work items in most software teams.",
+  "project": "Set up a board for a project with clear acceptance criteria per ticket."
+ },
+ {
+  "name": "SDLC",
+  "category": "Business & process",
+  "aliases": [
+   "sdlc",
+   "software development life cycle",
+   "software development lifecycle",
+   "system development life cycle",
+   "waterfall",
+   "development life cycle",
+   "development lifecycle",
+   "software life cycle"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Requirements gathering",
+  "category": "Business & process",
+  "aliases": [
+   "requirements gathering",
+   "requirement gathering",
+   "requirements analysis",
+   "requirement analysis",
+   "gathering requirements",
+   "business requirements",
+   "functional requirements",
+   "requirements documentation",
+   "functional specifications",
+   "brd",
+   "user stories",
+   "requirement management",
+   "requirements management",
+   "functional project requirements",
+   "requirements specification"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "IIBA business analysis resources",
+  "url": "https://www.iiba.org/",
+  "why": "Makes sure a team builds what the business needs.",
+  "project": "Interview someone about a daily problem and write user stories with acceptance criteria."
+ },
+ {
+  "name": "Business analysis",
+  "category": "Business & process",
+  "aliases": [
+   "business analysis",
+   "business process analysis",
+   "gap analysis",
+   "business process improvement"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "IIBA business analysis resources",
+  "url": "https://www.iiba.org/",
+  "why": "Connects business problems to workable solutions.",
+  "project": "Document a real process, find its slowest step and propose a costed fix."
+ },
+ {
+  "name": "Process modeling",
+  "category": "Business & process",
+  "aliases": [
+   "process modeling",
+   "process mapping",
+   "business process modeling",
+   "bpmn",
+   "uml",
+   "use cases",
+   "use case",
+   "process flows"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "OMG BPMN resources",
+  "url": "https://www.bpmn.org/",
+  "why": "Shows how work flows so problems are visible.",
+  "project": "Draw the current and improved versions of one process in BPMN."
+ },
+ {
+  "name": "Visio",
+  "category": "Business & process",
+  "aliases": [
+   "visio"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Microsoft Visio"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "PowerPoint",
+  "category": "Business & process",
+  "aliases": [
+   "powerpoint",
+   "power point"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Microsoft PowerPoint"
+  ],
+  "stage": 1,
+  "resource": "PowerPoint help and learning",
+  "url": "https://support.microsoft.com/en-us/powerpoint",
+  "why": "Presents findings and proposals to decision makers.",
+  "project": "Turn an analysis into five slides, each with one clear message."
+ },
+ {
+  "name": "Microsoft Office",
+  "category": "Business & process",
+  "aliases": [
+   "microsoft office",
+   "ms office",
+   "office 365",
+   "ms word",
+   "microsoft word"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Microsoft Office software",
+   "Microsoft Word"
+  ],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "MS Project",
+  "category": "Business & process",
+  "aliases": [
+   "ms project",
+   "microsoft project"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Microsoft Project"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "SharePoint",
+  "category": "Business & process",
+  "aliases": [
+   "sharepoint",
+   "share point"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Microsoft SharePoint"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "SAP",
+  "category": "Business & process",
+  "aliases": [
+   "sap",
+   "sap abap",
+   "abap",
+   "sap hana",
+   "sap fico",
+   "sap sd",
+   "sap mm"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "SAP software",
+   "SAP ERP"
+  ],
+  "stage": 2,
+  "resource": "SAP Learning",
+  "url": "https://learning.sap.com/",
+  "why": "Runs finance, supply and HR processes in large companies.",
+  "project": "Trace an order from purchase to payment in a practice system and document each step."
+ },
+ {
+  "name": "Salesforce",
+  "category": "Business & process",
+  "aliases": [
+   "salesforce",
+   "salesforce.com",
+   "sfdc",
+   "visualforce"
+  ],
+  "exact_aliases": [
+   "Apex"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Salesforce software"
+  ],
+  "stage": 2,
+  "resource": "Trailhead",
+  "url": "https://trailhead.salesforce.com/",
+  "why": "Leading customer-relationship platform.",
+  "project": "Configure a small sales pipeline with one automation and a report."
+ },
+ {
+  "name": "ServiceNow",
+  "category": "Business & process",
+  "aliases": [
+   "servicenow",
+   "service now"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "ServiceNow"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Oracle applications",
+  "category": "Business & process",
+  "aliases": [
+   "peoplesoft",
+   "oracle ebs",
+   "oracle apps",
+   "oracle e business suite",
+   "oracle fusion",
+   "jd edwards",
+   "siebel"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "Oracle PeopleSoft"
+  ],
+  "stage": 3,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Microsoft Dynamics",
+  "category": "Business & process",
+  "aliases": [
+   "dynamics crm",
+   "microsoft dynamics",
+   "ms dynamics",
+   "dynamics ax"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "ERP",
+  "category": "Business & process",
+  "aliases": [
+   "erp"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "CRM",
+  "category": "Business & process",
+  "aliases": [
+   "crm"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "ITIL",
+  "category": "Business & process",
+  "aliases": [
+   "itil",
+   "itsm"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Software testing",
+  "category": "Business & process",
+  "aliases": [
+   "software testing",
+   "manual testing",
+   "regression testing",
+   "functional testing",
+   "test cases",
+   "test plans",
+   "test plan",
+   "system testing",
+   "integration testing",
+   "quality assurance",
+   "test scripts",
+   "uat",
+   "user acceptance testing",
+   "test planning",
+   "etl testing",
+   "test strategy"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "ISTQB syllabus",
+  "url": "https://www.istqb.org/",
+  "why": "Shows that software does what it should before users find out.",
+  "project": "Write a test plan for a public website and log the defects you find."
+ },
+ {
+  "name": "Test automation",
+  "category": "Business & process",
+  "aliases": [
+   "test automation",
+   "automation testing",
+   "automated testing",
+   "automated tests",
+   "qtp",
+   "uft",
+   "appium"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Software testing"
+  ],
+  "implies": [],
+  "onet": [
+   "Appium"
+  ],
+  "stage": 2,
+  "resource": "Playwright documentation",
+  "url": "https://playwright.dev/docs/intro",
+  "why": "Repeats checks on each change without manual effort.",
+  "project": "Automate the five most important user journeys of a demo site."
+ },
+ {
+  "name": "Selenium",
+  "category": "Business & process",
+  "aliases": [
+   "selenium",
+   "selenium webdriver",
+   "webdriver"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Software testing"
+  ],
+  "implies": [
+   "Test automation"
+  ],
+  "onet": [
+   "Selenium"
+  ],
+  "stage": 2,
+  "resource": "Selenium documentation",
+  "url": "https://www.selenium.dev/documentation/",
+  "why": "Drives a browser for automated web tests.",
+  "project": "Build a page-object test suite and run it on each commit."
+ },
+ {
+  "name": "Unit testing",
+  "category": "Business & process",
+  "aliases": [
+   "unit testing",
+   "unit tests",
+   "junit",
+   "nunit",
+   "pytest",
+   "test driven development",
+   "tdd",
+   "mocha",
+   "jasmine"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [
+   "JUnit",
+   "TestNG"
+  ],
+  "stage": 1,
+  "resource": "pytest documentation",
+  "url": "https://docs.pytest.org/en/stable/getting-started.html",
+  "why": "Protects code from breaking when it changes.",
+  "project": "Raise the meaningful test coverage of an old project and note the bugs you find."
+ },
+ {
+  "name": "Performance testing",
+  "category": "Business & process",
+  "aliases": [
+   "performance testing",
+   "load testing",
+   "loadrunner",
+   "jmeter",
+   "load runner"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "Software testing"
+  ],
+  "implies": [],
+  "onet": [
+   "Apache JMeter"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "API testing",
+  "category": "Business & process",
+  "aliases": [
+   "api testing",
+   "postman",
+   "soapui",
+   "rest assured"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [
+   "REST APIs"
+  ],
+  "implies": [],
+  "onet": [
+   "Postman",
+   "REST Assured"
+  ],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "",
+  "project": ""
+ },
+ {
+  "name": "Communication",
+  "category": "Professional",
+  "aliases": [
+   "communication skills",
+   "communication skill",
+   "verbal and written communication",
+   "written and verbal communication",
+   "written communication",
+   "verbal communication",
+   "oral communication",
+   "excellent communication",
+   "communicate effectively",
+   "interpersonal skills",
+   "communicator",
+   "communicate clearly"
+  ],
+  "exact_aliases": [
+   "Communication"
+  ],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "Technical work only counts once other people understand it.",
+  "project": "Explain one of your projects to a non-technical person and rewrite it using their questions."
+ },
+ {
+  "name": "Problem solving",
+  "category": "Professional",
+  "aliases": [
+   "problem solving",
+   "problem solver",
+   "troubleshooting",
+   "solve problems",
+   "solving problems",
+   "troubleshoot"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "Employers want people who can work through unclear situations.",
+  "project": "Keep a log of five hard bugs: what you tried, what worked and why."
+ },
+ {
+  "name": "Teamwork",
+  "category": "Professional",
+  "aliases": [
+   "teamwork",
+   "team player",
+   "team work",
+   "collaborative",
+   "collaboration",
+   "work in a team",
+   "collaborate",
+   "team environment",
+   "work well with others",
+   "working well with others",
+   "cross functional teams",
+   "cross functional team"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "Most software and analysis is produced by groups.",
+  "project": "Finish a group project where you review someone else's work each week."
+ },
+ {
+  "name": "Project management",
+  "category": "Professional",
+  "aliases": [
+   "project management",
+   "project planning",
+   "manage projects",
+   "managing projects",
+   "pmp",
+   "prince2",
+   "project coordination"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "Keeps scope, time and cost under control.",
+  "project": "Plan a small project with milestones and risks, then compare the plan with what happened."
+ },
+ {
+  "name": "Leadership",
+  "category": "Professional",
+  "aliases": [
+   "leadership",
+   "team lead",
+   "lead a team",
+   "leading teams",
+   "mentoring",
+   "mentor",
+   "people management",
+   "team management"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "Needed for senior roles and for guiding newer colleagues.",
+  "project": "Mentor a junior student through one small project."
+ },
+ {
+  "name": "Analytical thinking",
+  "category": "Professional",
+  "aliases": [
+   "analytical skills",
+   "analytical",
+   "analytical thinking",
+   "analytical mind",
+   "critical thinking",
+   "analytic skills"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "Turns a vague question into something you can test.",
+  "project": "Write a one-page breakdown of a business question before touching any data."
+ },
+ {
+  "name": "Stakeholder management",
+  "category": "Professional",
+  "aliases": [
+   "stakeholder management",
+   "stakeholders",
+   "stakeholder engagement",
+   "client facing",
+   "customer facing",
+   "client interaction"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 2,
+  "resource": "",
+  "url": "",
+  "why": "Projects fail when the people affected are not involved.",
+  "project": "Run a short requirements interview and send a written summary for confirmation."
+ },
+ {
+  "name": "Time management",
+  "category": "Professional",
+  "aliases": [
+   "time management",
+   "multitask",
+   "multi task",
+   "prioritize",
+   "multiple projects",
+   "tight deadlines",
+   "meet deadlines",
+   "juggle multiple",
+   "juggle several"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "Shows you can deliver when several things compete.",
+  "project": "Track your planned and actual hours for two weeks and adjust how you estimate."
+ },
+ {
+  "name": "Presentation",
+  "category": "Professional",
+  "aliases": [
+   "presentation skills",
+   "presentations",
+   "public speaking"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "Helps ideas get approved.",
+  "project": "Record a five-minute talk about a project and improve it twice."
+ },
+ {
+  "name": "Documentation",
+  "category": "Professional",
+  "aliases": [
+   "technical documentation",
+   "documentation skills",
+   "technical writing",
+   "technical writer",
+   "document processes"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "Lets others use and maintain your work.",
+  "project": "Write a README that a stranger can follow without help."
+ },
+ {
+  "name": "Adaptability",
+  "category": "Professional",
+  "aliases": [
+   "adaptability",
+   "fast paced",
+   "fast learner",
+   "quick learner",
+   "self starter",
+   "self motivated",
+   "self motivation",
+   "adaptable"
+  ],
+  "exact_aliases": [],
+  "prerequisites": [],
+  "implies": [],
+  "onet": [],
+  "stage": 1,
+  "resource": "",
+  "url": "",
+  "why": "Tools change, and employers look for people who keep learning.",
+  "project": "Learn one unfamiliar tool in a weekend and write down how you approached it."
+ }
+]
