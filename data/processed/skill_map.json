@@ -1,0 +1,1410 @@
+{
+ "regions": {
+  "0": "Cloud and automation",
+  "1": "Java, testing and delivery",
+  "2": "Data science and algorithms",
+  "3": "Networks and security",
+  "4": "Web front end",
+  "5": "Databases and reporting",
+  "6": "Mobile and APIs",
+  "7": "Business systems",
+  "8": "Big data"
+ },
+ "postings": 26483,
+ "width": 1020,
+ "height": 780,
+ "skills": [
+  {
+   "skill": "Java",
+   "x": 926.8,
+   "y": 674.3,
+   "size": 37.0,
+   "postings": 6019,
+   "region": 1
+  },
+  {
+   "skill": "SQL",
+   "x": 846.8,
+   "y": 144.9,
+   "size": 35.3,
+   "postings": 5351,
+   "region": 5
+  },
+  {
+   "skill": "JavaScript",
+   "x": 207.4,
+   "y": 627.0,
+   "size": 33.6,
+   "postings": 4733,
+   "region": 4
+  },
+  {
+   "skill": "Agile",
+   "x": 821.4,
+   "y": 711.7,
+   "size": 33.0,
+   "postings": 4524,
+   "region": 1
+  },
+  {
+   "skill": "HTML",
+   "x": 168.9,
+   "y": 672.8,
+   "size": 31.5,
+   "postings": 4019,
+   "region": 4
+  },
+  {
+   "skill": "REST APIs",
+   "x": 428.6,
+   "y": 584.4,
+   "size": 30.8,
+   "postings": 3794,
+   "region": 6
+  },
+  {
+   "skill": "Linux",
+   "x": 117.0,
+   "y": 348.7,
+   "size": 30.6,
+   "postings": 3732,
+   "region": 0
+  },
+  {
+   "skill": "Requirements gathering",
+   "x": 731.8,
+   "y": 424.1,
+   "size": 30.1,
+   "postings": 3571,
+   "region": 7
+  },
+  {
+   "skill": "Oracle Database",
+   "x": 845.0,
+   "y": 64.8,
+   "size": 29.9,
+   "postings": 3501,
+   "region": 5
+  },
+  {
+   "skill": "Software testing",
+   "x": 941.1,
+   "y": 590.1,
+   "size": 29.7,
+   "postings": 3442,
+   "region": 1
+  },
+  {
+   "skill": "CSS",
+   "x": 211.9,
+   "y": 670.9,
+   "size": 28.6,
+   "postings": 3117,
+   "region": 4
+  },
+  {
+   "skill": "Networking",
+   "x": 182.0,
+   "y": 156.1,
+   "size": 28.3,
+   "postings": 3028,
+   "region": 3
+  },
+  {
+   "skill": "Web services",
+   "x": 490.6,
+   "y": 602.0,
+   "size": 28.0,
+   "postings": 2960,
+   "region": 6
+  },
+  {
+   "skill": "SDLC",
+   "x": 777.3,
+   "y": 459.9,
+   "size": 27.6,
+   "postings": 2850,
+   "region": 7
+  },
+  {
+   "skill": "SQL Server",
+   "x": 908.5,
+   "y": 116.3,
+   "size": 27.3,
+   "postings": 2764,
+   "region": 5
+  },
+  {
+   "skill": ".NET",
+   "x": 941.2,
+   "y": 139.6,
+   "size": 27.0,
+   "postings": 2675,
+   "region": 5
+  },
+  {
+   "skill": "C#",
+   "x": 973.5,
+   "y": 105.1,
+   "size": 26.2,
+   "postings": 2461,
+   "region": 5
+  },
+  {
+   "skill": "Unix",
+   "x": 57.7,
+   "y": 348.2,
+   "size": 26.0,
+   "postings": 2405,
+   "region": 0
+  },
+  {
+   "skill": "Object-oriented programming",
+   "x": 425.2,
+   "y": 635.8,
+   "size": 25.8,
+   "postings": 2372,
+   "region": 6
+  },
+  {
+   "skill": "Python",
+   "x": 286.3,
+   "y": 388.3,
+   "size": 25.7,
+   "postings": 2346,
+   "region": 0
+  },
+  {
+   "skill": "XML",
+   "x": 490.6,
+   "y": 641.8,
+   "size": 25.5,
+   "postings": 2291,
+   "region": 6
+  },
+  {
+   "skill": "jQuery",
+   "x": 165.3,
+   "y": 631.5,
+   "size": 25.1,
+   "postings": 2202,
+   "region": 4
+  },
+  {
+   "skill": "Java EE",
+   "x": 581.5,
+   "y": 579.6,
+   "size": 25.1,
+   "postings": 2189,
+   "region": 6
+  },
+  {
+   "skill": "Unit testing",
+   "x": 467.0,
+   "y": 570.3,
+   "size": 25.1,
+   "postings": 2182,
+   "region": 6
+  },
+  {
+   "skill": "Microsoft Office",
+   "x": 790.4,
+   "y": 385.8,
+   "size": 24.2,
+   "postings": 1971,
+   "region": 7
+  },
+  {
+   "skill": "Angular",
+   "x": 248.2,
+   "y": 618.8,
+   "size": 23.6,
+   "postings": 1838,
+   "region": 4
+  },
+  {
+   "skill": "Git",
+   "x": 759.1,
+   "y": 670.3,
+   "size": 23.4,
+   "postings": 1802,
+   "region": 1
+  },
+  {
+   "skill": "Excel",
+   "x": 753.4,
+   "y": 363.0,
+   "size": 22.9,
+   "postings": 1685,
+   "region": 7
+  },
+  {
+   "skill": "Scrum",
+   "x": 781.7,
+   "y": 721.7,
+   "size": 22.8,
+   "postings": 1671,
+   "region": 1
+  },
+  {
+   "skill": "AWS",
+   "x": 233.3,
+   "y": 431.8,
+   "size": 22.5,
+   "postings": 1612,
+   "region": 0
+  },
+  {
+   "skill": "MySQL",
+   "x": 56.0,
+   "y": 611.0,
+   "size": 22.3,
+   "postings": 1571,
+   "region": 4
+  },
+  {
+   "skill": "Information security",
+   "x": 141.0,
+   "y": 95.7,
+   "size": 22.0,
+   "postings": 1513,
+   "region": 3
+  },
+  {
+   "skill": "VMware",
+   "x": 112.0,
+   "y": 172.7,
+   "size": 21.9,
+   "postings": 1476,
+   "region": 3
+  },
+  {
+   "skill": "Routing and switching",
+   "x": 231.3,
+   "y": 144.7,
+   "size": 21.8,
+   "postings": 1467,
+   "region": 3
+  },
+  {
+   "skill": "UX design",
+   "x": 230.1,
+   "y": 704.5,
+   "size": 21.8,
+   "postings": 1457,
+   "region": 4
+  },
+  {
+   "skill": "Spring",
+   "x": 929.7,
+   "y": 716.5,
+   "size": 21.7,
+   "postings": 1450,
+   "region": 1
+  },
+  {
+   "skill": "SAP",
+   "x": 909.7,
+   "y": 351.4,
+   "size": 21.6,
+   "postings": 1417,
+   "region": 7
+  },
+  {
+   "skill": "Cisco",
+   "x": 286.3,
+   "y": 142.8,
+   "size": 21.5,
+   "postings": 1412,
+   "region": 3
+  },
+  {
+   "skill": "C++",
+   "x": 407.4,
+   "y": 122.5,
+   "size": 21.5,
+   "postings": 1400,
+   "region": 2
+  },
+  {
+   "skill": "Database administration",
+   "x": 871.4,
+   "y": 111.7,
+   "size": 21.4,
+   "postings": 1390,
+   "region": 5
+  },
+  {
+   "skill": "Windows Server",
+   "x": 211.9,
+   "y": 179.1,
+   "size": 21.3,
+   "postings": 1364,
+   "region": 3
+  },
+  {
+   "skill": "ETL",
+   "x": 784.7,
+   "y": 122.9,
+   "size": 21.2,
+   "postings": 1357,
+   "region": 5
+  },
+  {
+   "skill": "SOAP",
+   "x": 527.8,
+   "y": 607.7,
+   "size": 21.2,
+   "postings": 1340,
+   "region": 6
+  },
+  {
+   "skill": "Microservices",
+   "x": 895.3,
+   "y": 717.7,
+   "size": 21.1,
+   "postings": 1321,
+   "region": 1
+  },
+  {
+   "skill": "Design patterns",
+   "x": 399.3,
+   "y": 610.1,
+   "size": 21.1,
+   "postings": 1321,
+   "region": 6
+  },
+  {
+   "skill": "JSON",
+   "x": 454.2,
+   "y": 613.8,
+   "size": 20.9,
+   "postings": 1298,
+   "region": 6
+  },
+  {
+   "skill": "SVN",
+   "x": 751.4,
+   "y": 704.6,
+   "size": 20.9,
+   "postings": 1292,
+   "region": 1
+  },
+  {
+   "skill": "AJAX",
+   "x": 135.7,
+   "y": 651.9,
+   "size": 20.9,
+   "postings": 1288,
+   "region": 4
+  },
+  {
+   "skill": "Firewalls",
+   "x": 198.0,
+   "y": 122.1,
+   "size": 20.9,
+   "postings": 1287,
+   "region": 3
+  },
+  {
+   "skill": "Shell scripting",
+   "x": 80.8,
+   "y": 376.4,
+   "size": 20.8,
+   "postings": 1282,
+   "region": 0
+  },
+  {
+   "skill": "ASP.NET",
+   "x": 978.0,
+   "y": 141.3,
+   "size": 20.8,
+   "postings": 1265,
+   "region": 5
+  },
+  {
+   "skill": "PHP",
+   "x": 61.4,
+   "y": 645.0,
+   "size": 20.5,
+   "postings": 1223,
+   "region": 4
+  },
+  {
+   "skill": "Data analysis",
+   "x": 574.3,
+   "y": 87.7,
+   "size": 20.5,
+   "postings": 1215,
+   "region": 2
+  },
+  {
+   "skill": "Perl",
+   "x": 86.1,
+   "y": 325.8,
+   "size": 20.4,
+   "postings": 1199,
+   "region": 0
+  },
+  {
+   "skill": "Data structures and algorithms",
+   "x": 435.2,
+   "y": 198.9,
+   "size": 20.2,
+   "postings": 1172,
+   "region": 2
+  },
+  {
+   "skill": "CI/CD",
+   "x": 791.5,
+   "y": 657.5,
+   "size": 20.2,
+   "postings": 1167,
+   "region": 1
+  },
+  {
+   "skill": "Android development",
+   "x": 398.6,
+   "y": 692.8,
+   "size": 20.2,
+   "postings": 1160,
+   "region": 6
+  },
+  {
+   "skill": "Cloud computing",
+   "x": 199.7,
+   "y": 438.8,
+   "size": 20.2,
+   "postings": 1159,
+   "region": 0
+  },
+  {
+   "skill": "Test automation",
+   "x": 938.2,
+   "y": 627.9,
+   "size": 20.2,
+   "postings": 1157,
+   "region": 1
+  },
+  {
+   "skill": "Data modeling",
+   "x": 806.3,
+   "y": 148.7,
+   "size": 20.0,
+   "postings": 1130,
+   "region": 5
+  },
+  {
+   "skill": "Big data",
+   "x": 574.5,
+   "y": 316.8,
+   "size": 20.0,
+   "postings": 1125,
+   "region": 8
+  },
+  {
+   "skill": "Data warehousing",
+   "x": 760.7,
+   "y": 153.8,
+   "size": 19.8,
+   "postings": 1100,
+   "region": 5
+  },
+  {
+   "skill": "C",
+   "x": 395.3,
+   "y": 91.1,
+   "size": 19.8,
+   "postings": 1094,
+   "region": 2
+  },
+  {
+   "skill": "Process modeling",
+   "x": 812.4,
+   "y": 470.8,
+   "size": 19.8,
+   "postings": 1093,
+   "region": 7
+  },
+  {
+   "skill": "iOS development",
+   "x": 433.8,
+   "y": 718.2,
+   "size": 19.7,
+   "postings": 1086,
+   "region": 6
+  },
+  {
+   "skill": "Business intelligence",
+   "x": 787.0,
+   "y": 175.1,
+   "size": 19.4,
+   "postings": 1032,
+   "region": 5
+  },
+  {
+   "skill": "Hadoop",
+   "x": 603.3,
+   "y": 360.5,
+   "size": 19.3,
+   "postings": 1011,
+   "region": 8
+  },
+  {
+   "skill": "Hibernate",
+   "x": 611.5,
+   "y": 597.7,
+   "size": 18.9,
+   "postings": 955,
+   "region": 6
+  },
+  {
+   "skill": "DevOps",
+   "x": 191.2,
+   "y": 378.8,
+   "size": 18.9,
+   "postings": 949,
+   "region": 0
+  },
+  {
+   "skill": "NoSQL",
+   "x": 466.0,
+   "y": 416.0,
+   "size": 18.8,
+   "postings": 925,
+   "region": 8
+  },
+  {
+   "skill": "PL/SQL",
+   "x": 839.8,
+   "y": 101.7,
+   "size": 18.7,
+   "postings": 917,
+   "region": 5
+  },
+  {
+   "skill": "CRM",
+   "x": 923.2,
+   "y": 320.4,
+   "size": 18.5,
+   "postings": 891,
+   "region": 7
+  },
+  {
+   "skill": "Jenkins",
+   "x": 823.6,
+   "y": 662.1,
+   "size": 18.5,
+   "postings": 886,
+   "region": 1
+  },
+  {
+   "skill": "ERP",
+   "x": 939.6,
+   "y": 365.5,
+   "size": 18.4,
+   "postings": 875,
+   "region": 7
+  },
+  {
+   "skill": "Node.js",
+   "x": 279.1,
+   "y": 604.7,
+   "size": 18.4,
+   "postings": 868,
+   "region": 4
+  },
+  {
+   "skill": "PowerPoint",
+   "x": 756.6,
+   "y": 396.4,
+   "size": 18.3,
+   "postings": 852,
+   "region": 7
+  },
+  {
+   "skill": "Risk assessment",
+   "x": 103.8,
+   "y": 57.5,
+   "size": 18.2,
+   "postings": 843,
+   "region": 3
+  },
+  {
+   "skill": "SharePoint",
+   "x": 823.7,
+   "y": 378.1,
+   "size": 18.1,
+   "postings": 831,
+   "region": 7
+  },
+  {
+   "skill": "Business analysis",
+   "x": 768.8,
+   "y": 425.0,
+   "size": 18.0,
+   "postings": 812,
+   "region": 7
+  },
+  {
+   "skill": "Data visualization",
+   "x": 601.4,
+   "y": 70.3,
+   "size": 17.9,
+   "postings": 799,
+   "region": 2
+  },
+  {
+   "skill": "Oracle applications",
+   "x": 970.0,
+   "y": 358.7,
+   "size": 17.8,
+   "postings": 774,
+   "region": 7
+  },
+  {
+   "skill": "DNS and DHCP",
+   "x": 150.1,
+   "y": 172.7,
+   "size": 17.7,
+   "postings": 764,
+   "region": 3
+  },
+  {
+   "skill": "Security compliance",
+   "x": 102.5,
+   "y": 88.4,
+   "size": 17.7,
+   "postings": 759,
+   "region": 3
+  },
+  {
+   "skill": "Ruby",
+   "x": 239.8,
+   "y": 377.1,
+   "size": 17.6,
+   "postings": 756,
+   "region": 0
+  },
+  {
+   "skill": "Visio",
+   "x": 799.0,
+   "y": 418.6,
+   "size": 17.6,
+   "postings": 755,
+   "region": 7
+  },
+  {
+   "skill": "Identity and access management",
+   "x": 53.7,
+   "y": 137.4,
+   "size": 17.6,
+   "postings": 752,
+   "region": 3
+  },
+  {
+   "skill": "Data governance",
+   "x": 817.6,
+   "y": 182.8,
+   "size": 17.6,
+   "postings": 747,
+   "region": 5
+  },
+  {
+   "skill": "Encryption",
+   "x": 114.5,
+   "y": 123.3,
+   "size": 17.6,
+   "postings": 746,
+   "region": 3
+  },
+  {
+   "skill": "JIRA",
+   "x": 835.2,
+   "y": 633.3,
+   "size": 17.6,
+   "postings": 745,
+   "region": 1
+  },
+  {
+   "skill": "UI design",
+   "x": 262.2,
+   "y": 709.2,
+   "size": 17.2,
+   "postings": 698,
+   "region": 4
+  },
+  {
+   "skill": "Bootstrap",
+   "x": 242.7,
+   "y": 652.6,
+   "size": 17.2,
+   "postings": 691,
+   "region": 4
+  },
+  {
+   "skill": "Azure",
+   "x": 185.5,
+   "y": 467.0,
+   "size": 17.1,
+   "postings": 681,
+   "region": 0
+  },
+  {
+   "skill": "Salesforce",
+   "x": 949.6,
+   "y": 336.2,
+   "size": 17.0,
+   "postings": 669,
+   "region": 7
+  },
+  {
+   "skill": "MongoDB",
+   "x": 449.4,
+   "y": 442.0,
+   "size": 16.9,
+   "postings": 661,
+   "region": 8
+  },
+  {
+   "skill": "ITIL",
+   "x": 266.0,
+   "y": 185.6,
+   "size": 16.9,
+   "postings": 660,
+   "region": 3
+  },
+  {
+   "skill": "VPN",
+   "x": 257.8,
+   "y": 126.1,
+   "size": 16.9,
+   "postings": 659,
+   "region": 3
+  },
+  {
+   "skill": "Visual Basic",
+   "x": 939.4,
+   "y": 99.8,
+   "size": 16.8,
+   "postings": 643,
+   "region": 5
+  },
+  {
+   "skill": "Maven",
+   "x": 887.1,
+   "y": 671.1,
+   "size": 16.7,
+   "postings": 625,
+   "region": 1
+  },
+  {
+   "skill": "Selenium",
+   "x": 908.2,
+   "y": 612.2,
+   "size": 16.4,
+   "postings": 590,
+   "region": 1
+  },
+  {
+   "skill": "Statistics",
+   "x": 513.5,
+   "y": 130.9,
+   "size": 16.4,
+   "postings": 585,
+   "region": 2
+  },
+  {
+   "skill": "PowerShell",
+   "x": 83.4,
+   "y": 187.2,
+   "size": 16.3,
+   "postings": 574,
+   "region": 3
+  },
+  {
+   "skill": "Photoshop",
+   "x": 187.8,
+   "y": 718.1,
+   "size": 15.9,
+   "postings": 530,
+   "region": 4
+  },
+  {
+   "skill": "Machine learning",
+   "x": 479.9,
+   "y": 170.8,
+   "size": 15.9,
+   "postings": 527,
+   "region": 2
+  },
+  {
+   "skill": "SSIS",
+   "x": 890.1,
+   "y": 151.2,
+   "size": 15.8,
+   "postings": 514,
+   "region": 5
+  },
+  {
+   "skill": "Performance testing",
+   "x": 908.9,
+   "y": 574.8,
+   "size": 15.6,
+   "postings": 496,
+   "region": 1
+  },
+  {
+   "skill": "Intrusion detection",
+   "x": 205.5,
+   "y": 91.8,
+   "size": 15.6,
+   "postings": 489,
+   "region": 3
+  },
+  {
+   "skill": "Puppet",
+   "x": 143.5,
+   "y": 373.5,
+   "size": 15.5,
+   "postings": 482,
+   "region": 0
+  },
+  {
+   "skill": "SSRS",
+   "x": 897.6,
+   "y": 184.4,
+   "size": 15.5,
+   "postings": 482,
+   "region": 5
+  },
+  {
+   "skill": "DB2",
+   "x": 804.8,
+   "y": 73.0,
+   "size": 15.5,
+   "postings": 481,
+   "region": 5
+  },
+  {
+   "skill": "React",
+   "x": 295.5,
+   "y": 629.8,
+   "size": 15.5,
+   "postings": 478,
+   "region": 4
+  },
+  {
+   "skill": "Informatica",
+   "x": 755.7,
+   "y": 111.2,
+   "size": 15.4,
+   "postings": 475,
+   "region": 5
+  },
+  {
+   "skill": "T-SQL",
+   "x": 916.2,
+   "y": 162.9,
+   "size": 15.4,
+   "postings": 472,
+   "region": 5
+  },
+  {
+   "skill": "Spark",
+   "x": 562.3,
+   "y": 344.9,
+   "size": 15.4,
+   "postings": 468,
+   "region": 8
+  },
+  {
+   "skill": "MS Project",
+   "x": 828.2,
+   "y": 422.3,
+   "size": 15.3,
+   "postings": 464,
+   "region": 7
+  },
+  {
+   "skill": "Chef",
+   "x": 168.1,
+   "y": 359.6,
+   "size": 15.2,
+   "postings": 445,
+   "region": 0
+  },
+  {
+   "skill": "Responsive design",
+   "x": 251.4,
+   "y": 681.3,
+   "size": 15.0,
+   "postings": 433,
+   "region": 4
+  },
+  {
+   "skill": "Cassandra",
+   "x": 462.1,
+   "y": 386.4,
+   "size": 15.0,
+   "postings": 430,
+   "region": 8
+  },
+  {
+   "skill": "PostgreSQL",
+   "x": 422.3,
+   "y": 452.0,
+   "size": 15.0,
+   "postings": 423,
+   "region": 8
+  },
+  {
+   "skill": "Hive",
+   "x": 601.7,
+   "y": 330.5,
+   "size": 14.8,
+   "postings": 408,
+   "region": 8
+  },
+  {
+   "skill": "Objective-C",
+   "x": 453.5,
+   "y": 695.4,
+   "size": 14.5,
+   "postings": 378,
+   "region": 6
+  },
+  {
+   "skill": "Tableau",
+   "x": 762.3,
+   "y": 192.0,
+   "size": 14.5,
+   "postings": 377,
+   "region": 5
+  },
+  {
+   "skill": "Backbone.js",
+   "x": 270.3,
+   "y": 642.0,
+   "size": 14.5,
+   "postings": 375,
+   "region": 4
+  },
+  {
+   "skill": "SAS",
+   "x": 554.5,
+   "y": 116.0,
+   "size": 14.4,
+   "postings": 364,
+   "region": 2
+  },
+  {
+   "skill": "Scala",
+   "x": 514.0,
+   "y": 362.7,
+   "size": 14.2,
+   "postings": 350,
+   "region": 8
+  },
+  {
+   "skill": "Docker",
+   "x": 222.5,
+   "y": 402.3,
+   "size": 14.2,
+   "postings": 346,
+   "region": 0
+  },
+  {
+   "skill": "Vulnerability management",
+   "x": 166.8,
+   "y": 78.6,
+   "size": 13.8,
+   "postings": 312,
+   "region": 3
+  },
+  {
+   "skill": "System monitoring",
+   "x": 150.6,
+   "y": 338.4,
+   "size": 13.8,
+   "postings": 311,
+   "region": 0
+  },
+  {
+   "skill": "Ansible",
+   "x": 164.2,
+   "y": 392.2,
+   "size": 13.7,
+   "postings": 298,
+   "region": 0
+  },
+  {
+   "skill": "R",
+   "x": 509.6,
+   "y": 182.6,
+   "size": 13.7,
+   "postings": 296,
+   "region": 2
+  },
+  {
+   "skill": "Splunk",
+   "x": 135.3,
+   "y": 313.1,
+   "size": 13.5,
+   "postings": 285,
+   "region": 0
+  },
+  {
+   "skill": "BusinessObjects",
+   "x": 811.7,
+   "y": 210.7,
+   "size": 13.5,
+   "postings": 281,
+   "region": 5
+  },
+  {
+   "skill": "Kafka",
+   "x": 496.7,
+   "y": 387.9,
+   "size": 13.5,
+   "postings": 279,
+   "region": 8
+  },
+  {
+   "skill": "GitHub",
+   "x": 728.1,
+   "y": 664.9,
+   "size": 13.4,
+   "postings": 278,
+   "region": 1
+  },
+  {
+   "skill": "Incident response",
+   "x": 220.2,
+   "y": 68.5,
+   "size": 13.4,
+   "postings": 277,
+   "region": 3
+  },
+  {
+   "skill": "Illustrator",
+   "x": 212.8,
+   "y": 729.7,
+   "size": 13.4,
+   "postings": 274,
+   "region": 4
+  },
+  {
+   "skill": "Ruby on Rails",
+   "x": 256.2,
+   "y": 587.1,
+   "size": 13.4,
+   "postings": 273,
+   "region": 4
+  },
+  {
+   "skill": "Data mining",
+   "x": 528.8,
+   "y": 158.2,
+   "size": 13.2,
+   "postings": 261,
+   "region": 2
+  },
+  {
+   "skill": "Elasticsearch",
+   "x": 393.7,
+   "y": 426.1,
+   "size": 13.2,
+   "postings": 254,
+   "region": 8
+  },
+  {
+   "skill": "Drupal",
+   "x": 80.6,
+   "y": 696.4,
+   "size": 13.1,
+   "postings": 251,
+   "region": 4
+  },
+  {
+   "skill": "Teradata",
+   "x": 739.7,
+   "y": 133.2,
+   "size": 13.1,
+   "postings": 246,
+   "region": 5
+  },
+  {
+   "skill": "WordPress",
+   "x": 98.7,
+   "y": 675.2,
+   "size": 12.9,
+   "postings": 234,
+   "region": 4
+  },
+  {
+   "skill": "Redis",
+   "x": 459.8,
+   "y": 467.9,
+   "size": 12.8,
+   "postings": 228,
+   "region": 8
+  },
+  {
+   "skill": "Sass",
+   "x": 274.9,
+   "y": 668.3,
+   "size": 12.8,
+   "postings": 226,
+   "region": 4
+  },
+  {
+   "skill": "SIEM",
+   "x": 243.1,
+   "y": 84.2,
+   "size": 12.7,
+   "postings": 214,
+   "region": 3
+  },
+  {
+   "skill": "Microsoft Dynamics",
+   "x": 896.2,
+   "y": 311.1,
+   "size": 12.6,
+   "postings": 213,
+   "region": 7
+  },
+  {
+   "skill": "Cognos",
+   "x": 741.4,
+   "y": 175.7,
+   "size": 12.5,
+   "postings": 205,
+   "region": 5
+  },
+  {
+   "skill": "Penetration testing",
+   "x": 184.7,
+   "y": 59.7,
+   "size": 12.3,
+   "postings": 187,
+   "region": 3
+  },
+  {
+   "skill": "ServiceNow",
+   "x": 242.4,
+   "y": 200.0,
+   "size": 12.3,
+   "postings": 187,
+   "region": 3
+  },
+  {
+   "skill": "Swift",
+   "x": 461.0,
+   "y": 728.2,
+   "size": 12.2,
+   "postings": 178,
+   "region": 6
+  },
+  {
+   "skill": "CodeIgniter",
+   "x": 73.4,
+   "y": 671.7,
+   "size": 12.1,
+   "postings": 177,
+   "region": 4
+  },
+  {
+   "skill": "MATLAB",
+   "x": 461.9,
+   "y": 91.3,
+   "size": 12.1,
+   "postings": 173,
+   "region": 2
+  },
+  {
+   "skill": "Go",
+   "x": 250.5,
+   "y": 406.9,
+   "size": 11.9,
+   "postings": 163,
+   "region": 0
+  },
+  {
+   "skill": "Joomla",
+   "x": 55.9,
+   "y": 689.7,
+   "size": 11.9,
+   "postings": 162,
+   "region": 4
+  },
+  {
+   "skill": "Qlik",
+   "x": 787.0,
+   "y": 203.8,
+   "size": 11.8,
+   "postings": 156,
+   "region": 5
+  },
+  {
+   "skill": "Crystal Reports",
+   "x": 872.2,
+   "y": 171.1,
+   "size": 11.8,
+   "postings": 153,
+   "region": 5
+  },
+  {
+   "skill": "SEO",
+   "x": 163.3,
+   "y": 707.0,
+   "size": 11.8,
+   "postings": 153,
+   "region": 4
+  },
+  {
+   "skill": "API testing",
+   "x": 888.9,
+   "y": 592.4,
+   "size": 11.8,
+   "postings": 151,
+   "region": 1
+  },
+  {
+   "skill": "Google Cloud",
+   "x": 239.4,
+   "y": 461.3,
+   "size": 11.8,
+   "postings": 151,
+   "region": 0
+  },
+  {
+   "skill": "Django",
+   "x": 233.1,
+   "y": 576.3,
+   "size": 11.7,
+   "postings": 148,
+   "region": 4
+  },
+  {
+   "skill": "COBOL",
+   "x": 815.4,
+   "y": 48.6,
+   "size": 11.7,
+   "postings": 147,
+   "region": 5
+  },
+  {
+   "skill": "VBA",
+   "x": 724.8,
+   "y": 376.0,
+   "size": 11.5,
+   "postings": 136,
+   "region": 7
+  },
+  {
+   "skill": "Magento",
+   "x": 43.8,
+   "y": 668.0,
+   "size": 11.5,
+   "postings": 134,
+   "region": 4
+  },
+  {
+   "skill": "MicroStrategy",
+   "x": 727.3,
+   "y": 155.1,
+   "size": 11.3,
+   "postings": 126,
+   "region": 5
+  },
+  {
+   "skill": "SQLite",
+   "x": 427.3,
+   "y": 690.5,
+   "size": 11.3,
+   "postings": 125,
+   "region": 6
+  },
+  {
+   "skill": "Computer vision",
+   "x": 430.8,
+   "y": 85.2,
+   "size": 11.0,
+   "postings": 109,
+   "region": 2
+  },
+  {
+   "skill": "Kubernetes",
+   "x": 197.2,
+   "y": 406.1,
+   "size": 11.0,
+   "postings": 105,
+   "region": 0
+  },
+  {
+   "skill": "NLP",
+   "x": 473.0,
+   "y": 206.1,
+   "size": 10.8,
+   "postings": 99,
+   "region": 2
+  },
+  {
+   "skill": "Power BI",
+   "x": 881.9,
+   "y": 205.3,
+   "size": 10.8,
+   "postings": 97,
+   "region": 5
+  },
+  {
+   "skill": "GitLab",
+   "x": 747.5,
+   "y": 642.6,
+   "size": 10.6,
+   "postings": 87,
+   "region": 1
+  },
+  {
+   "skill": "DynamoDB",
+   "x": 409.5,
+   "y": 379.4,
+   "size": 10.6,
+   "postings": 85,
+   "region": 8
+  },
+  {
+   "skill": "Artificial intelligence",
+   "x": 448.1,
+   "y": 156.4,
+   "size": 10.4,
+   "postings": 77,
+   "region": 2
+  },
+  {
+   "skill": "Google Analytics",
+   "x": 140.0,
+   "y": 712.9,
+   "size": 10.4,
+   "postings": 77,
+   "region": 4
+  },
+  {
+   "skill": "Spring Boot",
+   "x": 877.0,
+   "y": 695.6,
+   "size": 10.4,
+   "postings": 76,
+   "region": 1
+  },
+  {
+   "skill": "Web accessibility",
+   "x": 282.4,
+   "y": 691.7,
+   "size": 10.3,
+   "postings": 73,
+   "region": 4
+  }
+ ]
+}

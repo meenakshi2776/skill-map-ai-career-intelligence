@@ -1,0 +1,22 @@
+{
+ "dice": {
+  "raw_rows": 22000,
+  "in_scope": 21110,
+  "too_short": 77,
+  "duplicates": 1476,
+  "kept": 19557,
+  "with_salary": 316,
+  "with_experience": 12424,
+  "with_skills": 19141
+ },
+ "naukri": {
+  "raw_rows": 22000,
+  "in_scope": 7111,
+  "too_short": 28,
+  "duplicates": 157,
+  "kept": 6926,
+  "with_salary": 972,
+  "with_experience": 6925,
+  "with_skills": 6682
+ }
+}

@@ -1,0 +1,406 @@
+role,skill,occupation,soc
+AI/ML Engineer,MLOps,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,AWS,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Ansible,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Hadoop,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Kafka,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Spark,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Shell scripting,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,C,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,C++,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Docker,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Git,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,GitHub,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Go,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,System monitoring,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Hugging Face,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Terraform,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,JavaScript,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Jenkins,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Kubernetes,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Generative AI,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Linux,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Azure,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Java,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Pandas,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Python,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,PyTorch,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,R,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Scala,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Scikit-learn,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Snowflake,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,SQL,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,TensorFlow,Computer and Information Research Scientists,15-1221.00
+AI/ML Engineer,Excel,Data Scientists,15-2051.00
+AI/ML Engineer,Power BI,Data Scientists,15-2051.00
+AI/ML Engineer,PowerPoint,Data Scientists,15-2051.00
+AI/ML Engineer,NumPy,Data Scientists,15-2051.00
+AI/ML Engineer,SAS,Data Scientists,15-2051.00
+AI/ML Engineer,Tableau,Data Scientists,15-2051.00
+AI/ML Engineer,MATLAB,Data Scientists,15-2051.00
+Data Scientist,AWS,Data Scientists,15-2051.00
+Data Scientist,Hadoop,Data Scientists,15-2051.00
+Data Scientist,Spark,Data Scientists,15-2051.00
+Data Scientist,C++,Data Scientists,15-2051.00
+Data Scientist,Git,Data Scientists,15-2051.00
+Data Scientist,Azure,Data Scientists,15-2051.00
+Data Scientist,Excel,Data Scientists,15-2051.00
+Data Scientist,Power BI,Data Scientists,15-2051.00
+Data Scientist,PowerPoint,Data Scientists,15-2051.00
+Data Scientist,NumPy,Data Scientists,15-2051.00
+Data Scientist,Pandas,Data Scientists,15-2051.00
+Data Scientist,Python,Data Scientists,15-2051.00
+Data Scientist,PyTorch,Data Scientists,15-2051.00
+Data Scientist,R,Data Scientists,15-2051.00
+Data Scientist,SAS,Data Scientists,15-2051.00
+Data Scientist,Scikit-learn,Data Scientists,15-2051.00
+Data Scientist,Snowflake,Data Scientists,15-2051.00
+Data Scientist,SQL,Data Scientists,15-2051.00
+Data Scientist,Tableau,Data Scientists,15-2051.00
+Data Scientist,TensorFlow,Data Scientists,15-2051.00
+Data Scientist,MATLAB,Data Scientists,15-2051.00
+Data Analyst,AWS,Business Intelligence Analysts,15-2051.01
+Data Analyst,Azure,Business Intelligence Analysts,15-2051.01
+Data Analyst,Excel,Business Intelligence Analysts,15-2051.01
+Data Analyst,Microsoft Office,Business Intelligence Analysts,15-2051.01
+Data Analyst,Power BI,Business Intelligence Analysts,15-2051.01
+Data Analyst,PowerPoint,Business Intelligence Analysts,15-2051.01
+Data Analyst,Python,Business Intelligence Analysts,15-2051.01
+Data Analyst,R,Business Intelligence Analysts,15-2051.01
+Data Analyst,Salesforce,Business Intelligence Analysts,15-2051.01
+Data Analyst,SAP,Business Intelligence Analysts,15-2051.01
+Data Analyst,SAS,Business Intelligence Analysts,15-2051.01
+Data Analyst,Snowflake,Business Intelligence Analysts,15-2051.01
+Data Analyst,SQL,Business Intelligence Analysts,15-2051.01
+Data Analyst,Tableau,Business Intelligence Analysts,15-2051.01
+Python Developer,AWS,Software Developers,15-1252.00
+Python Developer,Kafka,Software Developers,15-1252.00
+Python Developer,JIRA,Software Developers,15-1252.00
+Python Developer,C,Software Developers,15-1252.00
+Python Developer,C#,Software Developers,15-1252.00
+Python Developer,C++,Software Developers,15-1252.00
+Python Developer,CSS,Software Developers,15-1252.00
+Python Developer,Docker,Software Developers,15-1252.00
+Python Developer,Git,Software Developers,15-1252.00
+Python Developer,GitHub,Software Developers,15-1252.00
+Python Developer,Go,Software Developers,15-1252.00
+Python Developer,Angular,Software Developers,15-1252.00
+Python Developer,HTML,Software Developers,15-1252.00
+Python Developer,Terraform,Software Developers,15-1252.00
+Python Developer,JavaScript,Software Developers,15-1252.00
+Python Developer,Jenkins,Software Developers,15-1252.00
+Python Developer,Kubernetes,Software Developers,15-1252.00
+Python Developer,Linux,Software Developers,15-1252.00
+Python Developer,Azure,Software Developers,15-1252.00
+Python Developer,Node.js,Software Developers,15-1252.00
+Python Developer,NoSQL,Software Developers,15-1252.00
+Python Developer,Java,Software Developers,15-1252.00
+Python Developer,PostgreSQL,Software Developers,15-1252.00
+Python Developer,Python,Software Developers,15-1252.00
+Python Developer,React,Software Developers,15-1252.00
+Python Developer,REST APIs,Software Developers,15-1252.00
+Python Developer,Spring Boot,Software Developers,15-1252.00
+Python Developer,Spring,Software Developers,15-1252.00
+Python Developer,SQL,Software Developers,15-1252.00
+Python Developer,TypeScript,Software Developers,15-1252.00
+Backend Developer,AWS,Software Developers,15-1252.00
+Backend Developer,Kafka,Software Developers,15-1252.00
+Backend Developer,JIRA,Software Developers,15-1252.00
+Backend Developer,C,Software Developers,15-1252.00
+Backend Developer,C#,Software Developers,15-1252.00
+Backend Developer,C++,Software Developers,15-1252.00
+Backend Developer,CSS,Software Developers,15-1252.00
+Backend Developer,Docker,Software Developers,15-1252.00
+Backend Developer,Git,Software Developers,15-1252.00
+Backend Developer,GitHub,Software Developers,15-1252.00
+Backend Developer,Go,Software Developers,15-1252.00
+Backend Developer,Angular,Software Developers,15-1252.00
+Backend Developer,HTML,Software Developers,15-1252.00
+Backend Developer,Terraform,Software Developers,15-1252.00
+Backend Developer,JavaScript,Software Developers,15-1252.00
+Backend Developer,Jenkins,Software Developers,15-1252.00
+Backend Developer,Kubernetes,Software Developers,15-1252.00
+Backend Developer,Linux,Software Developers,15-1252.00
+Backend Developer,Azure,Software Developers,15-1252.00
+Backend Developer,Node.js,Software Developers,15-1252.00
+Backend Developer,NoSQL,Software Developers,15-1252.00
+Backend Developer,Java,Software Developers,15-1252.00
+Backend Developer,PostgreSQL,Software Developers,15-1252.00
+Backend Developer,Python,Software Developers,15-1252.00
+Backend Developer,React,Software Developers,15-1252.00
+Backend Developer,REST APIs,Software Developers,15-1252.00
+Backend Developer,Spring Boot,Software Developers,15-1252.00
+Backend Developer,Spring,Software Developers,15-1252.00
+Backend Developer,SQL,Software Developers,15-1252.00
+Backend Developer,TypeScript,Software Developers,15-1252.00
+Frontend Developer,AWS,Web Developers,15-1254.00
+Frontend Developer,Kafka,Web Developers,15-1254.00
+Frontend Developer,JIRA,Web Developers,15-1254.00
+Frontend Developer,C#,Web Developers,15-1254.00
+Frontend Developer,CSS,Web Developers,15-1254.00
+Frontend Developer,Docker,Web Developers,15-1254.00
+Frontend Developer,Git,Web Developers,15-1254.00
+Frontend Developer,GitHub,Web Developers,15-1254.00
+Frontend Developer,Go,Web Developers,15-1254.00
+Frontend Developer,Angular,Web Developers,15-1254.00
+Frontend Developer,GraphQL,Web Developers,15-1254.00
+Frontend Developer,HTML,Web Developers,15-1254.00
+Frontend Developer,JavaScript,Web Developers,15-1254.00
+Frontend Developer,JSON,Web Developers,15-1254.00
+Frontend Developer,Jenkins,Web Developers,15-1254.00
+Frontend Developer,jQuery,Web Developers,15-1254.00
+Frontend Developer,Kubernetes,Web Developers,15-1254.00
+Frontend Developer,Linux,Web Developers,15-1254.00
+Frontend Developer,Azure,Web Developers,15-1254.00
+Frontend Developer,MongoDB,Web Developers,15-1254.00
+Frontend Developer,MySQL,Web Developers,15-1254.00
+Frontend Developer,Node.js,Web Developers,15-1254.00
+Frontend Developer,NoSQL,Web Developers,15-1254.00
+Frontend Developer,Java,Web Developers,15-1254.00
+Frontend Developer,PHP,Web Developers,15-1254.00
+Frontend Developer,PostgreSQL,Web Developers,15-1254.00
+Frontend Developer,Python,Web Developers,15-1254.00
+Frontend Developer,React,Web Developers,15-1254.00
+Frontend Developer,REST APIs,Web Developers,15-1254.00
+Frontend Developer,Spring Boot,Web Developers,15-1254.00
+Frontend Developer,Spring,Web Developers,15-1254.00
+Frontend Developer,SQL,Web Developers,15-1254.00
+Frontend Developer,TypeScript,Web Developers,15-1254.00
+Frontend Developer,Vue.js,Web Developers,15-1254.00
+Frontend Developer,WordPress,Web Developers,15-1254.00
+Frontend Developer,Illustrator,Web and Digital Interface Designers,15-1255.00
+Frontend Developer,Photoshop,Web and Digital Interface Designers,15-1255.00
+Frontend Developer,Figma,Web and Digital Interface Designers,15-1255.00
+Full Stack Developer,AWS,Software Developers,15-1252.00
+Full Stack Developer,Kafka,Software Developers,15-1252.00
+Full Stack Developer,JIRA,Software Developers,15-1252.00
+Full Stack Developer,C,Software Developers,15-1252.00
+Full Stack Developer,C#,Software Developers,15-1252.00
+Full Stack Developer,C++,Software Developers,15-1252.00
+Full Stack Developer,CSS,Software Developers,15-1252.00
+Full Stack Developer,Docker,Software Developers,15-1252.00
+Full Stack Developer,Git,Software Developers,15-1252.00
+Full Stack Developer,GitHub,Software Developers,15-1252.00
+Full Stack Developer,Go,Software Developers,15-1252.00
+Full Stack Developer,Angular,Software Developers,15-1252.00
+Full Stack Developer,HTML,Software Developers,15-1252.00
+Full Stack Developer,Terraform,Software Developers,15-1252.00
+Full Stack Developer,JavaScript,Software Developers,15-1252.00
+Full Stack Developer,Jenkins,Software Developers,15-1252.00
+Full Stack Developer,Kubernetes,Software Developers,15-1252.00
+Full Stack Developer,Linux,Software Developers,15-1252.00
+Full Stack Developer,Azure,Software Developers,15-1252.00
+Full Stack Developer,Node.js,Software Developers,15-1252.00
+Full Stack Developer,NoSQL,Software Developers,15-1252.00
+Full Stack Developer,Java,Software Developers,15-1252.00
+Full Stack Developer,PostgreSQL,Software Developers,15-1252.00
+Full Stack Developer,Python,Software Developers,15-1252.00
+Full Stack Developer,React,Software Developers,15-1252.00
+Full Stack Developer,REST APIs,Software Developers,15-1252.00
+Full Stack Developer,Spring Boot,Software Developers,15-1252.00
+Full Stack Developer,Spring,Software Developers,15-1252.00
+Full Stack Developer,SQL,Software Developers,15-1252.00
+Full Stack Developer,TypeScript,Software Developers,15-1252.00
+Full Stack Developer,GraphQL,Web Developers,15-1254.00
+Full Stack Developer,JSON,Web Developers,15-1254.00
+Full Stack Developer,jQuery,Web Developers,15-1254.00
+Full Stack Developer,MongoDB,Web Developers,15-1254.00
+Full Stack Developer,MySQL,Web Developers,15-1254.00
+Full Stack Developer,PHP,Web Developers,15-1254.00
+Full Stack Developer,Vue.js,Web Developers,15-1254.00
+Full Stack Developer,WordPress,Web Developers,15-1254.00
+Cloud Engineer,AWS,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Ansible,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,JIRA,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Shell scripting,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,C++,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Docker,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Firewalls,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Git,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,GitHub,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Go,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Terraform,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,JavaScript,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Jenkins,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Kubernetes,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Linux,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Windows Server,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Azure,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,PowerShell,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Java,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,Python,Computer Systems Engineers/Architects,15-1299.08
+Cloud Engineer,SQL,Computer Systems Engineers/Architects,15-1299.08
+Cybersecurity Analyst,AWS,Information Security Analysts,15-1212.00
+Cybersecurity Analyst,Firewalls,Information Security Analysts,15-1212.00
+Cybersecurity Analyst,Linux,Information Security Analysts,15-1212.00
+Cybersecurity Analyst,Azure,Information Security Analysts,15-1212.00
+Cybersecurity Analyst,Excel,Information Security Analysts,15-1212.00
+Cybersecurity Analyst,Microsoft Office,Information Security Analysts,15-1212.00
+Cybersecurity Analyst,PowerPoint,Information Security Analysts,15-1212.00
+Cybersecurity Analyst,PowerShell,Information Security Analysts,15-1212.00
+Cybersecurity Analyst,Python,Information Security Analysts,15-1212.00
+Cybersecurity Analyst,Splunk,Information Security Analysts,15-1212.00
+Cybersecurity Analyst,Vulnerability management,Information Security Analysts,15-1212.00
+Cybersecurity Analyst,Unix,Information Security Analysts,15-1212.00
+Business Analyst,JIRA,Computer Systems Analysts,15-1211.00
+Business Analyst,Excel,Computer Systems Analysts,15-1211.00
+Business Analyst,Microsoft Office,Computer Systems Analysts,15-1211.00
+Business Analyst,Power BI,Computer Systems Analysts,15-1211.00
+Business Analyst,PowerPoint,Computer Systems Analysts,15-1211.00
+Business Analyst,SharePoint,Computer Systems Analysts,15-1211.00
+Business Analyst,Python,Computer Systems Analysts,15-1211.00
+Business Analyst,SAP,Computer Systems Analysts,15-1211.00
+Business Analyst,ServiceNow,Computer Systems Analysts,15-1211.00
+Business Analyst,SQL,Computer Systems Analysts,15-1211.00
+Data Engineer,AWS,Database Architects,15-1243.00
+Data Engineer,Kafka,Database Architects,15-1243.00
+Data Engineer,Spark,Database Architects,15-1243.00
+Data Engineer,Azure,Database Architects,15-1243.00
+Data Engineer,Excel,Database Architects,15-1243.00
+Data Engineer,Microsoft Office,Database Architects,15-1243.00
+Data Engineer,Power BI,Database Architects,15-1243.00
+Data Engineer,PowerPoint,Database Architects,15-1243.00
+Data Engineer,Java,Database Architects,15-1243.00
+Data Engineer,Python,Database Architects,15-1243.00
+Data Engineer,Snowflake,Database Architects,15-1243.00
+Data Engineer,SQL,Database Architects,15-1243.00
+Data Engineer,Tableau,Database Architects,15-1243.00
+DevOps Engineer,AWS,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Ansible,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,JIRA,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Shell scripting,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,C++,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Docker,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Firewalls,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Git,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,GitHub,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Go,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Terraform,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,JavaScript,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Jenkins,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Kubernetes,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Linux,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Windows Server,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Azure,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,PowerShell,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Java,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,Python,Computer Systems Engineers/Architects,15-1299.08
+DevOps Engineer,SQL,Computer Systems Engineers/Architects,15-1299.08
+Mobile Developer,AWS,Software Developers,15-1252.00
+Mobile Developer,Kafka,Software Developers,15-1252.00
+Mobile Developer,JIRA,Software Developers,15-1252.00
+Mobile Developer,C,Software Developers,15-1252.00
+Mobile Developer,C#,Software Developers,15-1252.00
+Mobile Developer,C++,Software Developers,15-1252.00
+Mobile Developer,CSS,Software Developers,15-1252.00
+Mobile Developer,Docker,Software Developers,15-1252.00
+Mobile Developer,Git,Software Developers,15-1252.00
+Mobile Developer,GitHub,Software Developers,15-1252.00
+Mobile Developer,Go,Software Developers,15-1252.00
+Mobile Developer,Angular,Software Developers,15-1252.00
+Mobile Developer,HTML,Software Developers,15-1252.00
+Mobile Developer,Terraform,Software Developers,15-1252.00
+Mobile Developer,JavaScript,Software Developers,15-1252.00
+Mobile Developer,Jenkins,Software Developers,15-1252.00
+Mobile Developer,Kubernetes,Software Developers,15-1252.00
+Mobile Developer,Linux,Software Developers,15-1252.00
+Mobile Developer,Azure,Software Developers,15-1252.00
+Mobile Developer,Node.js,Software Developers,15-1252.00
+Mobile Developer,NoSQL,Software Developers,15-1252.00
+Mobile Developer,Java,Software Developers,15-1252.00
+Mobile Developer,PostgreSQL,Software Developers,15-1252.00
+Mobile Developer,Python,Software Developers,15-1252.00
+Mobile Developer,React,Software Developers,15-1252.00
+Mobile Developer,REST APIs,Software Developers,15-1252.00
+Mobile Developer,Spring Boot,Software Developers,15-1252.00
+Mobile Developer,Spring,Software Developers,15-1252.00
+Mobile Developer,SQL,Software Developers,15-1252.00
+Mobile Developer,TypeScript,Software Developers,15-1252.00
+QA Engineer,AWS,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,Performance testing,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,Test automation,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,JIRA,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,C#,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,C++,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,Git,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,GitHub,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,JavaScript,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,Jenkins,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,Linux,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,Azure,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,Excel,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,Microsoft Office,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,Java,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,API testing,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,Python,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,REST APIs,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,Selenium,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,SQL,Software Quality Assurance Analysts and Testers,15-1253.00
+QA Engineer,Unit testing,Software Quality Assurance Analysts and Testers,15-1253.00
+UI/UX Designer,Illustrator,Web and Digital Interface Designers,15-1255.00
+UI/UX Designer,Photoshop,Web and Digital Interface Designers,15-1255.00
+UI/UX Designer,JIRA,Web and Digital Interface Designers,15-1255.00
+UI/UX Designer,CSS,Web and Digital Interface Designers,15-1255.00
+UI/UX Designer,Figma,Web and Digital Interface Designers,15-1255.00
+UI/UX Designer,Angular,Web and Digital Interface Designers,15-1255.00
+UI/UX Designer,HTML,Web and Digital Interface Designers,15-1255.00
+UI/UX Designer,JavaScript,Web and Digital Interface Designers,15-1255.00
+UI/UX Designer,React,Web and Digital Interface Designers,15-1255.00
+UI/UX Designer,TypeScript,Web and Digital Interface Designers,15-1255.00
+Network & Systems Engineer,AWS,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,Ansible,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,Shell scripting,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,Firewalls,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,Linux,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,Windows Server,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,Azure,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,Excel,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,Microsoft Office,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,PowerShell,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,SharePoint,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,Python,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,ServiceNow,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,SQL,Network and Computer Systems Administrators,15-1244.00
+Network & Systems Engineer,Unix,Network and Computer Systems Administrators,15-1244.00
+Database Administrator,AWS,Database Administrators,15-1242.00
+Database Administrator,Airflow,Database Administrators,15-1242.00
+Database Administrator,Hadoop,Database Administrators,15-1242.00
+Database Administrator,Kafka,Database Administrators,15-1242.00
+Database Administrator,Spark,Database Administrators,15-1242.00
+Database Administrator,JIRA,Database Administrators,15-1242.00
+Database Administrator,Git,Database Administrators,15-1242.00
+Database Administrator,GitHub,Database Administrators,15-1242.00
+Database Administrator,Terraform,Database Administrators,15-1242.00
+Database Administrator,Informatica,Database Administrators,15-1242.00
+Database Administrator,Kubernetes,Database Administrators,15-1242.00
+Database Administrator,Linux,Database Administrators,15-1242.00
+Database Administrator,Azure,Database Administrators,15-1242.00
+Database Administrator,Power BI,Database Administrators,15-1242.00
+Database Administrator,PowerShell,Database Administrators,15-1242.00
+Database Administrator,SQL Server,Database Administrators,15-1242.00
+Database Administrator,SSIS,Database Administrators,15-1242.00
+Database Administrator,MongoDB,Database Administrators,15-1242.00
+Database Administrator,MySQL,Database Administrators,15-1242.00
+Database Administrator,NoSQL,Database Administrators,15-1242.00
+Database Administrator,Oracle Database,Database Administrators,15-1242.00
+Database Administrator,Java,Database Administrators,15-1242.00
+Database Administrator,PL/SQL,Database Administrators,15-1242.00
+Database Administrator,PostgreSQL,Database Administrators,15-1242.00
+Database Administrator,Python,Database Administrators,15-1242.00
+Database Administrator,Salesforce,Database Administrators,15-1242.00
+Database Administrator,Scala,Database Administrators,15-1242.00
+Database Administrator,Shell scripting,Database Administrators,15-1242.00
+Database Administrator,Snowflake,Database Administrators,15-1242.00
+Database Administrator,SQL,Database Administrators,15-1242.00
+Database Administrator,Tableau,Database Administrators,15-1242.00
+Database Administrator,T-SQL,Database Administrators,15-1242.00
+Database Administrator,Unix,Database Administrators,15-1242.00
+Project Manager,AWS,Information Technology Project Managers,15-1299.09
+Project Manager,JIRA,Information Technology Project Managers,15-1299.09
+Project Manager,Azure,Information Technology Project Managers,15-1299.09
+Project Manager,Excel,Information Technology Project Managers,15-1299.09
+Project Manager,Microsoft Office,Information Technology Project Managers,15-1299.09
+Project Manager,PowerPoint,Information Technology Project Managers,15-1299.09
+Project Manager,SAP,Information Technology Project Managers,15-1299.09
+Project Manager,ServiceNow,Information Technology Project Managers,15-1299.09
+Project Manager,SQL,Information Technology Project Managers,15-1299.09

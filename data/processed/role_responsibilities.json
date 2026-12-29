@@ -1,0 +1,770 @@
+{
+ "AI/ML Engineer": {
+  "postings": 82,
+  "items": [
+   {
+    "topic": "machine learning",
+    "postings": 8,
+    "share": 0.0976,
+    "example": "Research and implement novel machine learning and statistical approaches"
+   },
+   {
+    "topic": "data integrity",
+    "postings": 3,
+    "share": 0.0366,
+    "example": "Design and develop data quality rules for Data Warehouse and Data Mart solutions to ensure data integrity levels are met"
+   }
+  ]
+ },
+ "Data Scientist": {
+  "postings": 111,
+  "items": [
+   {
+    "topic": "machine learning",
+    "postings": 6,
+    "share": 0.0541,
+    "example": "Research machine learning algorithms and implement by tailoring to particular business needs and tested on large datasets"
+   },
+   {
+    "topic": "data scientists",
+    "postings": 4,
+    "share": 0.036,
+    "example": "Review and guide the daily findings of a team of data scientists"
+   },
+   {
+    "topic": "predictive models",
+    "postings": 4,
+    "share": 0.036,
+    "example": "Build predictive models and apply data science techniques to address business questions"
+   }
+  ]
+ },
+ "Data Analyst": {
+  "postings": 863,
+  "items": [
+   {
+    "topic": "data analysis",
+    "postings": 18,
+    "share": 0.0209,
+    "example": "Write queries to analyze exceptions, patterns and other data analysis"
+   },
+   {
+    "topic": "business intelligence",
+    "postings": 15,
+    "share": 0.0174,
+    "example": "Deliver, maintain, and troubleshoot as well as enhance BI functionality and apply the toolset for Business Intelligence / Data Warehouse solutions3"
+   },
+   {
+    "topic": "reports dashboards",
+    "postings": 7,
+    "share": 0.0081,
+    "example": "Document specifications for business intelligence or information technology (IT) reports, dashboards, or other outputs"
+   },
+   {
+    "topic": "decision making",
+    "postings": 6,
+    "share": 0.007,
+    "example": "Produce dashboards and reports that are easily usable in decision making"
+   },
+   {
+    "topic": "sql server",
+    "postings": 9,
+    "share": 0.0104,
+    "example": "Develop complex SQL queries against various data sources like SQL server, note pads"
+   },
+   {
+    "topic": "process improvement",
+    "postings": 6,
+    "share": 0.007,
+    "example": "Identify and recommend opportunities for process improvement, enhanced data integrity, and increased efficiency"
+   },
+   {
+    "topic": "project management",
+    "postings": 9,
+    "share": 0.0104,
+    "example": "Lead program management support functions in project management, analytics, process improvement, and etc"
+   }
+  ]
+ },
+ "Python Developer": {
+  "postings": 190,
+  "items": [
+   {
+    "topic": "system integration",
+    "postings": 3,
+    "share": 0.0158,
+    "example": "Perform unit testing and system integration testing of the newly developed functionality"
+   },
+   {
+    "topic": "newly developed",
+    "postings": 3,
+    "share": 0.0158,
+    "example": "Perform unit testing and system integration testing of the newly developed functionalities"
+   },
+   {
+    "topic": "back end",
+    "postings": 3,
+    "share": 0.0158,
+    "example": "Develop product enhancements in the server back-end in the Python/Django stack"
+   },
+   {
+    "topic": "python django",
+    "postings": 3,
+    "share": 0.0158,
+    "example": "Manage, support, maintain and update Python, Django and Django CMS software"
+   },
+   {
+    "topic": "unit testing",
+    "postings": 3,
+    "share": 0.0158,
+    "example": "Perform unit testing and system integration testing of the newly developed functionalities Qualifications"
+   }
+  ]
+ },
+ "Backend Developer": {
+  "postings": 3386,
+  "items": [
+   {
+    "topic": "code reviews",
+    "postings": 44,
+    "share": 0.013,
+    "example": "Perform code reviews and do unit testing"
+   },
+   {
+    "topic": "web applications",
+    "postings": 33,
+    "share": 0.0097,
+    "example": "Investigate, evaluate, and present new technologies for use with web applications/services"
+   },
+   {
+    "topic": "unit tests",
+    "postings": 25,
+    "share": 0.0074,
+    "example": "Perform functional design review, code reviews & unit tests"
+   },
+   {
+    "topic": "technical specifications",
+    "postings": 23,
+    "share": 0.0068,
+    "example": "Create technical specifications; code functional components; conduct code reviews"
+   },
+   {
+    "topic": "software development",
+    "postings": 29,
+    "share": 0.0086,
+    "example": "Lead and mentor other software development team members in software implementation"
+   }
+  ]
+ },
+ "Frontend Developer": {
+  "postings": 1048,
+  "items": [
+   {
+    "topic": "front end",
+    "postings": 21,
+    "share": 0.02,
+    "example": "Develop and optimize front-end UI to ensure web applications are in cross-browser environments"
+   },
+   {
+    "topic": "web based",
+    "postings": 13,
+    "share": 0.0124,
+    "example": "Develop web- based user interfaces using HTML, CSS, and JavaScript"
+   },
+   {
+    "topic": "user interfaces",
+    "postings": 12,
+    "share": 0.0115,
+    "example": "Translate UI/UX wireframes to working user interfaces"
+   },
+   {
+    "topic": "cross browser",
+    "postings": 11,
+    "share": 0.0105,
+    "example": "Develop user interfaces, engineer cross-device, cross-browser compliant code"
+   },
+   {
+    "topic": "html css",
+    "postings": 11,
+    "share": 0.0105,
+    "example": "Create web page front end with use of JavaScript, HTML5, CSS3, & Sass (specifically Angular.js & AngularUI (Bootstrap)"
+   },
+   {
+    "topic": "reusable code",
+    "postings": 9,
+    "share": 0.0086,
+    "example": "Build reusable code and libraries for future use"
+   },
+   {
+    "topic": "client side",
+    "postings": 8,
+    "share": 0.0076,
+    "example": "Create elegant and performant client-side application code"
+   }
+  ]
+ },
+ "Full Stack Developer": {
+  "postings": 324,
+  "items": [
+   {
+    "topic": "product managers",
+    "postings": 6,
+    "share": 0.0185,
+    "example": "Collaborate with a small, talented team of designers, product managers, and engineers, in this fast growing tech company"
+   },
+   {
+    "topic": "growing tech",
+    "postings": 5,
+    "share": 0.0154,
+    "example": "Collaborate with a small, talented team of Designers, Product Managers, and Engineers, in this fast growing tech company"
+   },
+   {
+    "topic": "existing web",
+    "postings": 5,
+    "share": 0.0154,
+    "example": "Maintain, enhance & support existing web applications & services"
+   },
+   {
+    "topic": "peer groups",
+    "postings": 5,
+    "share": 0.0154,
+    "example": "Troubleshoot programming problems independently and in peer groups"
+   },
+   {
+    "topic": "full stack",
+    "postings": 4,
+    "share": 0.0123,
+    "example": "Create and maintain code and scripts across the full stack of software development including UI, business logic and database"
+   },
+   {
+    "topic": "unit tests",
+    "postings": 4,
+    "share": 0.0123,
+    "example": "Write unit tests for new and existing code6"
+   },
+   {
+    "topic": "cutting edge",
+    "postings": 3,
+    "share": 0.0093,
+    "example": "Investigate and incorporate the latest and most cutting-edge Web technologies into the infrastructure"
+   }
+  ]
+ },
+ "Cloud Engineer": {
+  "postings": 508,
+  "items": [
+   {
+    "topic": "cloud based",
+    "postings": 11,
+    "share": 0.0217,
+    "example": "Design, develop, deploy and maintain cloud based solutions using Azure or AWS"
+   },
+   {
+    "topic": "large scale",
+    "postings": 7,
+    "share": 0.0138,
+    "example": "Architect and build large scale applications with business and IT leadership throughout the strategic planning process"
+   },
+   {
+    "topic": "data center",
+    "postings": 6,
+    "share": 0.0118,
+    "example": "Perform data center activities, including physical installation and cabling of new hardwareHardworking and ability to learn"
+   },
+   {
+    "topic": "using aws",
+    "postings": 5,
+    "share": 0.0098,
+    "example": "Build policies for access control and user profiles using AWS IAM, S3 controls with bucket policies"
+   },
+   {
+    "topic": "system performance",
+    "postings": 5,
+    "share": 0.0098,
+    "example": "Monitor system performance and reliability over timeThanks,Varun"
+   },
+   {
+    "topic": "reference architectures",
+    "postings": 4,
+    "share": 0.0079,
+    "example": "Create functional design specifications, reference architectures, and assist with other project deliverables as needed"
+   },
+   {
+    "topic": "hpc compute",
+    "postings": 4,
+    "share": 0.0079,
+    "example": "Support for HPC compute clusters running SGE in AWS is a plus"
+   }
+  ]
+ },
+ "Cybersecurity Analyst": {
+  "postings": 921,
+  "items": [
+   {
+    "topic": "information security",
+    "postings": 68,
+    "share": 0.0738,
+    "example": "Provide support to plan, coordinate, and implement the organization's information security"
+   },
+   {
+    "topic": "incident response",
+    "postings": 29,
+    "share": 0.0315,
+    "example": "Manage security incident response process and produce incident reports for security related issues"
+   },
+   {
+    "topic": "risk assessments",
+    "postings": 18,
+    "share": 0.0195,
+    "example": "Conduct security risk assessments that analyzed both security controls and technical vulnerabilities"
+   },
+   {
+    "topic": "penetration testing",
+    "postings": 13,
+    "share": 0.0141,
+    "example": "Conduct security assessments, penetration testing, and manage identified issues to resolution"
+   },
+   {
+    "topic": "policies standards",
+    "postings": 11,
+    "share": 0.0119,
+    "example": "Ensure new products and technologies conform to information security policies, standards and best practices"
+   },
+   {
+    "topic": "business units",
+    "postings": 11,
+    "share": 0.0119,
+    "example": "Provide information security architecture leadership and consulting to business units for the development of solutions to manage information security risk"
+   },
+   {
+    "topic": "intrusion detection",
+    "postings": 9,
+    "share": 0.0098,
+    "example": "Monitor, analyze and respond to information security events, including events from intrusion detection systems (IDS) and anti-virus protection"
+   }
+  ]
+ },
+ "Business Analyst": {
+  "postings": 822,
+  "items": [
+   {
+    "topic": "business requirements",
+    "postings": 50,
+    "share": 0.0608,
+    "example": "Create specifications for systems to meet business requirements"
+   },
+   {
+    "topic": "use cases",
+    "postings": 28,
+    "share": 0.0341,
+    "example": "Create business requirements document, functional specifications documents, use cases"
+   },
+   {
+    "topic": "user acceptance",
+    "postings": 21,
+    "share": 0.0255,
+    "example": "Support user acceptance testing and go live"
+   },
+   {
+    "topic": "functional specifications",
+    "postings": 19,
+    "share": 0.0231,
+    "example": "Gather and develop business requirements and employ strong analytical and listening skills to understand and translate to functional specifications"
+   },
+   {
+    "topic": "test plans",
+    "postings": 27,
+    "share": 0.0328,
+    "example": "Manage multiple phases of testing, including writing test plans and test scripts, performing system testing and supporting user acceptance testing"
+   },
+   {
+    "topic": "process flows",
+    "postings": 15,
+    "share": 0.0182,
+    "example": "Provide technical documentation, including technical specs, business requirements, process flows, change requests and data audit reports.6"
+   },
+   {
+    "topic": "change management",
+    "postings": 17,
+    "share": 0.0207,
+    "example": "Coordinate internal staffInfluence cooperationExceptional communication skillsMost important, Business Process Management, BPM, Change Management"
+   }
+  ]
+ },
+ "Data Engineer": {
+  "postings": 885,
+  "items": [
+   {
+    "topic": "data integration",
+    "postings": 29,
+    "share": 0.0328,
+    "example": "Perform or Assist in Data Integration Design and Documentation 2"
+   },
+   {
+    "topic": "source systems",
+    "postings": 11,
+    "share": 0.0124,
+    "example": "Develop/Maintain/Support new and existing data flows from multiple source systems into the Business Objects Data Warehouse"
+   },
+   {
+    "topic": "business intelligence",
+    "postings": 10,
+    "share": 0.0113,
+    "example": "Deliver, maintain, and troubleshoot as well as enhance BI functionality and apply the toolset for Business Intelligence / Data Warehouse solutions3"
+   },
+   {
+    "topic": "large scale",
+    "postings": 10,
+    "share": 0.0113,
+    "example": "Provide technical leadership for design and development of large scale cluster data processing systems"
+   },
+   {
+    "topic": "real time",
+    "postings": 8,
+    "share": 0.009,
+    "example": "Design and develop real-time and batch integration to consume and publish data from various applications into data warehouse"
+   },
+   {
+    "topic": "etl processes",
+    "postings": 7,
+    "share": 0.0079,
+    "example": "Design, develop, maintain cross-platform ETL processes and MapReduce/Hive data processing workflows"
+   },
+   {
+    "topic": "eco system",
+    "postings": 6,
+    "share": 0.0068,
+    "example": "Provide hands-on leadership for the design and development of ETL data flows using Hadoop and Spark ECO system components"
+   }
+  ]
+ },
+ "DevOps Engineer": {
+  "postings": 470,
+  "items": [
+   {
+    "topic": "continuous integration",
+    "postings": 16,
+    "share": 0.034,
+    "example": "Develop and maintain Build, Deployment, and Continuous Integration systems"
+   },
+   {
+    "topic": "operating system",
+    "postings": 8,
+    "share": 0.017,
+    "example": "Write scripts to produce repeatable processes such as installing an operating system, configuring server, configuring load balancers, etc"
+   },
+   {
+    "topic": "configuration management",
+    "postings": 8,
+    "share": 0.017,
+    "example": "Lead efforts in automation, continuous deployment, and configuration management"
+   },
+   {
+    "topic": "production environments",
+    "postings": 7,
+    "share": 0.0149,
+    "example": "Provide end to end support services to all non-production environments"
+   },
+   {
+    "topic": "monitoring tools",
+    "postings": 7,
+    "share": 0.0149,
+    "example": "Monitor applications with Application Performance Monitoring tools"
+   },
+   {
+    "topic": "development teams",
+    "postings": 9,
+    "share": 0.0191,
+    "example": "Provide technical expertise to development teams on integration/configuration of load balancers, encryption, application security, middleware and web servers"
+   },
+   {
+    "topic": "through automation",
+    "postings": 5,
+    "share": 0.0106,
+    "example": "Identify opportunities to streamline the release pipeline through automation/tooling"
+   }
+  ]
+ },
+ "Mobile Developer": {
+  "postings": 843,
+  "items": [
+   {
+    "topic": "cross functional",
+    "postings": 26,
+    "share": 0.0308,
+    "example": "Collaborate with cross-functional teams to define, design, and ship new features 4"
+   },
+   {
+    "topic": "advanced applications",
+    "postings": 17,
+    "share": 0.0202,
+    "example": "Design and build advanced applications for the iOS platform"
+   },
+   {
+    "topic": "ios platform",
+    "postings": 13,
+    "share": 0.0154,
+    "example": "Design and build advanced applications for the IOS platform"
+   },
+   {
+    "topic": "user interfaces",
+    "postings": 11,
+    "share": 0.013,
+    "example": "Create compelling device specific user interfaces and experiences"
+   },
+   {
+    "topic": "fix bugs",
+    "postings": 9,
+    "share": 0.0107,
+    "example": "Identify and correct bottlenecks and fix bugs 5"
+   },
+   {
+    "topic": "product management",
+    "postings": 10,
+    "share": 0.0119,
+    "example": "Collaborate with product management, design and QA teams to ensure technical success of the product"
+   },
+   {
+    "topic": "correct bottlenecks",
+    "postings": 8,
+    "share": 0.0095,
+    "example": "Identify and correct bottlenecks and fix bugs"
+   }
+  ]
+ },
+ "QA Engineer": {
+  "postings": 1544,
+  "items": [
+   {
+    "topic": "test cases",
+    "postings": 112,
+    "share": 0.0725,
+    "example": "Create test plans, test cases and test scripts"
+   },
+   {
+    "topic": "regression testing",
+    "postings": 16,
+    "share": 0.0104,
+    "example": "Assist the Automation Engineer in determining test cases to be scripted and utilized in smoke / regression testing"
+   },
+   {
+    "topic": "automated tests",
+    "postings": 12,
+    "share": 0.0078,
+    "example": "Translate existing manual regression test cases into automated tests"
+   },
+   {
+    "topic": "automation framework",
+    "postings": 12,
+    "share": 0.0078,
+    "example": "Automate these test cases, maintain the automation framework, execute on regular basis"
+   },
+   {
+    "topic": "defect tracking",
+    "postings": 11,
+    "share": 0.0071,
+    "example": "Lead defect analysis/reporting, prepare test scenarios and scripts, and defect tracking system"
+   },
+   {
+    "topic": "continuous integration",
+    "postings": 10,
+    "share": 0.0065,
+    "example": "Integrate automated test suites into source control and Continuous Integration"
+   },
+   {
+    "topic": "functional requirements",
+    "postings": 11,
+    "share": 0.0071,
+    "example": "Translate business/functional requirements to test cases"
+   }
+  ]
+ },
+ "UI/UX Designer": {
+  "postings": 627,
+  "items": [
+   {
+    "topic": "user interface",
+    "postings": 9,
+    "share": 0.0144,
+    "example": "Identify visual user interface requirements and define design approach"
+   },
+   {
+    "topic": "social media",
+    "postings": 8,
+    "share": 0.0128,
+    "example": "Develop radically new designs for social media marketing and website.\u00e2?\u00ac\u00e2??"
+   },
+   {
+    "topic": "usability studies",
+    "postings": 6,
+    "share": 0.0096,
+    "example": "Collaborate on user research and usability studies to understand customer behavior, refine design approaches, and validate solutions"
+   },
+   {
+    "topic": "html css",
+    "postings": 6,
+    "share": 0.0096,
+    "example": "design, layout and publishing (NOT administration or installation) (7 Years) HTML + CSS (7 Years) Adobe Creative Suite (Photoshop & Illustrator) (7 Years) Graphic Design"
+   },
+   {
+    "topic": "style guides",
+    "postings": 5,
+    "share": 0.008,
+    "example": "Design documentation samples are required (example: red-lines or style guides)"
+   },
+   {
+    "topic": "design solutions",
+    "postings": 5,
+    "share": 0.008,
+    "example": "Deliver visual design solutions for new features and product requirements that fit with both brand and platform consistency"
+   },
+   {
+    "topic": "product teams",
+    "postings": 4,
+    "share": 0.0064,
+    "example": "Collaborate with product teams to remediate issues identified from research"
+   }
+  ]
+ },
+ "Network & Systems Engineer": {
+  "postings": 1820,
+  "items": [
+   {
+    "topic": "network infrastructure",
+    "postings": 37,
+    "share": 0.0203,
+    "example": "Design, deploy, and optimize new network infrastructure"
+   },
+   {
+    "topic": "active directory",
+    "postings": 27,
+    "share": 0.0148,
+    "example": "Maintain and support the Windows server environment including Active Directory"
+   },
+   {
+    "topic": "data center",
+    "postings": 26,
+    "share": 0.0143,
+    "example": "Design of complex LAN/WAN and Data Center infrastructureSystems integration of UNIX and NT systems"
+   },
+   {
+    "topic": "lan wan",
+    "postings": 26,
+    "share": 0.0143,
+    "example": "Install, configure and maintain all LAN/WAN hardware and cabling"
+   },
+   {
+    "topic": "operating systems",
+    "postings": 24,
+    "share": 0.0132,
+    "example": "Analyze problems with network equipment and operating systems"
+   },
+   {
+    "topic": "routers switches",
+    "postings": 21,
+    "share": 0.0115,
+    "example": "Maintain network infrastructure e.g. routers, switches, firewall"
+   },
+   {
+    "topic": "capacity planning",
+    "postings": 25,
+    "share": 0.0137,
+    "example": "Provide capacity planning for the application and performance management on the network"
+   }
+  ]
+ },
+ "Database Administrator": {
+  "postings": 688,
+  "items": [
+   {
+    "topic": "sql server",
+    "postings": 22,
+    "share": 0.032,
+    "example": "Develop complex stored procedures, views and functions on MS SQL Server utilizing TSQL experience"
+   },
+   {
+    "topic": "data models",
+    "postings": 17,
+    "share": 0.0247,
+    "example": "Build/enhance data models and database architecture for Enterprise data Model"
+   },
+   {
+    "topic": "stored procedures",
+    "postings": 17,
+    "share": 0.0247,
+    "example": "Optimize existing SQL queries and stored procedures"
+   },
+   {
+    "topic": "capacity planning",
+    "postings": 12,
+    "share": 0.0174,
+    "example": "Perform capacity planning work on Production, UA, QA, DEV and DR environments"
+   },
+   {
+    "topic": "maintain database",
+    "postings": 10,
+    "share": 0.0145,
+    "example": "Monitor, maintain database systems and troubleshoot problems that may arise"
+   },
+   {
+    "topic": "performance issues",
+    "postings": 9,
+    "share": 0.0131,
+    "example": "Troubleshoot and resolve SQL database performance issues and errors using profile traces and other tools"
+   },
+   {
+    "topic": "recovery strategy",
+    "postings": 7,
+    "share": 0.0102,
+    "example": "Create and build a DB disaster recovery strategy"
+   }
+  ]
+ },
+ "Project Manager": {
+  "postings": 1311,
+  "items": [
+   {
+    "topic": "project management",
+    "postings": 55,
+    "share": 0.042,
+    "example": "Provide successful project management and delivery for a variety of projects"
+   },
+   {
+    "topic": "status reports",
+    "postings": 21,
+    "share": 0.016,
+    "example": "Provide support in the development of weekly status reports, dashboards and other communications.experience in a project management role"
+   },
+   {
+    "topic": "meeting minutes",
+    "postings": 11,
+    "share": 0.0084,
+    "example": "Maintain up to date project related documentation on Share Point- project plans, validation documents, RAID logs, meeting minutes, etc"
+   },
+   {
+    "topic": "cross functional",
+    "postings": 20,
+    "share": 0.0153,
+    "example": "Track each project schedule and create a project plan with input from the cross-functional team"
+   },
+   {
+    "topic": "action items",
+    "postings": 10,
+    "share": 0.0076,
+    "example": "Identify and follow-up with owners of tasks and action items"
+   },
+   {
+    "topic": "within budget",
+    "postings": 9,
+    "share": 0.0069,
+    "example": "Monitor progress to ensure on time, on track and within budget project delivery"
+   },
+   {
+    "topic": "critical path",
+    "postings": 9,
+    "share": 0.0069,
+    "example": "Identify and manage project dependencies and critical path"
+   }
+  ]
+ }
+}

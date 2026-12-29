@@ -1,0 +1,4118 @@
+date,country,sector,index
+2020-02-07,AU,Data & Analytics,101.2
+2020-02-21,AU,Data & Analytics,103.9
+2020-03-06,AU,Data & Analytics,101.9
+2020-03-20,AU,Data & Analytics,95.7
+2020-04-03,AU,Data & Analytics,57.9
+2020-04-17,AU,Data & Analytics,43.4
+2020-05-01,AU,Data & Analytics,39.4
+2020-05-15,AU,Data & Analytics,40.3
+2020-05-29,AU,Data & Analytics,43.0
+2020-06-12,AU,Data & Analytics,42.4
+2020-06-26,AU,Data & Analytics,48.3
+2020-07-10,AU,Data & Analytics,53.2
+2020-07-24,AU,Data & Analytics,61.6
+2020-08-07,AU,Data & Analytics,64.8
+2020-08-21,AU,Data & Analytics,65.6
+2020-09-04,AU,Data & Analytics,66.0
+2020-09-18,AU,Data & Analytics,65.1
+2020-10-02,AU,Data & Analytics,75.6
+2020-10-16,AU,Data & Analytics,87.1
+2020-10-30,AU,Data & Analytics,88.1
+2020-11-13,AU,Data & Analytics,102.0
+2020-11-27,AU,Data & Analytics,107.3
+2020-12-11,AU,Data & Analytics,119.0
+2020-12-25,AU,Data & Analytics,115.0
+2021-01-08,AU,Data & Analytics,115.8
+2021-01-22,AU,Data & Analytics,108.7
+2021-02-05,AU,Data & Analytics,110.8
+2021-02-19,AU,Data & Analytics,129.9
+2021-03-05,AU,Data & Analytics,138.8
+2021-03-19,AU,Data & Analytics,139.8
+2021-04-02,AU,Data & Analytics,144.9
+2021-04-16,AU,Data & Analytics,142.7
+2021-04-30,AU,Data & Analytics,155.6
+2021-05-14,AU,Data & Analytics,156.6
+2021-05-28,AU,Data & Analytics,157.7
+2021-06-11,AU,Data & Analytics,173.9
+2021-06-25,AU,Data & Analytics,175.1
+2021-07-09,AU,Data & Analytics,179.3
+2021-07-23,AU,Data & Analytics,189.4
+2021-08-06,AU,Data & Analytics,187.9
+2021-08-20,AU,Data & Analytics,206.6
+2021-09-03,AU,Data & Analytics,197.8
+2021-09-17,AU,Data & Analytics,197.9
+2021-10-01,AU,Data & Analytics,200.6
+2021-10-15,AU,Data & Analytics,204.6
+2021-10-29,AU,Data & Analytics,212.2
+2021-11-12,AU,Data & Analytics,220.4
+2021-11-26,AU,Data & Analytics,217.3
+2021-12-10,AU,Data & Analytics,216.9
+2021-12-24,AU,Data & Analytics,208.9
+2022-01-07,AU,Data & Analytics,205.5
+2022-01-21,AU,Data & Analytics,219.0
+2022-02-04,AU,Data & Analytics,229.9
+2022-02-18,AU,Data & Analytics,236.6
+2022-03-04,AU,Data & Analytics,227.1
+2022-03-18,AU,Data & Analytics,230.5
+2022-04-01,AU,Data & Analytics,225.5
+2022-04-15,AU,Data & Analytics,219.6
+2022-04-29,AU,Data & Analytics,218.7
+2022-05-13,AU,Data & Analytics,222.4
+2022-05-27,AU,Data & Analytics,225.5
+2022-06-10,AU,Data & Analytics,218.7
+2022-06-24,AU,Data & Analytics,225.9
+2022-07-08,AU,Data & Analytics,223.8
+2022-07-22,AU,Data & Analytics,231.1
+2022-08-05,AU,Data & Analytics,211.0
+2022-08-19,AU,Data & Analytics,216.4
+2022-09-02,AU,Data & Analytics,208.6
+2022-09-16,AU,Data & Analytics,204.3
+2022-09-30,AU,Data & Analytics,206.1
+2022-10-14,AU,Data & Analytics,205.8
+2022-10-28,AU,Data & Analytics,211.2
+2022-11-11,AU,Data & Analytics,211.9
+2022-11-25,AU,Data & Analytics,199.0
+2022-12-09,AU,Data & Analytics,189.8
+2022-12-23,AU,Data & Analytics,178.2
+2023-01-06,AU,Data & Analytics,172.0
+2023-01-20,AU,Data & Analytics,171.3
+2023-02-03,AU,Data & Analytics,163.1
+2023-02-17,AU,Data & Analytics,159.9
+2023-03-03,AU,Data & Analytics,153.8
+2023-03-17,AU,Data & Analytics,157.7
+2023-03-31,AU,Data & Analytics,152.8
+2023-04-14,AU,Data & Analytics,147.6
+2023-04-28,AU,Data & Analytics,151.4
+2023-05-12,AU,Data & Analytics,146.8
+2023-05-26,AU,Data & Analytics,149.9
+2023-06-09,AU,Data & Analytics,147.7
+2023-06-23,AU,Data & Analytics,136.2
+2023-07-07,AU,Data & Analytics,118.8
+2023-07-21,AU,Data & Analytics,125.5
+2023-08-04,AU,Data & Analytics,125.1
+2023-08-18,AU,Data & Analytics,117.7
+2023-09-01,AU,Data & Analytics,119.2
+2023-09-15,AU,Data & Analytics,112.3
+2023-09-29,AU,Data & Analytics,109.8
+2023-10-13,AU,Data & Analytics,104.1
+2023-10-27,AU,Data & Analytics,107.0
+2023-11-10,AU,Data & Analytics,104.7
+2023-11-24,AU,Data & Analytics,102.7
+2023-12-08,AU,Data & Analytics,103.4
+2023-12-22,AU,Data & Analytics,101.1
+2024-01-05,AU,Data & Analytics,104.2
+2024-01-19,AU,Data & Analytics,101.6
+2024-02-02,AU,Data & Analytics,100.3
+2024-02-16,AU,Data & Analytics,104.3
+2024-03-01,AU,Data & Analytics,107.0
+2024-03-15,AU,Data & Analytics,106.4
+2024-03-29,AU,Data & Analytics,101.9
+2024-04-12,AU,Data & Analytics,101.0
+2024-04-26,AU,Data & Analytics,97.5
+2024-05-10,AU,Data & Analytics,95.9
+2024-05-24,AU,Data & Analytics,92.9
+2024-06-07,AU,Data & Analytics,90.7
+2024-06-21,AU,Data & Analytics,93.1
+2024-07-05,AU,Data & Analytics,92.1
+2024-07-19,AU,Data & Analytics,94.2
+2024-08-02,AU,Data & Analytics,91.8
+2024-08-16,AU,Data & Analytics,91.3
+2024-08-30,AU,Data & Analytics,86.8
+2024-09-13,AU,Data & Analytics,94.0
+2024-09-27,AU,Data & Analytics,95.5
+2024-10-11,AU,Data & Analytics,99.5
+2024-10-25,AU,Data & Analytics,102.8
+2024-11-08,AU,Data & Analytics,100.9
+2024-11-22,AU,Data & Analytics,99.9
+2024-12-06,AU,Data & Analytics,95.6
+2024-12-20,AU,Data & Analytics,96.0
+2025-01-03,AU,Data & Analytics,104.5
+2025-01-17,AU,Data & Analytics,101.5
+2025-01-31,AU,Data & Analytics,97.2
+2025-02-14,AU,Data & Analytics,95.1
+2025-02-28,AU,Data & Analytics,92.2
+2025-03-14,AU,Data & Analytics,90.2
+2025-03-28,AU,Data & Analytics,96.0
+2025-04-11,AU,Data & Analytics,98.7
+2025-04-25,AU,Data & Analytics,94.3
+2025-05-09,AU,Data & Analytics,93.6
+2025-05-23,AU,Data & Analytics,94.5
+2025-06-06,AU,Data & Analytics,94.0
+2025-06-20,AU,Data & Analytics,96.7
+2025-07-04,AU,Data & Analytics,106.6
+2025-07-18,AU,Data & Analytics,97.3
+2025-08-01,AU,Data & Analytics,91.5
+2025-08-15,AU,Data & Analytics,96.5
+2025-08-29,AU,Data & Analytics,97.3
+2025-09-12,AU,Data & Analytics,85.8
+2025-09-26,AU,Data & Analytics,77.2
+2025-10-10,AU,Data & Analytics,80.5
+2025-10-24,AU,Data & Analytics,92.2
+2025-11-07,AU,Data & Analytics,93.0
+2025-11-21,AU,Data & Analytics,90.8
+2025-12-05,AU,Data & Analytics,90.3
+2025-12-19,AU,Data & Analytics,99.3
+2026-01-02,AU,Data & Analytics,105.2
+2026-01-16,AU,Data & Analytics,100.8
+2026-01-30,AU,Data & Analytics,101.0
+2026-02-13,AU,Data & Analytics,102.1
+2026-02-27,AU,Data & Analytics,101.2
+2026-03-13,AU,Data & Analytics,101.2
+2026-03-27,AU,Data & Analytics,99.2
+2026-04-10,AU,Data & Analytics,100.9
+2026-04-24,AU,Data & Analytics,106.1
+2026-05-08,AU,Data & Analytics,101.6
+2026-05-22,AU,Data & Analytics,98.2
+2026-06-05,AU,Data & Analytics,89.5
+2026-06-19,AU,Data & Analytics,86.4
+2026-07-03,AU,Data & Analytics,90.0
+2026-07-17,AU,Data & Analytics,87.3
+2026-07-31,AU,Data & Analytics,79.7
+2026-08-14,AU,Data & Analytics,85.1
+2026-08-28,AU,Data & Analytics,76.6
+2026-09-11,AU,Data & Analytics,74.0
+2026-09-25,AU,Data & Analytics,76.7
+2026-10-09,AU,Data & Analytics,70.3
+2026-10-23,AU,Data & Analytics,78.0
+2026-11-06,AU,Data & Analytics,77.6
+2026-11-20,AU,Data & Analytics,75.3
+2026-12-04,AU,Data & Analytics,73.8
+2020-02-07,AU,"IT Infrastructure, Operations & Support",100.0
+2020-02-21,AU,"IT Infrastructure, Operations & Support",98.6
+2020-03-06,AU,"IT Infrastructure, Operations & Support",95.8
+2020-03-20,AU,"IT Infrastructure, Operations & Support",87.5
+2020-04-03,AU,"IT Infrastructure, Operations & Support",66.1
+2020-04-17,AU,"IT Infrastructure, Operations & Support",57.1
+2020-05-01,AU,"IT Infrastructure, Operations & Support",59.0
+2020-05-15,AU,"IT Infrastructure, Operations & Support",57.1
+2020-05-29,AU,"IT Infrastructure, Operations & Support",62.4
+2020-06-12,AU,"IT Infrastructure, Operations & Support",66.7
+2020-06-26,AU,"IT Infrastructure, Operations & Support",59.8
+2020-07-10,AU,"IT Infrastructure, Operations & Support",65.0
+2020-07-24,AU,"IT Infrastructure, Operations & Support",64.6
+2020-08-07,AU,"IT Infrastructure, Operations & Support",64.6
+2020-08-21,AU,"IT Infrastructure, Operations & Support",71.5
+2020-09-04,AU,"IT Infrastructure, Operations & Support",73.9
+2020-09-18,AU,"IT Infrastructure, Operations & Support",69.0
+2020-10-02,AU,"IT Infrastructure, Operations & Support",72.9
+2020-10-16,AU,"IT Infrastructure, Operations & Support",83.2
+2020-10-30,AU,"IT Infrastructure, Operations & Support",81.6
+2020-11-13,AU,"IT Infrastructure, Operations & Support",84.0
+2020-11-27,AU,"IT Infrastructure, Operations & Support",82.7
+2020-12-11,AU,"IT Infrastructure, Operations & Support",93.3
+2020-12-25,AU,"IT Infrastructure, Operations & Support",98.2
+2021-01-08,AU,"IT Infrastructure, Operations & Support",98.7
+2021-01-22,AU,"IT Infrastructure, Operations & Support",97.4
+2021-02-05,AU,"IT Infrastructure, Operations & Support",102.4
+2021-02-19,AU,"IT Infrastructure, Operations & Support",103.9
+2021-03-05,AU,"IT Infrastructure, Operations & Support",116.6
+2021-03-19,AU,"IT Infrastructure, Operations & Support",120.6
+2021-04-02,AU,"IT Infrastructure, Operations & Support",130.4
+2021-04-16,AU,"IT Infrastructure, Operations & Support",130.9
+2021-04-30,AU,"IT Infrastructure, Operations & Support",131.4
+2021-05-14,AU,"IT Infrastructure, Operations & Support",132.5
+2021-05-28,AU,"IT Infrastructure, Operations & Support",129.8
+2021-06-11,AU,"IT Infrastructure, Operations & Support",133.2
+2021-06-25,AU,"IT Infrastructure, Operations & Support",140.0
+2021-07-09,AU,"IT Infrastructure, Operations & Support",141.4
+2021-07-23,AU,"IT Infrastructure, Operations & Support",145.0
+2021-08-06,AU,"IT Infrastructure, Operations & Support",153.8
+2021-08-20,AU,"IT Infrastructure, Operations & Support",154.1
+2021-09-03,AU,"IT Infrastructure, Operations & Support",158.0
+2021-09-17,AU,"IT Infrastructure, Operations & Support",156.0
+2021-10-01,AU,"IT Infrastructure, Operations & Support",159.2
+2021-10-15,AU,"IT Infrastructure, Operations & Support",172.5
+2021-10-29,AU,"IT Infrastructure, Operations & Support",174.2
+2021-11-12,AU,"IT Infrastructure, Operations & Support",173.7
+2021-11-26,AU,"IT Infrastructure, Operations & Support",183.8
+2021-12-10,AU,"IT Infrastructure, Operations & Support",188.3
+2021-12-24,AU,"IT Infrastructure, Operations & Support",176.2
+2022-01-07,AU,"IT Infrastructure, Operations & Support",176.4
+2022-01-21,AU,"IT Infrastructure, Operations & Support",186.9
+2022-02-04,AU,"IT Infrastructure, Operations & Support",198.6
+2022-02-18,AU,"IT Infrastructure, Operations & Support",208.6
+2022-03-04,AU,"IT Infrastructure, Operations & Support",209.7
+2022-03-18,AU,"IT Infrastructure, Operations & Support",211.3
+2022-04-01,AU,"IT Infrastructure, Operations & Support",226.4
+2022-04-15,AU,"IT Infrastructure, Operations & Support",208.4
+2022-04-29,AU,"IT Infrastructure, Operations & Support",208.0
+2022-05-13,AU,"IT Infrastructure, Operations & Support",206.5
+2022-05-27,AU,"IT Infrastructure, Operations & Support",207.2
+2022-06-10,AU,"IT Infrastructure, Operations & Support",220.7
+2022-06-24,AU,"IT Infrastructure, Operations & Support",207.1
+2022-07-08,AU,"IT Infrastructure, Operations & Support",207.5
+2022-07-22,AU,"IT Infrastructure, Operations & Support",206.2
+2022-08-05,AU,"IT Infrastructure, Operations & Support",200.7
+2022-08-19,AU,"IT Infrastructure, Operations & Support",206.1
+2022-09-02,AU,"IT Infrastructure, Operations & Support",203.2
+2022-09-16,AU,"IT Infrastructure, Operations & Support",197.2
+2022-09-30,AU,"IT Infrastructure, Operations & Support",194.7
+2022-10-14,AU,"IT Infrastructure, Operations & Support",193.1
+2022-10-28,AU,"IT Infrastructure, Operations & Support",192.4
+2022-11-11,AU,"IT Infrastructure, Operations & Support",192.0
+2022-11-25,AU,"IT Infrastructure, Operations & Support",184.2
+2022-12-09,AU,"IT Infrastructure, Operations & Support",180.1
+2022-12-23,AU,"IT Infrastructure, Operations & Support",175.2
+2023-01-06,AU,"IT Infrastructure, Operations & Support",167.9
+2023-01-20,AU,"IT Infrastructure, Operations & Support",163.0
+2023-02-03,AU,"IT Infrastructure, Operations & Support",165.4
+2023-02-17,AU,"IT Infrastructure, Operations & Support",168.4
+2023-03-03,AU,"IT Infrastructure, Operations & Support",162.7
+2023-03-17,AU,"IT Infrastructure, Operations & Support",165.8
+2023-03-31,AU,"IT Infrastructure, Operations & Support",160.9
+2023-04-14,AU,"IT Infrastructure, Operations & Support",158.7
+2023-04-28,AU,"IT Infrastructure, Operations & Support",161.3
+2023-05-12,AU,"IT Infrastructure, Operations & Support",153.9
+2023-05-26,AU,"IT Infrastructure, Operations & Support",155.6
+2023-06-09,AU,"IT Infrastructure, Operations & Support",150.1
+2023-06-23,AU,"IT Infrastructure, Operations & Support",132.5
+2023-07-07,AU,"IT Infrastructure, Operations & Support",131.2
+2023-07-21,AU,"IT Infrastructure, Operations & Support",132.5
+2023-08-04,AU,"IT Infrastructure, Operations & Support",134.3
+2023-08-18,AU,"IT Infrastructure, Operations & Support",121.6
+2023-09-01,AU,"IT Infrastructure, Operations & Support",128.6
+2023-09-15,AU,"IT Infrastructure, Operations & Support",129.3
+2023-09-29,AU,"IT Infrastructure, Operations & Support",130.0
+2023-10-13,AU,"IT Infrastructure, Operations & Support",129.0
+2023-10-27,AU,"IT Infrastructure, Operations & Support",132.4
+2023-11-10,AU,"IT Infrastructure, Operations & Support",130.1
+2023-11-24,AU,"IT Infrastructure, Operations & Support",132.4
+2023-12-08,AU,"IT Infrastructure, Operations & Support",133.1
+2023-12-22,AU,"IT Infrastructure, Operations & Support",130.5
+2024-01-05,AU,"IT Infrastructure, Operations & Support",132.7
+2024-01-19,AU,"IT Infrastructure, Operations & Support",127.8
+2024-02-02,AU,"IT Infrastructure, Operations & Support",122.0
+2024-02-16,AU,"IT Infrastructure, Operations & Support",124.1
+2024-03-01,AU,"IT Infrastructure, Operations & Support",123.8
+2024-03-15,AU,"IT Infrastructure, Operations & Support",117.6
+2024-03-29,AU,"IT Infrastructure, Operations & Support",114.1
+2024-04-12,AU,"IT Infrastructure, Operations & Support",115.4
+2024-04-26,AU,"IT Infrastructure, Operations & Support",117.4
+2024-05-10,AU,"IT Infrastructure, Operations & Support",119.1
+2024-05-24,AU,"IT Infrastructure, Operations & Support",111.5
+2024-06-07,AU,"IT Infrastructure, Operations & Support",116.1
+2024-06-21,AU,"IT Infrastructure, Operations & Support",115.0
+2024-07-05,AU,"IT Infrastructure, Operations & Support",118.5
+2024-07-19,AU,"IT Infrastructure, Operations & Support",116.8
+2024-08-02,AU,"IT Infrastructure, Operations & Support",114.1
+2024-08-16,AU,"IT Infrastructure, Operations & Support",107.1
+2024-08-30,AU,"IT Infrastructure, Operations & Support",107.2
+2024-09-13,AU,"IT Infrastructure, Operations & Support",116.8
+2024-09-27,AU,"IT Infrastructure, Operations & Support",109.2
+2024-10-11,AU,"IT Infrastructure, Operations & Support",108.1
+2024-10-25,AU,"IT Infrastructure, Operations & Support",104.0
+2024-11-08,AU,"IT Infrastructure, Operations & Support",105.0
+2024-11-22,AU,"IT Infrastructure, Operations & Support",108.5
+2024-12-06,AU,"IT Infrastructure, Operations & Support",105.0
+2024-12-20,AU,"IT Infrastructure, Operations & Support",108.2
+2025-01-03,AU,"IT Infrastructure, Operations & Support",111.0
+2025-01-17,AU,"IT Infrastructure, Operations & Support",116.5
+2025-01-31,AU,"IT Infrastructure, Operations & Support",121.7
+2025-02-14,AU,"IT Infrastructure, Operations & Support",121.8
+2025-02-28,AU,"IT Infrastructure, Operations & Support",118.9
+2025-03-14,AU,"IT Infrastructure, Operations & Support",124.1
+2025-03-28,AU,"IT Infrastructure, Operations & Support",113.8
+2025-04-11,AU,"IT Infrastructure, Operations & Support",113.5
+2025-04-25,AU,"IT Infrastructure, Operations & Support",114.0
+2025-05-09,AU,"IT Infrastructure, Operations & Support",112.6
+2025-05-23,AU,"IT Infrastructure, Operations & Support",115.9
+2025-06-06,AU,"IT Infrastructure, Operations & Support",122.7
+2025-06-20,AU,"IT Infrastructure, Operations & Support",120.3
+2025-07-04,AU,"IT Infrastructure, Operations & Support",118.0
+2025-07-18,AU,"IT Infrastructure, Operations & Support",119.5
+2025-08-01,AU,"IT Infrastructure, Operations & Support",129.4
+2025-08-15,AU,"IT Infrastructure, Operations & Support",125.6
+2025-08-29,AU,"IT Infrastructure, Operations & Support",116.1
+2025-09-12,AU,"IT Infrastructure, Operations & Support",109.3
+2025-09-26,AU,"IT Infrastructure, Operations & Support",104.7
+2025-10-10,AU,"IT Infrastructure, Operations & Support",107.1
+2025-10-24,AU,"IT Infrastructure, Operations & Support",113.1
+2025-11-07,AU,"IT Infrastructure, Operations & Support",107.2
+2025-11-21,AU,"IT Infrastructure, Operations & Support",103.1
+2025-12-05,AU,"IT Infrastructure, Operations & Support",100.2
+2025-12-19,AU,"IT Infrastructure, Operations & Support",110.5
+2026-01-02,AU,"IT Infrastructure, Operations & Support",116.0
+2026-01-16,AU,"IT Infrastructure, Operations & Support",110.7
+2026-01-30,AU,"IT Infrastructure, Operations & Support",108.5
+2026-02-13,AU,"IT Infrastructure, Operations & Support",104.7
+2026-02-27,AU,"IT Infrastructure, Operations & Support",110.4
+2026-03-13,AU,"IT Infrastructure, Operations & Support",113.7
+2026-03-27,AU,"IT Infrastructure, Operations & Support",110.9
+2026-04-10,AU,"IT Infrastructure, Operations & Support",107.5
+2026-04-24,AU,"IT Infrastructure, Operations & Support",118.9
+2026-05-08,AU,"IT Infrastructure, Operations & Support",119.5
+2026-05-22,AU,"IT Infrastructure, Operations & Support",114.9
+2026-06-05,AU,"IT Infrastructure, Operations & Support",117.4
+2026-06-19,AU,"IT Infrastructure, Operations & Support",121.2
+2026-07-03,AU,"IT Infrastructure, Operations & Support",121.2
+2026-07-17,AU,"IT Infrastructure, Operations & Support",120.2
+2026-07-31,AU,"IT Infrastructure, Operations & Support",115.5
+2026-08-14,AU,"IT Infrastructure, Operations & Support",110.0
+2026-08-28,AU,"IT Infrastructure, Operations & Support",109.7
+2026-09-11,AU,"IT Infrastructure, Operations & Support",114.9
+2026-09-25,AU,"IT Infrastructure, Operations & Support",118.5
+2026-10-09,AU,"IT Infrastructure, Operations & Support",115.9
+2026-10-23,AU,"IT Infrastructure, Operations & Support",114.1
+2026-11-06,AU,"IT Infrastructure, Operations & Support",107.2
+2026-11-20,AU,"IT Infrastructure, Operations & Support",109.0
+2026-12-04,AU,"IT Infrastructure, Operations & Support",110.1
+2020-02-07,AU,IT Systems & Solutions,98.4
+2020-02-21,AU,IT Systems & Solutions,95.8
+2020-03-06,AU,IT Systems & Solutions,106.2
+2020-03-20,AU,IT Systems & Solutions,98.4
+2020-04-03,AU,IT Systems & Solutions,68.5
+2020-04-17,AU,IT Systems & Solutions,59.6
+2020-05-01,AU,IT Systems & Solutions,56.4
+2020-05-15,AU,IT Systems & Solutions,54.4
+2020-05-29,AU,IT Systems & Solutions,51.9
+2020-06-12,AU,IT Systems & Solutions,50.3
+2020-06-26,AU,IT Systems & Solutions,51.5
+2020-07-10,AU,IT Systems & Solutions,59.8
+2020-07-24,AU,IT Systems & Solutions,56.0
+2020-08-07,AU,IT Systems & Solutions,62.9
+2020-08-21,AU,IT Systems & Solutions,64.1
+2020-09-04,AU,IT Systems & Solutions,70.4
+2020-09-18,AU,IT Systems & Solutions,75.3
+2020-10-02,AU,IT Systems & Solutions,84.6
+2020-10-16,AU,IT Systems & Solutions,92.7
+2020-10-30,AU,IT Systems & Solutions,94.0
+2020-11-13,AU,IT Systems & Solutions,95.5
+2020-11-27,AU,IT Systems & Solutions,100.4
+2020-12-11,AU,IT Systems & Solutions,107.0
+2020-12-25,AU,IT Systems & Solutions,111.3
+2021-01-08,AU,IT Systems & Solutions,115.3
+2021-01-22,AU,IT Systems & Solutions,110.2
+2021-02-05,AU,IT Systems & Solutions,120.4
+2021-02-19,AU,IT Systems & Solutions,131.8
+2021-03-05,AU,IT Systems & Solutions,137.0
+2021-03-19,AU,IT Systems & Solutions,138.7
+2021-04-02,AU,IT Systems & Solutions,146.7
+2021-04-16,AU,IT Systems & Solutions,151.0
+2021-04-30,AU,IT Systems & Solutions,170.3
+2021-05-14,AU,IT Systems & Solutions,174.5
+2021-05-28,AU,IT Systems & Solutions,171.3
+2021-06-11,AU,IT Systems & Solutions,178.3
+2021-06-25,AU,IT Systems & Solutions,181.1
+2021-07-09,AU,IT Systems & Solutions,189.9
+2021-07-23,AU,IT Systems & Solutions,187.2
+2021-08-06,AU,IT Systems & Solutions,187.1
+2021-08-20,AU,IT Systems & Solutions,197.8
+2021-09-03,AU,IT Systems & Solutions,199.2
+2021-09-17,AU,IT Systems & Solutions,204.8
+2021-10-01,AU,IT Systems & Solutions,201.4
+2021-10-15,AU,IT Systems & Solutions,206.2
+2021-10-29,AU,IT Systems & Solutions,211.9
+2021-11-12,AU,IT Systems & Solutions,218.2
+2021-11-26,AU,IT Systems & Solutions,223.8
+2021-12-10,AU,IT Systems & Solutions,223.8
+2021-12-24,AU,IT Systems & Solutions,227.8
+2022-01-07,AU,IT Systems & Solutions,225.8
+2022-01-21,AU,IT Systems & Solutions,231.1
+2022-02-04,AU,IT Systems & Solutions,235.2
+2022-02-18,AU,IT Systems & Solutions,238.0
+2022-03-04,AU,IT Systems & Solutions,234.4
+2022-03-18,AU,IT Systems & Solutions,233.2
+2022-04-01,AU,IT Systems & Solutions,249.8
+2022-04-15,AU,IT Systems & Solutions,240.6
+2022-04-29,AU,IT Systems & Solutions,241.4
+2022-05-13,AU,IT Systems & Solutions,248.9
+2022-05-27,AU,IT Systems & Solutions,241.2
+2022-06-10,AU,IT Systems & Solutions,237.1
+2022-06-24,AU,IT Systems & Solutions,236.4
+2022-07-08,AU,IT Systems & Solutions,243.5
+2022-07-22,AU,IT Systems & Solutions,238.0
+2022-08-05,AU,IT Systems & Solutions,232.5
+2022-08-19,AU,IT Systems & Solutions,235.8
+2022-09-02,AU,IT Systems & Solutions,234.0
+2022-09-16,AU,IT Systems & Solutions,229.1
+2022-09-30,AU,IT Systems & Solutions,229.8
+2022-10-14,AU,IT Systems & Solutions,226.7
+2022-10-28,AU,IT Systems & Solutions,228.9
+2022-11-11,AU,IT Systems & Solutions,224.2
+2022-11-25,AU,IT Systems & Solutions,215.4
+2022-12-09,AU,IT Systems & Solutions,215.8
+2022-12-23,AU,IT Systems & Solutions,185.0
+2023-01-06,AU,IT Systems & Solutions,178.6
+2023-01-20,AU,IT Systems & Solutions,178.4
+2023-02-03,AU,IT Systems & Solutions,178.6
+2023-02-17,AU,IT Systems & Solutions,170.2
+2023-03-03,AU,IT Systems & Solutions,162.3
+2023-03-17,AU,IT Systems & Solutions,170.7
+2023-03-31,AU,IT Systems & Solutions,173.3
+2023-04-14,AU,IT Systems & Solutions,167.9
+2023-04-28,AU,IT Systems & Solutions,157.7
+2023-05-12,AU,IT Systems & Solutions,153.2
+2023-05-26,AU,IT Systems & Solutions,151.5
+2023-06-09,AU,IT Systems & Solutions,147.7
+2023-06-23,AU,IT Systems & Solutions,142.4
+2023-07-07,AU,IT Systems & Solutions,142.5
+2023-07-21,AU,IT Systems & Solutions,144.3
+2023-08-04,AU,IT Systems & Solutions,141.0
+2023-08-18,AU,IT Systems & Solutions,136.9
+2023-09-01,AU,IT Systems & Solutions,134.6
+2023-09-15,AU,IT Systems & Solutions,130.4
+2023-09-29,AU,IT Systems & Solutions,128.6
+2023-10-13,AU,IT Systems & Solutions,128.2
+2023-10-27,AU,IT Systems & Solutions,126.6
+2023-11-10,AU,IT Systems & Solutions,118.6
+2023-11-24,AU,IT Systems & Solutions,117.3
+2023-12-08,AU,IT Systems & Solutions,114.7
+2023-12-22,AU,IT Systems & Solutions,111.0
+2024-01-05,AU,IT Systems & Solutions,118.1
+2024-01-19,AU,IT Systems & Solutions,116.8
+2024-02-02,AU,IT Systems & Solutions,112.6
+2024-02-16,AU,IT Systems & Solutions,113.9
+2024-03-01,AU,IT Systems & Solutions,116.5
+2024-03-15,AU,IT Systems & Solutions,117.3
+2024-03-29,AU,IT Systems & Solutions,112.4
+2024-04-12,AU,IT Systems & Solutions,111.6
+2024-04-26,AU,IT Systems & Solutions,115.2
+2024-05-10,AU,IT Systems & Solutions,116.2
+2024-05-24,AU,IT Systems & Solutions,112.2
+2024-06-07,AU,IT Systems & Solutions,114.6
+2024-06-21,AU,IT Systems & Solutions,117.0
+2024-07-05,AU,IT Systems & Solutions,114.9
+2024-07-19,AU,IT Systems & Solutions,111.4
+2024-08-02,AU,IT Systems & Solutions,112.7
+2024-08-16,AU,IT Systems & Solutions,115.0
+2024-08-30,AU,IT Systems & Solutions,113.9
+2024-09-13,AU,IT Systems & Solutions,114.0
+2024-09-27,AU,IT Systems & Solutions,112.5
+2024-10-11,AU,IT Systems & Solutions,113.2
+2024-10-25,AU,IT Systems & Solutions,111.1
+2024-11-08,AU,IT Systems & Solutions,115.0
+2024-11-22,AU,IT Systems & Solutions,111.3
+2024-12-06,AU,IT Systems & Solutions,110.4
+2024-12-20,AU,IT Systems & Solutions,110.2
+2025-01-03,AU,IT Systems & Solutions,114.8
+2025-01-17,AU,IT Systems & Solutions,122.7
+2025-01-31,AU,IT Systems & Solutions,119.7
+2025-02-14,AU,IT Systems & Solutions,115.0
+2025-02-28,AU,IT Systems & Solutions,113.4
+2025-03-14,AU,IT Systems & Solutions,114.2
+2025-03-28,AU,IT Systems & Solutions,119.9
+2025-04-11,AU,IT Systems & Solutions,117.6
+2025-04-25,AU,IT Systems & Solutions,114.8
+2025-05-09,AU,IT Systems & Solutions,115.9
+2025-05-23,AU,IT Systems & Solutions,114.7
+2025-06-06,AU,IT Systems & Solutions,113.0
+2025-06-20,AU,IT Systems & Solutions,113.8
+2025-07-04,AU,IT Systems & Solutions,112.7
+2025-07-18,AU,IT Systems & Solutions,114.8
+2025-08-01,AU,IT Systems & Solutions,111.0
+2025-08-15,AU,IT Systems & Solutions,110.1
+2025-08-29,AU,IT Systems & Solutions,110.4
+2025-09-12,AU,IT Systems & Solutions,109.4
+2025-09-26,AU,IT Systems & Solutions,110.1
+2025-10-10,AU,IT Systems & Solutions,111.8
+2025-10-24,AU,IT Systems & Solutions,112.5
+2025-11-07,AU,IT Systems & Solutions,111.9
+2025-11-21,AU,IT Systems & Solutions,112.5
+2025-12-05,AU,IT Systems & Solutions,113.3
+2025-12-19,AU,IT Systems & Solutions,113.2
+2026-01-02,AU,IT Systems & Solutions,116.7
+2026-01-16,AU,IT Systems & Solutions,108.8
+2026-01-30,AU,IT Systems & Solutions,110.6
+2026-02-13,AU,IT Systems & Solutions,115.3
+2026-02-27,AU,IT Systems & Solutions,119.0
+2026-03-13,AU,IT Systems & Solutions,114.2
+2026-03-27,AU,IT Systems & Solutions,116.8
+2026-04-10,AU,IT Systems & Solutions,119.3
+2026-04-24,AU,IT Systems & Solutions,124.7
+2026-05-08,AU,IT Systems & Solutions,125.5
+2026-05-22,AU,IT Systems & Solutions,123.6
+2026-06-05,AU,IT Systems & Solutions,108.8
+2026-06-19,AU,IT Systems & Solutions,107.6
+2026-07-03,AU,IT Systems & Solutions,110.6
+2026-07-17,AU,IT Systems & Solutions,116.2
+2026-07-31,AU,IT Systems & Solutions,111.6
+2026-08-14,AU,IT Systems & Solutions,109.9
+2026-08-28,AU,IT Systems & Solutions,113.3
+2026-09-11,AU,IT Systems & Solutions,114.4
+2026-09-25,AU,IT Systems & Solutions,115.3
+2026-10-09,AU,IT Systems & Solutions,110.9
+2026-10-23,AU,IT Systems & Solutions,111.0
+2026-11-06,AU,IT Systems & Solutions,112.3
+2026-11-20,AU,IT Systems & Solutions,107.5
+2026-12-04,AU,IT Systems & Solutions,107.0
+2020-02-07,AU,Software Development,99.0
+2020-02-21,AU,Software Development,101.2
+2020-03-06,AU,Software Development,103.6
+2020-03-20,AU,Software Development,99.0
+2020-04-03,AU,Software Development,73.9
+2020-04-17,AU,Software Development,64.2
+2020-05-01,AU,Software Development,58.5
+2020-05-15,AU,Software Development,58.1
+2020-05-29,AU,Software Development,60.2
+2020-06-12,AU,Software Development,60.2
+2020-06-26,AU,Software Development,60.6
+2020-07-10,AU,Software Development,63.7
+2020-07-24,AU,Software Development,69.2
+2020-08-07,AU,Software Development,73.5
+2020-08-21,AU,Software Development,73.9
+2020-09-04,AU,Software Development,77.2
+2020-09-18,AU,Software Development,79.3
+2020-10-02,AU,Software Development,84.4
+2020-10-16,AU,Software Development,93.2
+2020-10-30,AU,Software Development,96.5
+2020-11-13,AU,Software Development,101.8
+2020-11-27,AU,Software Development,106.4
+2020-12-11,AU,Software Development,112.1
+2020-12-25,AU,Software Development,113.3
+2021-01-08,AU,Software Development,118.1
+2021-01-22,AU,Software Development,118.6
+2021-02-05,AU,Software Development,126.5
+2021-02-19,AU,Software Development,137.1
+2021-03-05,AU,Software Development,144.9
+2021-03-19,AU,Software Development,149.0
+2021-04-02,AU,Software Development,151.8
+2021-04-16,AU,Software Development,153.0
+2021-04-30,AU,Software Development,163.1
+2021-05-14,AU,Software Development,166.6
+2021-05-28,AU,Software Development,169.8
+2021-06-11,AU,Software Development,176.2
+2021-06-25,AU,Software Development,178.7
+2021-07-09,AU,Software Development,187.4
+2021-07-23,AU,Software Development,193.0
+2021-08-06,AU,Software Development,197.1
+2021-08-20,AU,Software Development,204.8
+2021-09-03,AU,Software Development,211.5
+2021-09-17,AU,Software Development,218.6
+2021-10-01,AU,Software Development,220.0
+2021-10-15,AU,Software Development,226.7
+2021-10-29,AU,Software Development,230.1
+2021-11-12,AU,Software Development,229.4
+2021-11-26,AU,Software Development,229.9
+2021-12-10,AU,Software Development,233.8
+2021-12-24,AU,Software Development,239.8
+2022-01-07,AU,Software Development,239.8
+2022-01-21,AU,Software Development,245.1
+2022-02-04,AU,Software Development,255.0
+2022-02-18,AU,Software Development,257.5
+2022-03-04,AU,Software Development,265.3
+2022-03-18,AU,Software Development,270.0
+2022-04-01,AU,Software Development,273.5
+2022-04-15,AU,Software Development,258.8
+2022-04-29,AU,Software Development,246.7
+2022-05-13,AU,Software Development,252.6
+2022-05-27,AU,Software Development,254.7
+2022-06-10,AU,Software Development,263.1
+2022-06-24,AU,Software Development,261.2
+2022-07-08,AU,Software Development,263.8
+2022-07-22,AU,Software Development,257.9
+2022-08-05,AU,Software Development,244.4
+2022-08-19,AU,Software Development,245.4
+2022-09-02,AU,Software Development,241.7
+2022-09-16,AU,Software Development,234.2
+2022-09-30,AU,Software Development,233.6
+2022-10-14,AU,Software Development,232.5
+2022-10-28,AU,Software Development,227.4
+2022-11-11,AU,Software Development,221.0
+2022-11-25,AU,Software Development,209.1
+2022-12-09,AU,Software Development,203.0
+2022-12-23,AU,Software Development,193.2
+2023-01-06,AU,Software Development,190.3
+2023-01-20,AU,Software Development,188.2
+2023-02-03,AU,Software Development,180.6
+2023-02-17,AU,Software Development,171.9
+2023-03-03,AU,Software Development,167.9
+2023-03-17,AU,Software Development,170.8
+2023-03-31,AU,Software Development,167.0
+2023-04-14,AU,Software Development,160.4
+2023-04-28,AU,Software Development,155.0
+2023-05-12,AU,Software Development,153.7
+2023-05-26,AU,Software Development,150.4
+2023-06-09,AU,Software Development,143.8
+2023-06-23,AU,Software Development,138.1
+2023-07-07,AU,Software Development,135.9
+2023-07-21,AU,Software Development,131.5
+2023-08-04,AU,Software Development,127.7
+2023-08-18,AU,Software Development,120.2
+2023-09-01,AU,Software Development,115.7
+2023-09-15,AU,Software Development,112.9
+2023-09-29,AU,Software Development,113.8
+2023-10-13,AU,Software Development,115.0
+2023-10-27,AU,Software Development,108.7
+2023-11-10,AU,Software Development,105.6
+2023-11-24,AU,Software Development,104.5
+2023-12-08,AU,Software Development,103.5
+2023-12-22,AU,Software Development,104.0
+2024-01-05,AU,Software Development,109.6
+2024-01-19,AU,Software Development,110.6
+2024-02-02,AU,Software Development,105.4
+2024-02-16,AU,Software Development,103.6
+2024-03-01,AU,Software Development,105.3
+2024-03-15,AU,Software Development,101.9
+2024-03-29,AU,Software Development,102.3
+2024-04-12,AU,Software Development,105.6
+2024-04-26,AU,Software Development,105.5
+2024-05-10,AU,Software Development,105.8
+2024-05-24,AU,Software Development,101.1
+2024-06-07,AU,Software Development,104.1
+2024-06-21,AU,Software Development,105.3
+2024-07-05,AU,Software Development,103.2
+2024-07-19,AU,Software Development,103.0
+2024-08-02,AU,Software Development,103.2
+2024-08-16,AU,Software Development,101.2
+2024-08-30,AU,Software Development,103.7
+2024-09-13,AU,Software Development,105.6
+2024-09-27,AU,Software Development,103.6
+2024-10-11,AU,Software Development,102.3
+2024-10-25,AU,Software Development,104.2
+2024-11-08,AU,Software Development,104.2
+2024-11-22,AU,Software Development,105.5
+2024-12-06,AU,Software Development,106.2
+2024-12-20,AU,Software Development,105.5
+2025-01-03,AU,Software Development,109.3
+2025-01-17,AU,Software Development,111.7
+2025-01-31,AU,Software Development,114.2
+2025-02-14,AU,Software Development,111.2
+2025-02-28,AU,Software Development,108.0
+2025-03-14,AU,Software Development,105.7
+2025-03-28,AU,Software Development,106.8
+2025-04-11,AU,Software Development,106.8
+2025-04-25,AU,Software Development,107.5
+2025-05-09,AU,Software Development,107.8
+2025-05-23,AU,Software Development,112.1
+2025-06-06,AU,Software Development,111.0
+2025-06-20,AU,Software Development,113.0
+2025-07-04,AU,Software Development,112.3
+2025-07-18,AU,Software Development,114.7
+2025-08-01,AU,Software Development,114.8
+2025-08-15,AU,Software Development,112.2
+2025-08-29,AU,Software Development,111.2
+2025-09-12,AU,Software Development,108.2
+2025-09-26,AU,Software Development,104.8
+2025-10-10,AU,Software Development,108.5
+2025-10-24,AU,Software Development,109.5
+2025-11-07,AU,Software Development,112.2
+2025-11-21,AU,Software Development,114.2
+2025-12-05,AU,Software Development,112.7
+2025-12-19,AU,Software Development,115.1
+2026-01-02,AU,Software Development,120.5
+2026-01-16,AU,Software Development,122.9
+2026-01-30,AU,Software Development,122.8
+2026-02-13,AU,Software Development,121.2
+2026-02-27,AU,Software Development,123.6
+2026-03-13,AU,Software Development,121.0
+2026-03-27,AU,Software Development,122.9
+2026-04-10,AU,Software Development,120.6
+2026-04-24,AU,Software Development,126.5
+2026-05-08,AU,Software Development,122.2
+2026-05-22,AU,Software Development,120.8
+2026-06-05,AU,Software Development,120.5
+2026-06-19,AU,Software Development,116.3
+2026-07-03,AU,Software Development,115.4
+2026-07-17,AU,Software Development,110.6
+2026-07-31,AU,Software Development,107.7
+2026-08-14,AU,Software Development,104.5
+2026-08-28,AU,Software Development,106.5
+2026-09-11,AU,Software Development,109.8
+2026-09-25,AU,Software Development,109.0
+2026-10-09,AU,Software Development,109.5
+2026-10-23,AU,Software Development,105.4
+2026-11-06,AU,Software Development,102.5
+2026-11-20,AU,Software Development,99.7
+2026-12-04,AU,Software Development,97.0
+2020-02-07,CA,Data & Analytics,99.7
+2020-02-21,CA,Data & Analytics,102.8
+2020-03-06,CA,Data & Analytics,104.6
+2020-03-20,CA,Data & Analytics,96.4
+2020-04-03,CA,Data & Analytics,74.4
+2020-04-17,CA,Data & Analytics,62.2
+2020-05-01,CA,Data & Analytics,57.3
+2020-05-15,CA,Data & Analytics,50.2
+2020-05-29,CA,Data & Analytics,54.2
+2020-06-12,CA,Data & Analytics,51.6
+2020-06-26,CA,Data & Analytics,53.5
+2020-07-10,CA,Data & Analytics,56.4
+2020-07-24,CA,Data & Analytics,57.5
+2020-08-07,CA,Data & Analytics,59.3
+2020-08-21,CA,Data & Analytics,62.0
+2020-09-04,CA,Data & Analytics,66.4
+2020-09-18,CA,Data & Analytics,71.4
+2020-10-02,CA,Data & Analytics,74.9
+2020-10-16,CA,Data & Analytics,80.2
+2020-10-30,CA,Data & Analytics,84.1
+2020-11-13,CA,Data & Analytics,92.2
+2020-11-27,CA,Data & Analytics,95.8
+2020-12-11,CA,Data & Analytics,99.4
+2020-12-25,CA,Data & Analytics,101.3
+2021-01-08,CA,Data & Analytics,101.5
+2021-01-22,CA,Data & Analytics,112.3
+2021-02-05,CA,Data & Analytics,120.3
+2021-02-19,CA,Data & Analytics,122.7
+2021-03-05,CA,Data & Analytics,127.2
+2021-03-19,CA,Data & Analytics,134.8
+2021-04-02,CA,Data & Analytics,140.2
+2021-04-16,CA,Data & Analytics,147.6
+2021-04-30,CA,Data & Analytics,160.7
+2021-05-14,CA,Data & Analytics,162.4
+2021-05-28,CA,Data & Analytics,166.6
+2021-06-11,CA,Data & Analytics,173.2
+2021-06-25,CA,Data & Analytics,176.6
+2021-07-09,CA,Data & Analytics,175.9
+2021-07-23,CA,Data & Analytics,181.3
+2021-08-06,CA,Data & Analytics,177.3
+2021-08-20,CA,Data & Analytics,174.1
+2021-09-03,CA,Data & Analytics,180.6
+2021-09-17,CA,Data & Analytics,180.7
+2021-10-01,CA,Data & Analytics,187.9
+2021-10-15,CA,Data & Analytics,195.8
+2021-10-29,CA,Data & Analytics,202.5
+2021-11-12,CA,Data & Analytics,206.6
+2021-11-26,CA,Data & Analytics,209.4
+2021-12-10,CA,Data & Analytics,216.3
+2021-12-24,CA,Data & Analytics,207.2
+2022-01-07,CA,Data & Analytics,202.7
+2022-01-21,CA,Data & Analytics,222.0
+2022-02-04,CA,Data & Analytics,235.6
+2022-02-18,CA,Data & Analytics,234.4
+2022-03-04,CA,Data & Analytics,235.9
+2022-03-18,CA,Data & Analytics,239.8
+2022-04-01,CA,Data & Analytics,240.2
+2022-04-15,CA,Data & Analytics,238.1
+2022-04-29,CA,Data & Analytics,241.3
+2022-05-13,CA,Data & Analytics,242.9
+2022-05-27,CA,Data & Analytics,247.1
+2022-06-10,CA,Data & Analytics,230.3
+2022-06-24,CA,Data & Analytics,228.2
+2022-07-08,CA,Data & Analytics,218.6
+2022-07-22,CA,Data & Analytics,213.4
+2022-08-05,CA,Data & Analytics,202.9
+2022-08-19,CA,Data & Analytics,201.0
+2022-09-02,CA,Data & Analytics,184.8
+2022-09-16,CA,Data & Analytics,181.6
+2022-09-30,CA,Data & Analytics,176.2
+2022-10-14,CA,Data & Analytics,172.1
+2022-10-28,CA,Data & Analytics,163.8
+2022-11-11,CA,Data & Analytics,159.7
+2022-11-25,CA,Data & Analytics,155.4
+2022-12-09,CA,Data & Analytics,152.2
+2022-12-23,CA,Data & Analytics,147.9
+2023-01-06,CA,Data & Analytics,146.9
+2023-01-20,CA,Data & Analytics,140.1
+2023-02-03,CA,Data & Analytics,137.3
+2023-02-17,CA,Data & Analytics,132.8
+2023-03-03,CA,Data & Analytics,127.6
+2023-03-17,CA,Data & Analytics,127.3
+2023-03-31,CA,Data & Analytics,125.2
+2023-04-14,CA,Data & Analytics,121.5
+2023-04-28,CA,Data & Analytics,117.8
+2023-05-12,CA,Data & Analytics,110.7
+2023-05-26,CA,Data & Analytics,107.7
+2023-06-09,CA,Data & Analytics,102.3
+2023-06-23,CA,Data & Analytics,101.0
+2023-07-07,CA,Data & Analytics,102.2
+2023-07-21,CA,Data & Analytics,98.9
+2023-08-04,CA,Data & Analytics,97.7
+2023-08-18,CA,Data & Analytics,97.5
+2023-09-01,CA,Data & Analytics,93.5
+2023-09-15,CA,Data & Analytics,91.0
+2023-09-29,CA,Data & Analytics,90.2
+2023-10-13,CA,Data & Analytics,90.8
+2023-10-27,CA,Data & Analytics,92.6
+2023-11-10,CA,Data & Analytics,89.6
+2023-11-24,CA,Data & Analytics,86.5
+2023-12-08,CA,Data & Analytics,83.6
+2023-12-22,CA,Data & Analytics,88.3
+2024-01-05,CA,Data & Analytics,89.9
+2024-01-19,CA,Data & Analytics,92.2
+2024-02-02,CA,Data & Analytics,92.6
+2024-02-16,CA,Data & Analytics,88.1
+2024-03-01,CA,Data & Analytics,88.2
+2024-03-15,CA,Data & Analytics,85.5
+2024-03-29,CA,Data & Analytics,86.2
+2024-04-12,CA,Data & Analytics,89.1
+2024-04-26,CA,Data & Analytics,86.3
+2024-05-10,CA,Data & Analytics,87.6
+2024-05-24,CA,Data & Analytics,81.6
+2024-06-07,CA,Data & Analytics,85.1
+2024-06-21,CA,Data & Analytics,82.2
+2024-07-05,CA,Data & Analytics,85.1
+2024-07-19,CA,Data & Analytics,83.9
+2024-08-02,CA,Data & Analytics,83.6
+2024-08-16,CA,Data & Analytics,87.6
+2024-08-30,CA,Data & Analytics,85.8
+2024-09-13,CA,Data & Analytics,92.0
+2024-09-27,CA,Data & Analytics,92.1
+2024-10-11,CA,Data & Analytics,92.5
+2024-10-25,CA,Data & Analytics,91.0
+2024-11-08,CA,Data & Analytics,92.4
+2024-11-22,CA,Data & Analytics,91.7
+2024-12-06,CA,Data & Analytics,89.5
+2024-12-20,CA,Data & Analytics,85.9
+2025-01-03,CA,Data & Analytics,85.7
+2025-01-17,CA,Data & Analytics,89.8
+2025-01-31,CA,Data & Analytics,89.5
+2025-02-14,CA,Data & Analytics,93.4
+2025-02-28,CA,Data & Analytics,91.5
+2025-03-14,CA,Data & Analytics,89.3
+2025-03-28,CA,Data & Analytics,88.6
+2025-04-11,CA,Data & Analytics,87.1
+2025-04-25,CA,Data & Analytics,87.1
+2025-05-09,CA,Data & Analytics,88.2
+2025-05-23,CA,Data & Analytics,88.2
+2025-06-06,CA,Data & Analytics,88.4
+2025-06-20,CA,Data & Analytics,92.0
+2025-07-04,CA,Data & Analytics,91.0
+2025-07-18,CA,Data & Analytics,93.2
+2025-08-01,CA,Data & Analytics,95.9
+2025-08-15,CA,Data & Analytics,95.7
+2025-08-29,CA,Data & Analytics,95.1
+2025-09-12,CA,Data & Analytics,95.1
+2025-09-26,CA,Data & Analytics,93.0
+2025-10-10,CA,Data & Analytics,90.4
+2025-10-24,CA,Data & Analytics,89.6
+2025-11-07,CA,Data & Analytics,92.9
+2025-11-21,CA,Data & Analytics,95.4
+2025-12-05,CA,Data & Analytics,97.2
+2025-12-19,CA,Data & Analytics,99.9
+2026-01-02,CA,Data & Analytics,97.4
+2026-01-16,CA,Data & Analytics,99.5
+2026-01-30,CA,Data & Analytics,94.2
+2026-02-13,CA,Data & Analytics,90.6
+2026-02-27,CA,Data & Analytics,93.9
+2026-03-13,CA,Data & Analytics,94.6
+2026-03-27,CA,Data & Analytics,98.0
+2026-04-10,CA,Data & Analytics,96.3
+2026-04-24,CA,Data & Analytics,99.5
+2026-05-08,CA,Data & Analytics,102.1
+2026-05-22,CA,Data & Analytics,100.1
+2026-06-05,CA,Data & Analytics,93.2
+2026-06-19,CA,Data & Analytics,94.7
+2026-07-03,CA,Data & Analytics,93.3
+2026-07-17,CA,Data & Analytics,94.6
+2026-07-31,CA,Data & Analytics,95.8
+2026-08-14,CA,Data & Analytics,96.5
+2026-08-28,CA,Data & Analytics,95.7
+2026-09-11,CA,Data & Analytics,96.4
+2026-09-25,CA,Data & Analytics,92.6
+2026-10-09,CA,Data & Analytics,89.7
+2026-10-23,CA,Data & Analytics,88.4
+2026-11-06,CA,Data & Analytics,90.6
+2026-11-20,CA,Data & Analytics,88.9
+2026-12-04,CA,Data & Analytics,88.7
+2020-02-07,CA,"IT Infrastructure, Operations & Support",99.9
+2020-02-21,CA,"IT Infrastructure, Operations & Support",97.7
+2020-03-06,CA,"IT Infrastructure, Operations & Support",96.4
+2020-03-20,CA,"IT Infrastructure, Operations & Support",91.8
+2020-04-03,CA,"IT Infrastructure, Operations & Support",69.8
+2020-04-17,CA,"IT Infrastructure, Operations & Support",60.4
+2020-05-01,CA,"IT Infrastructure, Operations & Support",57.1
+2020-05-15,CA,"IT Infrastructure, Operations & Support",55.2
+2020-05-29,CA,"IT Infrastructure, Operations & Support",58.1
+2020-06-12,CA,"IT Infrastructure, Operations & Support",62.8
+2020-06-26,CA,"IT Infrastructure, Operations & Support",63.5
+2020-07-10,CA,"IT Infrastructure, Operations & Support",64.7
+2020-07-24,CA,"IT Infrastructure, Operations & Support",67.5
+2020-08-07,CA,"IT Infrastructure, Operations & Support",69.7
+2020-08-21,CA,"IT Infrastructure, Operations & Support",75.2
+2020-09-04,CA,"IT Infrastructure, Operations & Support",77.0
+2020-09-18,CA,"IT Infrastructure, Operations & Support",79.8
+2020-10-02,CA,"IT Infrastructure, Operations & Support",83.2
+2020-10-16,CA,"IT Infrastructure, Operations & Support",81.0
+2020-10-30,CA,"IT Infrastructure, Operations & Support",83.1
+2020-11-13,CA,"IT Infrastructure, Operations & Support",87.5
+2020-11-27,CA,"IT Infrastructure, Operations & Support",91.5
+2020-12-11,CA,"IT Infrastructure, Operations & Support",95.9
+2020-12-25,CA,"IT Infrastructure, Operations & Support",98.8
+2021-01-08,CA,"IT Infrastructure, Operations & Support",99.3
+2021-01-22,CA,"IT Infrastructure, Operations & Support",102.1
+2021-02-05,CA,"IT Infrastructure, Operations & Support",103.3
+2021-02-19,CA,"IT Infrastructure, Operations & Support",107.7
+2021-03-05,CA,"IT Infrastructure, Operations & Support",112.3
+2021-03-19,CA,"IT Infrastructure, Operations & Support",115.3
+2021-04-02,CA,"IT Infrastructure, Operations & Support",120.4
+2021-04-16,CA,"IT Infrastructure, Operations & Support",121.9
+2021-04-30,CA,"IT Infrastructure, Operations & Support",128.0
+2021-05-14,CA,"IT Infrastructure, Operations & Support",134.6
+2021-05-28,CA,"IT Infrastructure, Operations & Support",135.7
+2021-06-11,CA,"IT Infrastructure, Operations & Support",136.3
+2021-06-25,CA,"IT Infrastructure, Operations & Support",137.8
+2021-07-09,CA,"IT Infrastructure, Operations & Support",139.7
+2021-07-23,CA,"IT Infrastructure, Operations & Support",143.3
+2021-08-06,CA,"IT Infrastructure, Operations & Support",146.0
+2021-08-20,CA,"IT Infrastructure, Operations & Support",151.6
+2021-09-03,CA,"IT Infrastructure, Operations & Support",154.8
+2021-09-17,CA,"IT Infrastructure, Operations & Support",154.6
+2021-10-01,CA,"IT Infrastructure, Operations & Support",162.1
+2021-10-15,CA,"IT Infrastructure, Operations & Support",158.6
+2021-10-29,CA,"IT Infrastructure, Operations & Support",161.2
+2021-11-12,CA,"IT Infrastructure, Operations & Support",165.6
+2021-11-26,CA,"IT Infrastructure, Operations & Support",163.5
+2021-12-10,CA,"IT Infrastructure, Operations & Support",165.0
+2021-12-24,CA,"IT Infrastructure, Operations & Support",169.7
+2022-01-07,CA,"IT Infrastructure, Operations & Support",167.7
+2022-01-21,CA,"IT Infrastructure, Operations & Support",171.9
+2022-02-04,CA,"IT Infrastructure, Operations & Support",172.9
+2022-02-18,CA,"IT Infrastructure, Operations & Support",176.3
+2022-03-04,CA,"IT Infrastructure, Operations & Support",174.5
+2022-03-18,CA,"IT Infrastructure, Operations & Support",173.8
+2022-04-01,CA,"IT Infrastructure, Operations & Support",174.4
+2022-04-15,CA,"IT Infrastructure, Operations & Support",177.0
+2022-04-29,CA,"IT Infrastructure, Operations & Support",179.8
+2022-05-13,CA,"IT Infrastructure, Operations & Support",180.6
+2022-05-27,CA,"IT Infrastructure, Operations & Support",183.3
+2022-06-10,CA,"IT Infrastructure, Operations & Support",178.6
+2022-06-24,CA,"IT Infrastructure, Operations & Support",182.8
+2022-07-08,CA,"IT Infrastructure, Operations & Support",177.7
+2022-07-22,CA,"IT Infrastructure, Operations & Support",174.5
+2022-08-05,CA,"IT Infrastructure, Operations & Support",173.2
+2022-08-19,CA,"IT Infrastructure, Operations & Support",168.4
+2022-09-02,CA,"IT Infrastructure, Operations & Support",170.3
+2022-09-16,CA,"IT Infrastructure, Operations & Support",171.4
+2022-09-30,CA,"IT Infrastructure, Operations & Support",169.5
+2022-10-14,CA,"IT Infrastructure, Operations & Support",161.0
+2022-10-28,CA,"IT Infrastructure, Operations & Support",157.3
+2022-11-11,CA,"IT Infrastructure, Operations & Support",155.9
+2022-11-25,CA,"IT Infrastructure, Operations & Support",154.8
+2022-12-09,CA,"IT Infrastructure, Operations & Support",152.0
+2022-12-23,CA,"IT Infrastructure, Operations & Support",144.8
+2023-01-06,CA,"IT Infrastructure, Operations & Support",142.4
+2023-01-20,CA,"IT Infrastructure, Operations & Support",140.2
+2023-02-03,CA,"IT Infrastructure, Operations & Support",136.6
+2023-02-17,CA,"IT Infrastructure, Operations & Support",134.3
+2023-03-03,CA,"IT Infrastructure, Operations & Support",128.7
+2023-03-17,CA,"IT Infrastructure, Operations & Support",128.0
+2023-03-31,CA,"IT Infrastructure, Operations & Support",125.3
+2023-04-14,CA,"IT Infrastructure, Operations & Support",121.5
+2023-04-28,CA,"IT Infrastructure, Operations & Support",117.9
+2023-05-12,CA,"IT Infrastructure, Operations & Support",113.6
+2023-05-26,CA,"IT Infrastructure, Operations & Support",110.0
+2023-06-09,CA,"IT Infrastructure, Operations & Support",107.7
+2023-06-23,CA,"IT Infrastructure, Operations & Support",105.2
+2023-07-07,CA,"IT Infrastructure, Operations & Support",102.7
+2023-07-21,CA,"IT Infrastructure, Operations & Support",101.2
+2023-08-04,CA,"IT Infrastructure, Operations & Support",100.4
+2023-08-18,CA,"IT Infrastructure, Operations & Support",98.3
+2023-09-01,CA,"IT Infrastructure, Operations & Support",96.5
+2023-09-15,CA,"IT Infrastructure, Operations & Support",92.6
+2023-09-29,CA,"IT Infrastructure, Operations & Support",92.0
+2023-10-13,CA,"IT Infrastructure, Operations & Support",90.5
+2023-10-27,CA,"IT Infrastructure, Operations & Support",88.9
+2023-11-10,CA,"IT Infrastructure, Operations & Support",84.6
+2023-11-24,CA,"IT Infrastructure, Operations & Support",84.2
+2023-12-08,CA,"IT Infrastructure, Operations & Support",81.7
+2023-12-22,CA,"IT Infrastructure, Operations & Support",83.7
+2024-01-05,CA,"IT Infrastructure, Operations & Support",84.6
+2024-01-19,CA,"IT Infrastructure, Operations & Support",84.1
+2024-02-02,CA,"IT Infrastructure, Operations & Support",84.0
+2024-02-16,CA,"IT Infrastructure, Operations & Support",80.2
+2024-03-01,CA,"IT Infrastructure, Operations & Support",80.9
+2024-03-15,CA,"IT Infrastructure, Operations & Support",79.0
+2024-03-29,CA,"IT Infrastructure, Operations & Support",77.7
+2024-04-12,CA,"IT Infrastructure, Operations & Support",80.0
+2024-04-26,CA,"IT Infrastructure, Operations & Support",76.4
+2024-05-10,CA,"IT Infrastructure, Operations & Support",75.7
+2024-05-24,CA,"IT Infrastructure, Operations & Support",73.4
+2024-06-07,CA,"IT Infrastructure, Operations & Support",76.5
+2024-06-21,CA,"IT Infrastructure, Operations & Support",74.8
+2024-07-05,CA,"IT Infrastructure, Operations & Support",74.9
+2024-07-19,CA,"IT Infrastructure, Operations & Support",71.5
+2024-08-02,CA,"IT Infrastructure, Operations & Support",68.4
+2024-08-16,CA,"IT Infrastructure, Operations & Support",65.0
+2024-08-30,CA,"IT Infrastructure, Operations & Support",66.3
+2024-09-13,CA,"IT Infrastructure, Operations & Support",69.0
+2024-09-27,CA,"IT Infrastructure, Operations & Support",68.1
+2024-10-11,CA,"IT Infrastructure, Operations & Support",69.9
+2024-10-25,CA,"IT Infrastructure, Operations & Support",70.4
+2024-11-08,CA,"IT Infrastructure, Operations & Support",68.9
+2024-11-22,CA,"IT Infrastructure, Operations & Support",71.7
+2024-12-06,CA,"IT Infrastructure, Operations & Support",77.5
+2024-12-20,CA,"IT Infrastructure, Operations & Support",75.2
+2025-01-03,CA,"IT Infrastructure, Operations & Support",76.4
+2025-01-17,CA,"IT Infrastructure, Operations & Support",73.3
+2025-01-31,CA,"IT Infrastructure, Operations & Support",73.1
+2025-02-14,CA,"IT Infrastructure, Operations & Support",71.0
+2025-02-28,CA,"IT Infrastructure, Operations & Support",71.7
+2025-03-14,CA,"IT Infrastructure, Operations & Support",71.8
+2025-03-28,CA,"IT Infrastructure, Operations & Support",67.8
+2025-04-11,CA,"IT Infrastructure, Operations & Support",70.7
+2025-04-25,CA,"IT Infrastructure, Operations & Support",71.1
+2025-05-09,CA,"IT Infrastructure, Operations & Support",72.9
+2025-05-23,CA,"IT Infrastructure, Operations & Support",70.5
+2025-06-06,CA,"IT Infrastructure, Operations & Support",69.3
+2025-06-20,CA,"IT Infrastructure, Operations & Support",70.6
+2025-07-04,CA,"IT Infrastructure, Operations & Support",69.5
+2025-07-18,CA,"IT Infrastructure, Operations & Support",70.3
+2025-08-01,CA,"IT Infrastructure, Operations & Support",71.2
+2025-08-15,CA,"IT Infrastructure, Operations & Support",68.8
+2025-08-29,CA,"IT Infrastructure, Operations & Support",67.9
+2025-09-12,CA,"IT Infrastructure, Operations & Support",68.6
+2025-09-26,CA,"IT Infrastructure, Operations & Support",68.3
+2025-10-10,CA,"IT Infrastructure, Operations & Support",69.3
+2025-10-24,CA,"IT Infrastructure, Operations & Support",68.5
+2025-11-07,CA,"IT Infrastructure, Operations & Support",69.5
+2025-11-21,CA,"IT Infrastructure, Operations & Support",69.4
+2025-12-05,CA,"IT Infrastructure, Operations & Support",66.2
+2025-12-19,CA,"IT Infrastructure, Operations & Support",66.0
+2026-01-02,CA,"IT Infrastructure, Operations & Support",67.3
+2026-01-16,CA,"IT Infrastructure, Operations & Support",65.2
+2026-01-30,CA,"IT Infrastructure, Operations & Support",66.1
+2026-02-13,CA,"IT Infrastructure, Operations & Support",65.6
+2026-02-27,CA,"IT Infrastructure, Operations & Support",66.3
+2026-03-13,CA,"IT Infrastructure, Operations & Support",68.0
+2026-03-27,CA,"IT Infrastructure, Operations & Support",66.9
+2026-04-10,CA,"IT Infrastructure, Operations & Support",67.9
+2026-04-24,CA,"IT Infrastructure, Operations & Support",67.8
+2026-05-08,CA,"IT Infrastructure, Operations & Support",68.3
+2026-05-22,CA,"IT Infrastructure, Operations & Support",70.3
+2026-06-05,CA,"IT Infrastructure, Operations & Support",69.8
+2026-06-19,CA,"IT Infrastructure, Operations & Support",69.3
+2026-07-03,CA,"IT Infrastructure, Operations & Support",67.6
+2026-07-17,CA,"IT Infrastructure, Operations & Support",70.2
+2026-07-31,CA,"IT Infrastructure, Operations & Support",69.4
+2026-08-14,CA,"IT Infrastructure, Operations & Support",69.7
+2026-08-28,CA,"IT Infrastructure, Operations & Support",69.4
+2026-09-11,CA,"IT Infrastructure, Operations & Support",70.1
+2026-09-25,CA,"IT Infrastructure, Operations & Support",68.1
+2026-10-09,CA,"IT Infrastructure, Operations & Support",70.3
+2026-10-23,CA,"IT Infrastructure, Operations & Support",69.3
+2026-11-06,CA,"IT Infrastructure, Operations & Support",66.7
+2026-11-20,CA,"IT Infrastructure, Operations & Support",66.5
+2026-12-04,CA,"IT Infrastructure, Operations & Support",69.7
+2020-02-07,CA,IT Systems & Solutions,100.2
+2020-02-21,CA,IT Systems & Solutions,101.4
+2020-03-06,CA,IT Systems & Solutions,102.5
+2020-03-20,CA,IT Systems & Solutions,99.8
+2020-04-03,CA,IT Systems & Solutions,76.0
+2020-04-17,CA,IT Systems & Solutions,63.9
+2020-05-01,CA,IT Systems & Solutions,57.8
+2020-05-15,CA,IT Systems & Solutions,54.9
+2020-05-29,CA,IT Systems & Solutions,56.0
+2020-06-12,CA,IT Systems & Solutions,59.4
+2020-06-26,CA,IT Systems & Solutions,60.7
+2020-07-10,CA,IT Systems & Solutions,63.1
+2020-07-24,CA,IT Systems & Solutions,67.2
+2020-08-07,CA,IT Systems & Solutions,71.7
+2020-08-21,CA,IT Systems & Solutions,71.5
+2020-09-04,CA,IT Systems & Solutions,72.0
+2020-09-18,CA,IT Systems & Solutions,78.8
+2020-10-02,CA,IT Systems & Solutions,84.9
+2020-10-16,CA,IT Systems & Solutions,87.9
+2020-10-30,CA,IT Systems & Solutions,86.3
+2020-11-13,CA,IT Systems & Solutions,90.5
+2020-11-27,CA,IT Systems & Solutions,94.1
+2020-12-11,CA,IT Systems & Solutions,99.1
+2020-12-25,CA,IT Systems & Solutions,102.2
+2021-01-08,CA,IT Systems & Solutions,102.6
+2021-01-22,CA,IT Systems & Solutions,105.8
+2021-02-05,CA,IT Systems & Solutions,110.5
+2021-02-19,CA,IT Systems & Solutions,116.4
+2021-03-05,CA,IT Systems & Solutions,122.5
+2021-03-19,CA,IT Systems & Solutions,126.6
+2021-04-02,CA,IT Systems & Solutions,132.0
+2021-04-16,CA,IT Systems & Solutions,133.9
+2021-04-30,CA,IT Systems & Solutions,140.4
+2021-05-14,CA,IT Systems & Solutions,143.6
+2021-05-28,CA,IT Systems & Solutions,148.6
+2021-06-11,CA,IT Systems & Solutions,153.2
+2021-06-25,CA,IT Systems & Solutions,154.6
+2021-07-09,CA,IT Systems & Solutions,159.4
+2021-07-23,CA,IT Systems & Solutions,162.8
+2021-08-06,CA,IT Systems & Solutions,163.7
+2021-08-20,CA,IT Systems & Solutions,168.1
+2021-09-03,CA,IT Systems & Solutions,168.3
+2021-09-17,CA,IT Systems & Solutions,169.8
+2021-10-01,CA,IT Systems & Solutions,174.8
+2021-10-15,CA,IT Systems & Solutions,180.4
+2021-10-29,CA,IT Systems & Solutions,188.4
+2021-11-12,CA,IT Systems & Solutions,195.4
+2021-11-26,CA,IT Systems & Solutions,194.9
+2021-12-10,CA,IT Systems & Solutions,191.6
+2021-12-24,CA,IT Systems & Solutions,195.7
+2022-01-07,CA,IT Systems & Solutions,188.7
+2022-01-21,CA,IT Systems & Solutions,202.9
+2022-02-04,CA,IT Systems & Solutions,206.9
+2022-02-18,CA,IT Systems & Solutions,206.7
+2022-03-04,CA,IT Systems & Solutions,210.8
+2022-03-18,CA,IT Systems & Solutions,212.6
+2022-04-01,CA,IT Systems & Solutions,213.7
+2022-04-15,CA,IT Systems & Solutions,209.0
+2022-04-29,CA,IT Systems & Solutions,211.2
+2022-05-13,CA,IT Systems & Solutions,211.4
+2022-05-27,CA,IT Systems & Solutions,208.8
+2022-06-10,CA,IT Systems & Solutions,205.9
+2022-06-24,CA,IT Systems & Solutions,202.8
+2022-07-08,CA,IT Systems & Solutions,199.6
+2022-07-22,CA,IT Systems & Solutions,195.7
+2022-08-05,CA,IT Systems & Solutions,192.2
+2022-08-19,CA,IT Systems & Solutions,181.2
+2022-09-02,CA,IT Systems & Solutions,171.7
+2022-09-16,CA,IT Systems & Solutions,171.1
+2022-09-30,CA,IT Systems & Solutions,168.2
+2022-10-14,CA,IT Systems & Solutions,163.6
+2022-10-28,CA,IT Systems & Solutions,159.9
+2022-11-11,CA,IT Systems & Solutions,159.6
+2022-11-25,CA,IT Systems & Solutions,156.8
+2022-12-09,CA,IT Systems & Solutions,149.5
+2022-12-23,CA,IT Systems & Solutions,142.5
+2023-01-06,CA,IT Systems & Solutions,134.7
+2023-01-20,CA,IT Systems & Solutions,134.2
+2023-02-03,CA,IT Systems & Solutions,132.8
+2023-02-17,CA,IT Systems & Solutions,128.8
+2023-03-03,CA,IT Systems & Solutions,124.3
+2023-03-17,CA,IT Systems & Solutions,123.9
+2023-03-31,CA,IT Systems & Solutions,125.7
+2023-04-14,CA,IT Systems & Solutions,122.8
+2023-04-28,CA,IT Systems & Solutions,120.0
+2023-05-12,CA,IT Systems & Solutions,119.5
+2023-05-26,CA,IT Systems & Solutions,115.9
+2023-06-09,CA,IT Systems & Solutions,110.7
+2023-06-23,CA,IT Systems & Solutions,110.2
+2023-07-07,CA,IT Systems & Solutions,105.1
+2023-07-21,CA,IT Systems & Solutions,105.3
+2023-08-04,CA,IT Systems & Solutions,105.6
+2023-08-18,CA,IT Systems & Solutions,102.8
+2023-09-01,CA,IT Systems & Solutions,102.2
+2023-09-15,CA,IT Systems & Solutions,101.8
+2023-09-29,CA,IT Systems & Solutions,103.7
+2023-10-13,CA,IT Systems & Solutions,104.0
+2023-10-27,CA,IT Systems & Solutions,99.8
+2023-11-10,CA,IT Systems & Solutions,97.8
+2023-11-24,CA,IT Systems & Solutions,94.8
+2023-12-08,CA,IT Systems & Solutions,89.9
+2023-12-22,CA,IT Systems & Solutions,93.5
+2024-01-05,CA,IT Systems & Solutions,93.5
+2024-01-19,CA,IT Systems & Solutions,92.4
+2024-02-02,CA,IT Systems & Solutions,92.9
+2024-02-16,CA,IT Systems & Solutions,91.8
+2024-03-01,CA,IT Systems & Solutions,88.3
+2024-03-15,CA,IT Systems & Solutions,90.2
+2024-03-29,CA,IT Systems & Solutions,90.3
+2024-04-12,CA,IT Systems & Solutions,88.8
+2024-04-26,CA,IT Systems & Solutions,87.1
+2024-05-10,CA,IT Systems & Solutions,86.4
+2024-05-24,CA,IT Systems & Solutions,81.2
+2024-06-07,CA,IT Systems & Solutions,85.3
+2024-06-21,CA,IT Systems & Solutions,84.5
+2024-07-05,CA,IT Systems & Solutions,84.9
+2024-07-19,CA,IT Systems & Solutions,81.9
+2024-08-02,CA,IT Systems & Solutions,80.8
+2024-08-16,CA,IT Systems & Solutions,80.1
+2024-08-30,CA,IT Systems & Solutions,80.6
+2024-09-13,CA,IT Systems & Solutions,81.3
+2024-09-27,CA,IT Systems & Solutions,79.8
+2024-10-11,CA,IT Systems & Solutions,78.8
+2024-10-25,CA,IT Systems & Solutions,79.0
+2024-11-08,CA,IT Systems & Solutions,79.9
+2024-11-22,CA,IT Systems & Solutions,79.5
+2024-12-06,CA,IT Systems & Solutions,81.2
+2024-12-20,CA,IT Systems & Solutions,80.6
+2025-01-03,CA,IT Systems & Solutions,79.7
+2025-01-17,CA,IT Systems & Solutions,82.0
+2025-01-31,CA,IT Systems & Solutions,82.5
+2025-02-14,CA,IT Systems & Solutions,80.8
+2025-02-28,CA,IT Systems & Solutions,79.2
+2025-03-14,CA,IT Systems & Solutions,76.4
+2025-03-28,CA,IT Systems & Solutions,78.1
+2025-04-11,CA,IT Systems & Solutions,81.0
+2025-04-25,CA,IT Systems & Solutions,79.2
+2025-05-09,CA,IT Systems & Solutions,79.6
+2025-05-23,CA,IT Systems & Solutions,79.4
+2025-06-06,CA,IT Systems & Solutions,79.9
+2025-06-20,CA,IT Systems & Solutions,80.2
+2025-07-04,CA,IT Systems & Solutions,81.5
+2025-07-18,CA,IT Systems & Solutions,84.3
+2025-08-01,CA,IT Systems & Solutions,86.3
+2025-08-15,CA,IT Systems & Solutions,86.7
+2025-08-29,CA,IT Systems & Solutions,85.4
+2025-09-12,CA,IT Systems & Solutions,86.7
+2025-09-26,CA,IT Systems & Solutions,86.7
+2025-10-10,CA,IT Systems & Solutions,86.3
+2025-10-24,CA,IT Systems & Solutions,86.0
+2025-11-07,CA,IT Systems & Solutions,86.9
+2025-11-21,CA,IT Systems & Solutions,91.1
+2025-12-05,CA,IT Systems & Solutions,91.7
+2025-12-19,CA,IT Systems & Solutions,91.6
+2026-01-02,CA,IT Systems & Solutions,91.2
+2026-01-16,CA,IT Systems & Solutions,92.5
+2026-01-30,CA,IT Systems & Solutions,85.4
+2026-02-13,CA,IT Systems & Solutions,83.6
+2026-02-27,CA,IT Systems & Solutions,83.6
+2026-03-13,CA,IT Systems & Solutions,83.6
+2026-03-27,CA,IT Systems & Solutions,85.3
+2026-04-10,CA,IT Systems & Solutions,84.6
+2026-04-24,CA,IT Systems & Solutions,86.7
+2026-05-08,CA,IT Systems & Solutions,86.6
+2026-05-22,CA,IT Systems & Solutions,85.4
+2026-06-05,CA,IT Systems & Solutions,85.8
+2026-06-19,CA,IT Systems & Solutions,86.0
+2026-07-03,CA,IT Systems & Solutions,83.9
+2026-07-17,CA,IT Systems & Solutions,86.7
+2026-07-31,CA,IT Systems & Solutions,86.6
+2026-08-14,CA,IT Systems & Solutions,86.0
+2026-08-28,CA,IT Systems & Solutions,84.6
+2026-09-11,CA,IT Systems & Solutions,88.0
+2026-09-25,CA,IT Systems & Solutions,88.2
+2026-10-09,CA,IT Systems & Solutions,87.8
+2026-10-23,CA,IT Systems & Solutions,86.9
+2026-11-06,CA,IT Systems & Solutions,86.9
+2026-11-20,CA,IT Systems & Solutions,88.6
+2026-12-04,CA,IT Systems & Solutions,87.4
+2020-02-07,CA,Software Development,100.7
+2020-02-21,CA,Software Development,102.2
+2020-03-06,CA,Software Development,103.4
+2020-03-20,CA,Software Development,101.8
+2020-04-03,CA,Software Development,80.8
+2020-04-17,CA,Software Development,72.3
+2020-05-01,CA,Software Development,68.4
+2020-05-15,CA,Software Development,66.3
+2020-05-29,CA,Software Development,65.3
+2020-06-12,CA,Software Development,68.4
+2020-06-26,CA,Software Development,69.6
+2020-07-10,CA,Software Development,72.7
+2020-07-24,CA,Software Development,74.8
+2020-08-07,CA,Software Development,79.2
+2020-08-21,CA,Software Development,80.3
+2020-09-04,CA,Software Development,84.1
+2020-09-18,CA,Software Development,86.8
+2020-10-02,CA,Software Development,91.0
+2020-10-16,CA,Software Development,93.3
+2020-10-30,CA,Software Development,94.8
+2020-11-13,CA,Software Development,99.5
+2020-11-27,CA,Software Development,104.9
+2020-12-11,CA,Software Development,109.6
+2020-12-25,CA,Software Development,112.4
+2021-01-08,CA,Software Development,112.5
+2021-01-22,CA,Software Development,118.1
+2021-02-05,CA,Software Development,125.9
+2021-02-19,CA,Software Development,131.0
+2021-03-05,CA,Software Development,136.9
+2021-03-19,CA,Software Development,141.8
+2021-04-02,CA,Software Development,146.1
+2021-04-16,CA,Software Development,149.3
+2021-04-30,CA,Software Development,153.8
+2021-05-14,CA,Software Development,159.8
+2021-05-28,CA,Software Development,163.6
+2021-06-11,CA,Software Development,167.8
+2021-06-25,CA,Software Development,171.2
+2021-07-09,CA,Software Development,174.5
+2021-07-23,CA,Software Development,178.4
+2021-08-06,CA,Software Development,179.8
+2021-08-20,CA,Software Development,184.3
+2021-09-03,CA,Software Development,187.7
+2021-09-17,CA,Software Development,190.0
+2021-10-01,CA,Software Development,194.3
+2021-10-15,CA,Software Development,197.5
+2021-10-29,CA,Software Development,201.5
+2021-11-12,CA,Software Development,206.8
+2021-11-26,CA,Software Development,208.4
+2021-12-10,CA,Software Development,209.9
+2021-12-24,CA,Software Development,210.3
+2022-01-07,CA,Software Development,206.0
+2022-01-21,CA,Software Development,212.7
+2022-02-04,CA,Software Development,220.2
+2022-02-18,CA,Software Development,220.6
+2022-03-04,CA,Software Development,224.3
+2022-03-18,CA,Software Development,224.6
+2022-04-01,CA,Software Development,225.8
+2022-04-15,CA,Software Development,221.4
+2022-04-29,CA,Software Development,223.0
+2022-05-13,CA,Software Development,228.7
+2022-05-27,CA,Software Development,228.6
+2022-06-10,CA,Software Development,222.3
+2022-06-24,CA,Software Development,219.7
+2022-07-08,CA,Software Development,212.6
+2022-07-22,CA,Software Development,204.4
+2022-08-05,CA,Software Development,199.2
+2022-08-19,CA,Software Development,196.7
+2022-09-02,CA,Software Development,187.8
+2022-09-16,CA,Software Development,182.7
+2022-09-30,CA,Software Development,175.8
+2022-10-14,CA,Software Development,166.4
+2022-10-28,CA,Software Development,158.6
+2022-11-11,CA,Software Development,152.5
+2022-11-25,CA,Software Development,146.9
+2022-12-09,CA,Software Development,140.7
+2022-12-23,CA,Software Development,132.6
+2023-01-06,CA,Software Development,125.4
+2023-01-20,CA,Software Development,120.7
+2023-02-03,CA,Software Development,116.6
+2023-02-17,CA,Software Development,112.4
+2023-03-03,CA,Software Development,104.9
+2023-03-17,CA,Software Development,103.3
+2023-03-31,CA,Software Development,101.8
+2023-04-14,CA,Software Development,99.1
+2023-04-28,CA,Software Development,94.0
+2023-05-12,CA,Software Development,90.6
+2023-05-26,CA,Software Development,87.5
+2023-06-09,CA,Software Development,81.9
+2023-06-23,CA,Software Development,80.8
+2023-07-07,CA,Software Development,79.4
+2023-07-21,CA,Software Development,80.2
+2023-08-04,CA,Software Development,80.7
+2023-08-18,CA,Software Development,80.0
+2023-09-01,CA,Software Development,80.1
+2023-09-15,CA,Software Development,80.3
+2023-09-29,CA,Software Development,78.7
+2023-10-13,CA,Software Development,76.9
+2023-10-27,CA,Software Development,74.1
+2023-11-10,CA,Software Development,73.4
+2023-11-24,CA,Software Development,70.8
+2023-12-08,CA,Software Development,71.7
+2023-12-22,CA,Software Development,73.1
+2024-01-05,CA,Software Development,73.0
+2024-01-19,CA,Software Development,71.9
+2024-02-02,CA,Software Development,71.8
+2024-02-16,CA,Software Development,70.8
+2024-03-01,CA,Software Development,68.6
+2024-03-15,CA,Software Development,68.2
+2024-03-29,CA,Software Development,69.2
+2024-04-12,CA,Software Development,68.8
+2024-04-26,CA,Software Development,70.3
+2024-05-10,CA,Software Development,72.3
+2024-05-24,CA,Software Development,69.1
+2024-06-07,CA,Software Development,70.5
+2024-06-21,CA,Software Development,68.9
+2024-07-05,CA,Software Development,69.2
+2024-07-19,CA,Software Development,70.0
+2024-08-02,CA,Software Development,70.2
+2024-08-16,CA,Software Development,70.1
+2024-08-30,CA,Software Development,70.2
+2024-09-13,CA,Software Development,72.6
+2024-09-27,CA,Software Development,71.9
+2024-10-11,CA,Software Development,72.2
+2024-10-25,CA,Software Development,71.8
+2024-11-08,CA,Software Development,71.7
+2024-11-22,CA,Software Development,72.8
+2024-12-06,CA,Software Development,75.0
+2024-12-20,CA,Software Development,73.1
+2025-01-03,CA,Software Development,73.3
+2025-01-17,CA,Software Development,73.6
+2025-01-31,CA,Software Development,73.1
+2025-02-14,CA,Software Development,73.5
+2025-02-28,CA,Software Development,73.5
+2025-03-14,CA,Software Development,73.4
+2025-03-28,CA,Software Development,74.7
+2025-04-11,CA,Software Development,76.4
+2025-04-25,CA,Software Development,75.6
+2025-05-09,CA,Software Development,74.4
+2025-05-23,CA,Software Development,75.5
+2025-06-06,CA,Software Development,76.3
+2025-06-20,CA,Software Development,78.3
+2025-07-04,CA,Software Development,78.2
+2025-07-18,CA,Software Development,77.7
+2025-08-01,CA,Software Development,78.9
+2025-08-15,CA,Software Development,79.5
+2025-08-29,CA,Software Development,80.4
+2025-09-12,CA,Software Development,77.4
+2025-09-26,CA,Software Development,77.8
+2025-10-10,CA,Software Development,78.7
+2025-10-24,CA,Software Development,79.1
+2025-11-07,CA,Software Development,80.1
+2025-11-21,CA,Software Development,82.2
+2025-12-05,CA,Software Development,83.5
+2025-12-19,CA,Software Development,85.1
+2026-01-02,CA,Software Development,85.2
+2026-01-16,CA,Software Development,84.2
+2026-01-30,CA,Software Development,80.2
+2026-02-13,CA,Software Development,78.3
+2026-02-27,CA,Software Development,78.8
+2026-03-13,CA,Software Development,79.5
+2026-03-27,CA,Software Development,80.6
+2026-04-10,CA,Software Development,77.6
+2026-04-24,CA,Software Development,77.7
+2026-05-08,CA,Software Development,78.6
+2026-05-22,CA,Software Development,81.0
+2026-06-05,CA,Software Development,80.7
+2026-06-19,CA,Software Development,81.9
+2026-07-03,CA,Software Development,77.2
+2026-07-17,CA,Software Development,79.9
+2026-07-31,CA,Software Development,79.4
+2026-08-14,CA,Software Development,77.6
+2026-08-28,CA,Software Development,78.0
+2026-09-11,CA,Software Development,78.6
+2026-09-25,CA,Software Development,78.6
+2026-10-09,CA,Software Development,77.4
+2026-10-23,CA,Software Development,76.9
+2026-11-06,CA,Software Development,76.8
+2026-11-20,CA,Software Development,75.4
+2026-12-04,CA,Software Development,75.2
+2020-02-07,DE,Data & Analytics,99.0
+2020-02-21,DE,Data & Analytics,97.9
+2020-03-06,DE,Data & Analytics,97.5
+2020-03-20,DE,Data & Analytics,95.0
+2020-04-03,DE,Data & Analytics,82.7
+2020-04-17,DE,Data & Analytics,78.2
+2020-05-01,DE,Data & Analytics,76.2
+2020-05-15,DE,Data & Analytics,73.3
+2020-05-29,DE,Data & Analytics,70.7
+2020-06-12,DE,Data & Analytics,72.3
+2020-06-26,DE,Data & Analytics,73.3
+2020-07-10,DE,Data & Analytics,74.5
+2020-07-24,DE,Data & Analytics,72.8
+2020-08-07,DE,Data & Analytics,73.5
+2020-08-21,DE,Data & Analytics,74.3
+2020-09-04,DE,Data & Analytics,76.9
+2020-09-18,DE,Data & Analytics,76.2
+2020-10-02,DE,Data & Analytics,79.7
+2020-10-16,DE,Data & Analytics,84.6
+2020-10-30,DE,Data & Analytics,87.3
+2020-11-13,DE,Data & Analytics,88.7
+2020-11-27,DE,Data & Analytics,88.0
+2020-12-11,DE,Data & Analytics,89.0
+2020-12-25,DE,Data & Analytics,92.6
+2021-01-08,DE,Data & Analytics,93.5
+2021-01-22,DE,Data & Analytics,94.1
+2021-02-05,DE,Data & Analytics,95.5
+2021-02-19,DE,Data & Analytics,98.3
+2021-03-05,DE,Data & Analytics,100.2
+2021-03-19,DE,Data & Analytics,104.4
+2021-04-02,DE,Data & Analytics,110.3
+2021-04-16,DE,Data & Analytics,110.5
+2021-04-30,DE,Data & Analytics,114.6
+2021-05-14,DE,Data & Analytics,119.2
+2021-05-28,DE,Data & Analytics,121.9
+2021-06-11,DE,Data & Analytics,124.4
+2021-06-25,DE,Data & Analytics,126.5
+2021-07-09,DE,Data & Analytics,130.7
+2021-07-23,DE,Data & Analytics,135.7
+2021-08-06,DE,Data & Analytics,139.9
+2021-08-20,DE,Data & Analytics,145.7
+2021-09-03,DE,Data & Analytics,147.6
+2021-09-17,DE,Data & Analytics,149.2
+2021-10-01,DE,Data & Analytics,152.0
+2021-10-15,DE,Data & Analytics,157.6
+2021-10-29,DE,Data & Analytics,160.0
+2021-11-12,DE,Data & Analytics,161.3
+2021-11-26,DE,Data & Analytics,162.9
+2021-12-10,DE,Data & Analytics,164.7
+2021-12-24,DE,Data & Analytics,166.3
+2022-01-07,DE,Data & Analytics,168.0
+2022-01-21,DE,Data & Analytics,167.0
+2022-02-04,DE,Data & Analytics,170.8
+2022-02-18,DE,Data & Analytics,175.4
+2022-03-04,DE,Data & Analytics,177.7
+2022-03-18,DE,Data & Analytics,177.6
+2022-04-01,DE,Data & Analytics,180.2
+2022-04-15,DE,Data & Analytics,182.7
+2022-04-29,DE,Data & Analytics,184.3
+2022-05-13,DE,Data & Analytics,184.3
+2022-05-27,DE,Data & Analytics,184.6
+2022-06-10,DE,Data & Analytics,184.9
+2022-06-24,DE,Data & Analytics,183.3
+2022-07-08,DE,Data & Analytics,179.9
+2022-07-22,DE,Data & Analytics,178.4
+2022-08-05,DE,Data & Analytics,177.1
+2022-08-19,DE,Data & Analytics,174.5
+2022-09-02,DE,Data & Analytics,173.9
+2022-09-16,DE,Data & Analytics,170.3
+2022-09-30,DE,Data & Analytics,169.7
+2022-10-14,DE,Data & Analytics,162.8
+2022-10-28,DE,Data & Analytics,164.2
+2022-11-11,DE,Data & Analytics,165.8
+2022-11-25,DE,Data & Analytics,160.5
+2022-12-09,DE,Data & Analytics,160.0
+2022-12-23,DE,Data & Analytics,152.5
+2023-01-06,DE,Data & Analytics,150.3
+2023-01-20,DE,Data & Analytics,148.6
+2023-02-03,DE,Data & Analytics,145.9
+2023-02-17,DE,Data & Analytics,147.9
+2023-03-03,DE,Data & Analytics,145.0
+2023-03-17,DE,Data & Analytics,146.0
+2023-03-31,DE,Data & Analytics,141.5
+2023-04-14,DE,Data & Analytics,139.4
+2023-04-28,DE,Data & Analytics,138.8
+2023-05-12,DE,Data & Analytics,134.6
+2023-05-26,DE,Data & Analytics,132.9
+2023-06-09,DE,Data & Analytics,131.5
+2023-06-23,DE,Data & Analytics,131.7
+2023-07-07,DE,Data & Analytics,131.2
+2023-07-21,DE,Data & Analytics,130.0
+2023-08-04,DE,Data & Analytics,128.5
+2023-08-18,DE,Data & Analytics,127.6
+2023-09-01,DE,Data & Analytics,125.9
+2023-09-15,DE,Data & Analytics,124.8
+2023-09-29,DE,Data & Analytics,121.6
+2023-10-13,DE,Data & Analytics,122.1
+2023-10-27,DE,Data & Analytics,119.9
+2023-11-10,DE,Data & Analytics,121.7
+2023-11-24,DE,Data & Analytics,120.7
+2023-12-08,DE,Data & Analytics,118.3
+2023-12-22,DE,Data & Analytics,117.4
+2024-01-05,DE,Data & Analytics,116.6
+2024-01-19,DE,Data & Analytics,115.8
+2024-02-02,DE,Data & Analytics,114.2
+2024-02-16,DE,Data & Analytics,112.2
+2024-03-01,DE,Data & Analytics,111.7
+2024-03-15,DE,Data & Analytics,106.8
+2024-03-29,DE,Data & Analytics,107.5
+2024-04-12,DE,Data & Analytics,106.6
+2024-04-26,DE,Data & Analytics,106.3
+2024-05-10,DE,Data & Analytics,104.2
+2024-05-24,DE,Data & Analytics,101.1
+2024-06-07,DE,Data & Analytics,101.1
+2024-06-21,DE,Data & Analytics,102.2
+2024-07-05,DE,Data & Analytics,103.7
+2024-07-19,DE,Data & Analytics,101.7
+2024-08-02,DE,Data & Analytics,101.8
+2024-08-16,DE,Data & Analytics,101.4
+2024-08-30,DE,Data & Analytics,99.3
+2024-09-13,DE,Data & Analytics,97.4
+2024-09-27,DE,Data & Analytics,96.7
+2024-10-11,DE,Data & Analytics,94.6
+2024-10-25,DE,Data & Analytics,94.7
+2024-11-08,DE,Data & Analytics,93.4
+2024-11-22,DE,Data & Analytics,92.2
+2024-12-06,DE,Data & Analytics,90.1
+2024-12-20,DE,Data & Analytics,91.1
+2025-01-03,DE,Data & Analytics,90.6
+2025-01-17,DE,Data & Analytics,90.9
+2025-01-31,DE,Data & Analytics,90.5
+2025-02-14,DE,Data & Analytics,88.0
+2025-02-28,DE,Data & Analytics,87.7
+2025-03-14,DE,Data & Analytics,89.3
+2025-03-28,DE,Data & Analytics,88.8
+2025-04-11,DE,Data & Analytics,88.7
+2025-04-25,DE,Data & Analytics,87.1
+2025-05-09,DE,Data & Analytics,87.2
+2025-05-23,DE,Data & Analytics,86.2
+2025-06-06,DE,Data & Analytics,87.5
+2025-06-20,DE,Data & Analytics,85.0
+2025-07-04,DE,Data & Analytics,83.3
+2025-07-18,DE,Data & Analytics,82.6
+2025-08-01,DE,Data & Analytics,83.3
+2025-08-15,DE,Data & Analytics,83.3
+2025-08-29,DE,Data & Analytics,84.9
+2025-09-12,DE,Data & Analytics,84.9
+2025-09-26,DE,Data & Analytics,84.2
+2025-10-10,DE,Data & Analytics,87.1
+2025-10-24,DE,Data & Analytics,86.5
+2025-11-07,DE,Data & Analytics,84.7
+2025-11-21,DE,Data & Analytics,85.5
+2025-12-05,DE,Data & Analytics,87.5
+2025-12-19,DE,Data & Analytics,88.7
+2026-01-02,DE,Data & Analytics,90.0
+2026-01-16,DE,Data & Analytics,86.2
+2026-01-30,DE,Data & Analytics,82.5
+2026-02-13,DE,Data & Analytics,82.6
+2026-02-27,DE,Data & Analytics,82.7
+2026-03-13,DE,Data & Analytics,81.2
+2026-03-27,DE,Data & Analytics,80.2
+2026-04-10,DE,Data & Analytics,78.1
+2026-04-24,DE,Data & Analytics,78.8
+2026-05-08,DE,Data & Analytics,81.1
+2026-05-22,DE,Data & Analytics,80.2
+2026-06-05,DE,Data & Analytics,78.2
+2026-06-19,DE,Data & Analytics,78.3
+2026-07-03,DE,Data & Analytics,77.8
+2026-07-17,DE,Data & Analytics,76.8
+2026-07-31,DE,Data & Analytics,77.8
+2026-08-14,DE,Data & Analytics,75.2
+2026-08-28,DE,Data & Analytics,75.1
+2026-09-11,DE,Data & Analytics,75.8
+2026-09-25,DE,Data & Analytics,74.8
+2026-10-09,DE,Data & Analytics,72.8
+2026-10-23,DE,Data & Analytics,73.4
+2026-11-06,DE,Data & Analytics,73.5
+2026-11-20,DE,Data & Analytics,70.3
+2026-12-04,DE,Data & Analytics,65.3
+2020-02-07,DE,"IT Infrastructure, Operations & Support",99.8
+2020-02-21,DE,"IT Infrastructure, Operations & Support",101.1
+2020-03-06,DE,"IT Infrastructure, Operations & Support",102.4
+2020-03-20,DE,"IT Infrastructure, Operations & Support",98.4
+2020-04-03,DE,"IT Infrastructure, Operations & Support",91.9
+2020-04-17,DE,"IT Infrastructure, Operations & Support",88.6
+2020-05-01,DE,"IT Infrastructure, Operations & Support",87.7
+2020-05-15,DE,"IT Infrastructure, Operations & Support",85.6
+2020-05-29,DE,"IT Infrastructure, Operations & Support",88.7
+2020-06-12,DE,"IT Infrastructure, Operations & Support",87.2
+2020-06-26,DE,"IT Infrastructure, Operations & Support",86.0
+2020-07-10,DE,"IT Infrastructure, Operations & Support",88.2
+2020-07-24,DE,"IT Infrastructure, Operations & Support",88.0
+2020-08-07,DE,"IT Infrastructure, Operations & Support",87.9
+2020-08-21,DE,"IT Infrastructure, Operations & Support",87.6
+2020-09-04,DE,"IT Infrastructure, Operations & Support",88.1
+2020-09-18,DE,"IT Infrastructure, Operations & Support",87.0
+2020-10-02,DE,"IT Infrastructure, Operations & Support",88.2
+2020-10-16,DE,"IT Infrastructure, Operations & Support",89.5
+2020-10-30,DE,"IT Infrastructure, Operations & Support",90.6
+2020-11-13,DE,"IT Infrastructure, Operations & Support",91.1
+2020-11-27,DE,"IT Infrastructure, Operations & Support",90.6
+2020-12-11,DE,"IT Infrastructure, Operations & Support",93.0
+2020-12-25,DE,"IT Infrastructure, Operations & Support",94.7
+2021-01-08,DE,"IT Infrastructure, Operations & Support",95.8
+2021-01-22,DE,"IT Infrastructure, Operations & Support",95.8
+2021-02-05,DE,"IT Infrastructure, Operations & Support",97.8
+2021-02-19,DE,"IT Infrastructure, Operations & Support",98.8
+2021-03-05,DE,"IT Infrastructure, Operations & Support",100.0
+2021-03-19,DE,"IT Infrastructure, Operations & Support",100.9
+2021-04-02,DE,"IT Infrastructure, Operations & Support",105.0
+2021-04-16,DE,"IT Infrastructure, Operations & Support",106.2
+2021-04-30,DE,"IT Infrastructure, Operations & Support",109.0
+2021-05-14,DE,"IT Infrastructure, Operations & Support",111.8
+2021-05-28,DE,"IT Infrastructure, Operations & Support",114.1
+2021-06-11,DE,"IT Infrastructure, Operations & Support",115.6
+2021-06-25,DE,"IT Infrastructure, Operations & Support",117.1
+2021-07-09,DE,"IT Infrastructure, Operations & Support",119.1
+2021-07-23,DE,"IT Infrastructure, Operations & Support",121.6
+2021-08-06,DE,"IT Infrastructure, Operations & Support",123.5
+2021-08-20,DE,"IT Infrastructure, Operations & Support",126.4
+2021-09-03,DE,"IT Infrastructure, Operations & Support",128.0
+2021-09-17,DE,"IT Infrastructure, Operations & Support",131.0
+2021-10-01,DE,"IT Infrastructure, Operations & Support",131.9
+2021-10-15,DE,"IT Infrastructure, Operations & Support",133.5
+2021-10-29,DE,"IT Infrastructure, Operations & Support",134.6
+2021-11-12,DE,"IT Infrastructure, Operations & Support",136.1
+2021-11-26,DE,"IT Infrastructure, Operations & Support",138.3
+2021-12-10,DE,"IT Infrastructure, Operations & Support",140.3
+2021-12-24,DE,"IT Infrastructure, Operations & Support",141.9
+2022-01-07,DE,"IT Infrastructure, Operations & Support",143.1
+2022-01-21,DE,"IT Infrastructure, Operations & Support",141.2
+2022-02-04,DE,"IT Infrastructure, Operations & Support",142.2
+2022-02-18,DE,"IT Infrastructure, Operations & Support",144.2
+2022-03-04,DE,"IT Infrastructure, Operations & Support",147.1
+2022-03-18,DE,"IT Infrastructure, Operations & Support",148.0
+2022-04-01,DE,"IT Infrastructure, Operations & Support",153.0
+2022-04-15,DE,"IT Infrastructure, Operations & Support",155.2
+2022-04-29,DE,"IT Infrastructure, Operations & Support",157.2
+2022-05-13,DE,"IT Infrastructure, Operations & Support",157.7
+2022-05-27,DE,"IT Infrastructure, Operations & Support",157.3
+2022-06-10,DE,"IT Infrastructure, Operations & Support",158.2
+2022-06-24,DE,"IT Infrastructure, Operations & Support",156.9
+2022-07-08,DE,"IT Infrastructure, Operations & Support",155.8
+2022-07-22,DE,"IT Infrastructure, Operations & Support",156.2
+2022-08-05,DE,"IT Infrastructure, Operations & Support",155.0
+2022-08-19,DE,"IT Infrastructure, Operations & Support",155.0
+2022-09-02,DE,"IT Infrastructure, Operations & Support",153.8
+2022-09-16,DE,"IT Infrastructure, Operations & Support",154.2
+2022-09-30,DE,"IT Infrastructure, Operations & Support",153.0
+2022-10-14,DE,"IT Infrastructure, Operations & Support",152.8
+2022-10-28,DE,"IT Infrastructure, Operations & Support",153.9
+2022-11-11,DE,"IT Infrastructure, Operations & Support",155.4
+2022-11-25,DE,"IT Infrastructure, Operations & Support",155.6
+2022-12-09,DE,"IT Infrastructure, Operations & Support",156.2
+2022-12-23,DE,"IT Infrastructure, Operations & Support",149.1
+2023-01-06,DE,"IT Infrastructure, Operations & Support",147.3
+2023-01-20,DE,"IT Infrastructure, Operations & Support",146.4
+2023-02-03,DE,"IT Infrastructure, Operations & Support",146.5
+2023-02-17,DE,"IT Infrastructure, Operations & Support",152.3
+2023-03-03,DE,"IT Infrastructure, Operations & Support",149.5
+2023-03-17,DE,"IT Infrastructure, Operations & Support",149.7
+2023-03-31,DE,"IT Infrastructure, Operations & Support",150.4
+2023-04-14,DE,"IT Infrastructure, Operations & Support",149.1
+2023-04-28,DE,"IT Infrastructure, Operations & Support",142.6
+2023-05-12,DE,"IT Infrastructure, Operations & Support",140.4
+2023-05-26,DE,"IT Infrastructure, Operations & Support",142.1
+2023-06-09,DE,"IT Infrastructure, Operations & Support",139.6
+2023-06-23,DE,"IT Infrastructure, Operations & Support",138.2
+2023-07-07,DE,"IT Infrastructure, Operations & Support",138.3
+2023-07-21,DE,"IT Infrastructure, Operations & Support",137.1
+2023-08-04,DE,"IT Infrastructure, Operations & Support",136.9
+2023-08-18,DE,"IT Infrastructure, Operations & Support",136.1
+2023-09-01,DE,"IT Infrastructure, Operations & Support",129.4
+2023-09-15,DE,"IT Infrastructure, Operations & Support",130.1
+2023-09-29,DE,"IT Infrastructure, Operations & Support",130.0
+2023-10-13,DE,"IT Infrastructure, Operations & Support",129.7
+2023-10-27,DE,"IT Infrastructure, Operations & Support",128.6
+2023-11-10,DE,"IT Infrastructure, Operations & Support",127.1
+2023-11-24,DE,"IT Infrastructure, Operations & Support",125.7
+2023-12-08,DE,"IT Infrastructure, Operations & Support",124.2
+2023-12-22,DE,"IT Infrastructure, Operations & Support",124.2
+2024-01-05,DE,"IT Infrastructure, Operations & Support",124.1
+2024-01-19,DE,"IT Infrastructure, Operations & Support",122.8
+2024-02-02,DE,"IT Infrastructure, Operations & Support",121.5
+2024-02-16,DE,"IT Infrastructure, Operations & Support",119.1
+2024-03-01,DE,"IT Infrastructure, Operations & Support",116.8
+2024-03-15,DE,"IT Infrastructure, Operations & Support",115.7
+2024-03-29,DE,"IT Infrastructure, Operations & Support",114.8
+2024-04-12,DE,"IT Infrastructure, Operations & Support",113.2
+2024-04-26,DE,"IT Infrastructure, Operations & Support",113.7
+2024-05-10,DE,"IT Infrastructure, Operations & Support",111.9
+2024-05-24,DE,"IT Infrastructure, Operations & Support",108.6
+2024-06-07,DE,"IT Infrastructure, Operations & Support",108.8
+2024-06-21,DE,"IT Infrastructure, Operations & Support",107.5
+2024-07-05,DE,"IT Infrastructure, Operations & Support",106.1
+2024-07-19,DE,"IT Infrastructure, Operations & Support",105.3
+2024-08-02,DE,"IT Infrastructure, Operations & Support",103.0
+2024-08-16,DE,"IT Infrastructure, Operations & Support",99.9
+2024-08-30,DE,"IT Infrastructure, Operations & Support",99.0
+2024-09-13,DE,"IT Infrastructure, Operations & Support",96.6
+2024-09-27,DE,"IT Infrastructure, Operations & Support",94.8
+2024-10-11,DE,"IT Infrastructure, Operations & Support",93.9
+2024-10-25,DE,"IT Infrastructure, Operations & Support",93.6
+2024-11-08,DE,"IT Infrastructure, Operations & Support",92.7
+2024-11-22,DE,"IT Infrastructure, Operations & Support",91.9
+2024-12-06,DE,"IT Infrastructure, Operations & Support",93.0
+2024-12-20,DE,"IT Infrastructure, Operations & Support",92.5
+2025-01-03,DE,"IT Infrastructure, Operations & Support",92.3
+2025-01-17,DE,"IT Infrastructure, Operations & Support",91.5
+2025-01-31,DE,"IT Infrastructure, Operations & Support",91.2
+2025-02-14,DE,"IT Infrastructure, Operations & Support",89.0
+2025-02-28,DE,"IT Infrastructure, Operations & Support",88.2
+2025-03-14,DE,"IT Infrastructure, Operations & Support",87.8
+2025-03-28,DE,"IT Infrastructure, Operations & Support",86.6
+2025-04-11,DE,"IT Infrastructure, Operations & Support",85.6
+2025-04-25,DE,"IT Infrastructure, Operations & Support",84.0
+2025-05-09,DE,"IT Infrastructure, Operations & Support",84.1
+2025-05-23,DE,"IT Infrastructure, Operations & Support",82.4
+2025-06-06,DE,"IT Infrastructure, Operations & Support",82.6
+2025-06-20,DE,"IT Infrastructure, Operations & Support",81.2
+2025-07-04,DE,"IT Infrastructure, Operations & Support",78.9
+2025-07-18,DE,"IT Infrastructure, Operations & Support",78.7
+2025-08-01,DE,"IT Infrastructure, Operations & Support",78.4
+2025-08-15,DE,"IT Infrastructure, Operations & Support",79.0
+2025-08-29,DE,"IT Infrastructure, Operations & Support",79.3
+2025-09-12,DE,"IT Infrastructure, Operations & Support",79.0
+2025-09-26,DE,"IT Infrastructure, Operations & Support",77.2
+2025-10-10,DE,"IT Infrastructure, Operations & Support",77.6
+2025-10-24,DE,"IT Infrastructure, Operations & Support",76.5
+2025-11-07,DE,"IT Infrastructure, Operations & Support",77.5
+2025-11-21,DE,"IT Infrastructure, Operations & Support",77.7
+2025-12-05,DE,"IT Infrastructure, Operations & Support",77.5
+2025-12-19,DE,"IT Infrastructure, Operations & Support",76.8
+2026-01-02,DE,"IT Infrastructure, Operations & Support",77.7
+2026-01-16,DE,"IT Infrastructure, Operations & Support",77.7
+2026-01-30,DE,"IT Infrastructure, Operations & Support",76.8
+2026-02-13,DE,"IT Infrastructure, Operations & Support",75.9
+2026-02-27,DE,"IT Infrastructure, Operations & Support",75.8
+2026-03-13,DE,"IT Infrastructure, Operations & Support",74.3
+2026-03-27,DE,"IT Infrastructure, Operations & Support",73.2
+2026-04-10,DE,"IT Infrastructure, Operations & Support",72.9
+2026-04-24,DE,"IT Infrastructure, Operations & Support",71.8
+2026-05-08,DE,"IT Infrastructure, Operations & Support",71.5
+2026-05-22,DE,"IT Infrastructure, Operations & Support",69.5
+2026-06-05,DE,"IT Infrastructure, Operations & Support",67.0
+2026-06-19,DE,"IT Infrastructure, Operations & Support",66.8
+2026-07-03,DE,"IT Infrastructure, Operations & Support",65.5
+2026-07-17,DE,"IT Infrastructure, Operations & Support",66.3
+2026-07-31,DE,"IT Infrastructure, Operations & Support",65.4
+2026-08-14,DE,"IT Infrastructure, Operations & Support",65.1
+2026-08-28,DE,"IT Infrastructure, Operations & Support",65.4
+2026-09-11,DE,"IT Infrastructure, Operations & Support",65.8
+2026-09-25,DE,"IT Infrastructure, Operations & Support",65.9
+2026-10-09,DE,"IT Infrastructure, Operations & Support",64.0
+2026-10-23,DE,"IT Infrastructure, Operations & Support",64.6
+2026-11-06,DE,"IT Infrastructure, Operations & Support",63.6
+2026-11-20,DE,"IT Infrastructure, Operations & Support",61.7
+2026-12-04,DE,"IT Infrastructure, Operations & Support",60.8
+2020-02-07,DE,IT Systems & Solutions,99.3
+2020-02-21,DE,IT Systems & Solutions,99.1
+2020-03-06,DE,IT Systems & Solutions,99.9
+2020-03-20,DE,IT Systems & Solutions,97.0
+2020-04-03,DE,IT Systems & Solutions,88.7
+2020-04-17,DE,IT Systems & Solutions,81.8
+2020-05-01,DE,IT Systems & Solutions,78.0
+2020-05-15,DE,IT Systems & Solutions,75.9
+2020-05-29,DE,IT Systems & Solutions,78.6
+2020-06-12,DE,IT Systems & Solutions,78.7
+2020-06-26,DE,IT Systems & Solutions,77.1
+2020-07-10,DE,IT Systems & Solutions,78.5
+2020-07-24,DE,IT Systems & Solutions,79.6
+2020-08-07,DE,IT Systems & Solutions,80.3
+2020-08-21,DE,IT Systems & Solutions,80.0
+2020-09-04,DE,IT Systems & Solutions,82.0
+2020-09-18,DE,IT Systems & Solutions,81.7
+2020-10-02,DE,IT Systems & Solutions,81.6
+2020-10-16,DE,IT Systems & Solutions,82.8
+2020-10-30,DE,IT Systems & Solutions,85.0
+2020-11-13,DE,IT Systems & Solutions,85.4
+2020-11-27,DE,IT Systems & Solutions,86.2
+2020-12-11,DE,IT Systems & Solutions,89.6
+2020-12-25,DE,IT Systems & Solutions,91.2
+2021-01-08,DE,IT Systems & Solutions,91.7
+2021-01-22,DE,IT Systems & Solutions,93.3
+2021-02-05,DE,IT Systems & Solutions,96.4
+2021-02-19,DE,IT Systems & Solutions,97.8
+2021-03-05,DE,IT Systems & Solutions,99.2
+2021-03-19,DE,IT Systems & Solutions,102.8
+2021-04-02,DE,IT Systems & Solutions,109.3
+2021-04-16,DE,IT Systems & Solutions,109.0
+2021-04-30,DE,IT Systems & Solutions,111.4
+2021-05-14,DE,IT Systems & Solutions,117.1
+2021-05-28,DE,IT Systems & Solutions,120.1
+2021-06-11,DE,IT Systems & Solutions,122.7
+2021-06-25,DE,IT Systems & Solutions,127.0
+2021-07-09,DE,IT Systems & Solutions,130.0
+2021-07-23,DE,IT Systems & Solutions,134.5
+2021-08-06,DE,IT Systems & Solutions,138.1
+2021-08-20,DE,IT Systems & Solutions,141.5
+2021-09-03,DE,IT Systems & Solutions,144.1
+2021-09-17,DE,IT Systems & Solutions,147.7
+2021-10-01,DE,IT Systems & Solutions,149.5
+2021-10-15,DE,IT Systems & Solutions,152.6
+2021-10-29,DE,IT Systems & Solutions,155.6
+2021-11-12,DE,IT Systems & Solutions,157.9
+2021-11-26,DE,IT Systems & Solutions,161.3
+2021-12-10,DE,IT Systems & Solutions,164.8
+2021-12-24,DE,IT Systems & Solutions,168.2
+2022-01-07,DE,IT Systems & Solutions,169.1
+2022-01-21,DE,IT Systems & Solutions,168.3
+2022-02-04,DE,IT Systems & Solutions,171.4
+2022-02-18,DE,IT Systems & Solutions,174.5
+2022-03-04,DE,IT Systems & Solutions,176.5
+2022-03-18,DE,IT Systems & Solutions,179.4
+2022-04-01,DE,IT Systems & Solutions,183.1
+2022-04-15,DE,IT Systems & Solutions,187.2
+2022-04-29,DE,IT Systems & Solutions,190.3
+2022-05-13,DE,IT Systems & Solutions,190.9
+2022-05-27,DE,IT Systems & Solutions,192.6
+2022-06-10,DE,IT Systems & Solutions,193.5
+2022-06-24,DE,IT Systems & Solutions,192.4
+2022-07-08,DE,IT Systems & Solutions,190.3
+2022-07-22,DE,IT Systems & Solutions,188.4
+2022-08-05,DE,IT Systems & Solutions,190.1
+2022-08-19,DE,IT Systems & Solutions,188.8
+2022-09-02,DE,IT Systems & Solutions,188.1
+2022-09-16,DE,IT Systems & Solutions,185.6
+2022-09-30,DE,IT Systems & Solutions,183.7
+2022-10-14,DE,IT Systems & Solutions,173.6
+2022-10-28,DE,IT Systems & Solutions,174.8
+2022-11-11,DE,IT Systems & Solutions,180.1
+2022-11-25,DE,IT Systems & Solutions,180.4
+2022-12-09,DE,IT Systems & Solutions,178.0
+2022-12-23,DE,IT Systems & Solutions,168.5
+2023-01-06,DE,IT Systems & Solutions,167.0
+2023-01-20,DE,IT Systems & Solutions,166.5
+2023-02-03,DE,IT Systems & Solutions,165.9
+2023-02-17,DE,IT Systems & Solutions,167.5
+2023-03-03,DE,IT Systems & Solutions,166.9
+2023-03-17,DE,IT Systems & Solutions,167.8
+2023-03-31,DE,IT Systems & Solutions,169.3
+2023-04-14,DE,IT Systems & Solutions,169.9
+2023-04-28,DE,IT Systems & Solutions,165.2
+2023-05-12,DE,IT Systems & Solutions,160.6
+2023-05-26,DE,IT Systems & Solutions,159.5
+2023-06-09,DE,IT Systems & Solutions,158.7
+2023-06-23,DE,IT Systems & Solutions,157.8
+2023-07-07,DE,IT Systems & Solutions,158.4
+2023-07-21,DE,IT Systems & Solutions,154.9
+2023-08-04,DE,IT Systems & Solutions,153.0
+2023-08-18,DE,IT Systems & Solutions,151.8
+2023-09-01,DE,IT Systems & Solutions,147.1
+2023-09-15,DE,IT Systems & Solutions,147.2
+2023-09-29,DE,IT Systems & Solutions,145.3
+2023-10-13,DE,IT Systems & Solutions,143.7
+2023-10-27,DE,IT Systems & Solutions,140.6
+2023-11-10,DE,IT Systems & Solutions,143.1
+2023-11-24,DE,IT Systems & Solutions,142.8
+2023-12-08,DE,IT Systems & Solutions,139.4
+2023-12-22,DE,IT Systems & Solutions,141.4
+2024-01-05,DE,IT Systems & Solutions,141.5
+2024-01-19,DE,IT Systems & Solutions,141.3
+2024-02-02,DE,IT Systems & Solutions,140.4
+2024-02-16,DE,IT Systems & Solutions,138.1
+2024-03-01,DE,IT Systems & Solutions,134.7
+2024-03-15,DE,IT Systems & Solutions,129.5
+2024-03-29,DE,IT Systems & Solutions,129.0
+2024-04-12,DE,IT Systems & Solutions,129.1
+2024-04-26,DE,IT Systems & Solutions,128.9
+2024-05-10,DE,IT Systems & Solutions,129.0
+2024-05-24,DE,IT Systems & Solutions,127.0
+2024-06-07,DE,IT Systems & Solutions,125.9
+2024-06-21,DE,IT Systems & Solutions,122.2
+2024-07-05,DE,IT Systems & Solutions,120.0
+2024-07-19,DE,IT Systems & Solutions,118.2
+2024-08-02,DE,IT Systems & Solutions,118.8
+2024-08-16,DE,IT Systems & Solutions,116.2
+2024-08-30,DE,IT Systems & Solutions,116.1
+2024-09-13,DE,IT Systems & Solutions,113.3
+2024-09-27,DE,IT Systems & Solutions,113.5
+2024-10-11,DE,IT Systems & Solutions,111.4
+2024-10-25,DE,IT Systems & Solutions,115.0
+2024-11-08,DE,IT Systems & Solutions,112.9
+2024-11-22,DE,IT Systems & Solutions,111.5
+2024-12-06,DE,IT Systems & Solutions,110.9
+2024-12-20,DE,IT Systems & Solutions,109.8
+2025-01-03,DE,IT Systems & Solutions,109.3
+2025-01-17,DE,IT Systems & Solutions,108.6
+2025-01-31,DE,IT Systems & Solutions,108.2
+2025-02-14,DE,IT Systems & Solutions,105.2
+2025-02-28,DE,IT Systems & Solutions,103.6
+2025-03-14,DE,IT Systems & Solutions,104.5
+2025-03-28,DE,IT Systems & Solutions,104.3
+2025-04-11,DE,IT Systems & Solutions,103.6
+2025-04-25,DE,IT Systems & Solutions,101.8
+2025-05-09,DE,IT Systems & Solutions,103.4
+2025-05-23,DE,IT Systems & Solutions,99.3
+2025-06-06,DE,IT Systems & Solutions,101.5
+2025-06-20,DE,IT Systems & Solutions,101.1
+2025-07-04,DE,IT Systems & Solutions,100.0
+2025-07-18,DE,IT Systems & Solutions,100.5
+2025-08-01,DE,IT Systems & Solutions,99.2
+2025-08-15,DE,IT Systems & Solutions,99.1
+2025-08-29,DE,IT Systems & Solutions,99.8
+2025-09-12,DE,IT Systems & Solutions,101.8
+2025-09-26,DE,IT Systems & Solutions,99.7
+2025-10-10,DE,IT Systems & Solutions,98.8
+2025-10-24,DE,IT Systems & Solutions,96.7
+2025-11-07,DE,IT Systems & Solutions,97.3
+2025-11-21,DE,IT Systems & Solutions,97.6
+2025-12-05,DE,IT Systems & Solutions,97.1
+2025-12-19,DE,IT Systems & Solutions,97.4
+2026-01-02,DE,IT Systems & Solutions,98.6
+2026-01-16,DE,IT Systems & Solutions,99.3
+2026-01-30,DE,IT Systems & Solutions,99.3
+2026-02-13,DE,IT Systems & Solutions,96.5
+2026-02-27,DE,IT Systems & Solutions,92.6
+2026-03-13,DE,IT Systems & Solutions,91.2
+2026-03-27,DE,IT Systems & Solutions,92.6
+2026-04-10,DE,IT Systems & Solutions,92.8
+2026-04-24,DE,IT Systems & Solutions,89.9
+2026-05-08,DE,IT Systems & Solutions,90.7
+2026-05-22,DE,IT Systems & Solutions,90.6
+2026-06-05,DE,IT Systems & Solutions,87.6
+2026-06-19,DE,IT Systems & Solutions,86.4
+2026-07-03,DE,IT Systems & Solutions,84.9
+2026-07-17,DE,IT Systems & Solutions,83.8
+2026-07-31,DE,IT Systems & Solutions,84.5
+2026-08-14,DE,IT Systems & Solutions,83.2
+2026-08-28,DE,IT Systems & Solutions,83.5
+2026-09-11,DE,IT Systems & Solutions,82.2
+2026-09-25,DE,IT Systems & Solutions,80.8
+2026-10-09,DE,IT Systems & Solutions,80.5
+2026-10-23,DE,IT Systems & Solutions,81.5
+2026-11-06,DE,IT Systems & Solutions,78.9
+2026-11-20,DE,IT Systems & Solutions,77.8
+2026-12-04,DE,IT Systems & Solutions,75.4
+2020-02-07,DE,Software Development,99.4
+2020-02-21,DE,Software Development,100.5
+2020-03-06,DE,Software Development,101.3
+2020-03-20,DE,Software Development,98.8
+2020-04-03,DE,Software Development,90.5
+2020-04-17,DE,Software Development,85.6
+2020-05-01,DE,Software Development,83.5
+2020-05-15,DE,Software Development,81.6
+2020-05-29,DE,Software Development,84.4
+2020-06-12,DE,Software Development,84.1
+2020-06-26,DE,Software Development,83.4
+2020-07-10,DE,Software Development,84.5
+2020-07-24,DE,Software Development,83.4
+2020-08-07,DE,Software Development,84.2
+2020-08-21,DE,Software Development,84.2
+2020-09-04,DE,Software Development,84.2
+2020-09-18,DE,Software Development,82.8
+2020-10-02,DE,Software Development,84.2
+2020-10-16,DE,Software Development,85.2
+2020-10-30,DE,Software Development,86.9
+2020-11-13,DE,Software Development,89.0
+2020-11-27,DE,Software Development,88.8
+2020-12-11,DE,Software Development,91.0
+2020-12-25,DE,Software Development,93.8
+2021-01-08,DE,Software Development,94.8
+2021-01-22,DE,Software Development,96.2
+2021-02-05,DE,Software Development,97.1
+2021-02-19,DE,Software Development,99.7
+2021-03-05,DE,Software Development,102.4
+2021-03-19,DE,Software Development,105.7
+2021-04-02,DE,Software Development,109.0
+2021-04-16,DE,Software Development,109.3
+2021-04-30,DE,Software Development,111.2
+2021-05-14,DE,Software Development,115.1
+2021-05-28,DE,Software Development,117.6
+2021-06-11,DE,Software Development,119.4
+2021-06-25,DE,Software Development,120.8
+2021-07-09,DE,Software Development,123.8
+2021-07-23,DE,Software Development,127.9
+2021-08-06,DE,Software Development,130.5
+2021-08-20,DE,Software Development,133.7
+2021-09-03,DE,Software Development,135.7
+2021-09-17,DE,Software Development,136.4
+2021-10-01,DE,Software Development,137.7
+2021-10-15,DE,Software Development,141.3
+2021-10-29,DE,Software Development,143.7
+2021-11-12,DE,Software Development,145.2
+2021-11-26,DE,Software Development,146.2
+2021-12-10,DE,Software Development,147.8
+2021-12-24,DE,Software Development,149.0
+2022-01-07,DE,Software Development,150.2
+2022-01-21,DE,Software Development,147.5
+2022-02-04,DE,Software Development,150.7
+2022-02-18,DE,Software Development,155.2
+2022-03-04,DE,Software Development,157.3
+2022-03-18,DE,Software Development,158.3
+2022-04-01,DE,Software Development,162.8
+2022-04-15,DE,Software Development,164.5
+2022-04-29,DE,Software Development,166.2
+2022-05-13,DE,Software Development,167.5
+2022-05-27,DE,Software Development,168.6
+2022-06-10,DE,Software Development,168.6
+2022-06-24,DE,Software Development,166.2
+2022-07-08,DE,Software Development,164.9
+2022-07-22,DE,Software Development,161.8
+2022-08-05,DE,Software Development,159.8
+2022-08-19,DE,Software Development,158.9
+2022-09-02,DE,Software Development,156.9
+2022-09-16,DE,Software Development,154.0
+2022-09-30,DE,Software Development,152.6
+2022-10-14,DE,Software Development,149.7
+2022-10-28,DE,Software Development,149.7
+2022-11-11,DE,Software Development,150.0
+2022-11-25,DE,Software Development,149.3
+2022-12-09,DE,Software Development,148.4
+2022-12-23,DE,Software Development,141.5
+2023-01-06,DE,Software Development,139.3
+2023-01-20,DE,Software Development,137.8
+2023-02-03,DE,Software Development,137.5
+2023-02-17,DE,Software Development,141.1
+2023-03-03,DE,Software Development,139.6
+2023-03-17,DE,Software Development,139.2
+2023-03-31,DE,Software Development,138.3
+2023-04-14,DE,Software Development,136.0
+2023-04-28,DE,Software Development,130.0
+2023-05-12,DE,Software Development,127.9
+2023-05-26,DE,Software Development,126.3
+2023-06-09,DE,Software Development,125.0
+2023-06-23,DE,Software Development,124.0
+2023-07-07,DE,Software Development,122.8
+2023-07-21,DE,Software Development,120.2
+2023-08-04,DE,Software Development,119.2
+2023-08-18,DE,Software Development,117.4
+2023-09-01,DE,Software Development,111.7
+2023-09-15,DE,Software Development,111.3
+2023-09-29,DE,Software Development,110.3
+2023-10-13,DE,Software Development,110.0
+2023-10-27,DE,Software Development,108.0
+2023-11-10,DE,Software Development,106.5
+2023-11-24,DE,Software Development,104.7
+2023-12-08,DE,Software Development,102.0
+2023-12-22,DE,Software Development,102.1
+2024-01-05,DE,Software Development,101.2
+2024-01-19,DE,Software Development,101.0
+2024-02-02,DE,Software Development,99.6
+2024-02-16,DE,Software Development,97.2
+2024-03-01,DE,Software Development,95.3
+2024-03-15,DE,Software Development,93.1
+2024-03-29,DE,Software Development,91.7
+2024-04-12,DE,Software Development,90.4
+2024-04-26,DE,Software Development,89.6
+2024-05-10,DE,Software Development,88.4
+2024-05-24,DE,Software Development,85.8
+2024-06-07,DE,Software Development,85.0
+2024-06-21,DE,Software Development,83.3
+2024-07-05,DE,Software Development,81.8
+2024-07-19,DE,Software Development,79.9
+2024-08-02,DE,Software Development,78.6
+2024-08-16,DE,Software Development,77.7
+2024-08-30,DE,Software Development,75.7
+2024-09-13,DE,Software Development,72.4
+2024-09-27,DE,Software Development,70.9
+2024-10-11,DE,Software Development,71.1
+2024-10-25,DE,Software Development,70.7
+2024-11-08,DE,Software Development,69.8
+2024-11-22,DE,Software Development,69.1
+2024-12-06,DE,Software Development,68.9
+2024-12-20,DE,Software Development,69.5
+2025-01-03,DE,Software Development,70.3
+2025-01-17,DE,Software Development,69.5
+2025-01-31,DE,Software Development,67.8
+2025-02-14,DE,Software Development,65.9
+2025-02-28,DE,Software Development,65.0
+2025-03-14,DE,Software Development,65.0
+2025-03-28,DE,Software Development,65.7
+2025-04-11,DE,Software Development,64.6
+2025-04-25,DE,Software Development,63.9
+2025-05-09,DE,Software Development,63.6
+2025-05-23,DE,Software Development,62.6
+2025-06-06,DE,Software Development,62.9
+2025-06-20,DE,Software Development,61.9
+2025-07-04,DE,Software Development,60.0
+2025-07-18,DE,Software Development,59.4
+2025-08-01,DE,Software Development,58.9
+2025-08-15,DE,Software Development,58.2
+2025-08-29,DE,Software Development,58.8
+2025-09-12,DE,Software Development,57.6
+2025-09-26,DE,Software Development,56.3
+2025-10-10,DE,Software Development,57.4
+2025-10-24,DE,Software Development,56.2
+2025-11-07,DE,Software Development,56.5
+2025-11-21,DE,Software Development,57.1
+2025-12-05,DE,Software Development,56.4
+2025-12-19,DE,Software Development,55.8
+2026-01-02,DE,Software Development,56.6
+2026-01-16,DE,Software Development,57.9
+2026-01-30,DE,Software Development,58.1
+2026-02-13,DE,Software Development,57.6
+2026-02-27,DE,Software Development,57.9
+2026-03-13,DE,Software Development,56.6
+2026-03-27,DE,Software Development,56.0
+2026-04-10,DE,Software Development,54.6
+2026-04-24,DE,Software Development,54.0
+2026-05-08,DE,Software Development,54.4
+2026-05-22,DE,Software Development,53.5
+2026-06-05,DE,Software Development,52.1
+2026-06-19,DE,Software Development,51.7
+2026-07-03,DE,Software Development,50.6
+2026-07-17,DE,Software Development,51.1
+2026-07-31,DE,Software Development,50.7
+2026-08-14,DE,Software Development,49.9
+2026-08-28,DE,Software Development,49.3
+2026-09-11,DE,Software Development,48.8
+2026-09-25,DE,Software Development,48.0
+2026-10-09,DE,Software Development,47.4
+2026-10-23,DE,Software Development,49.1
+2026-11-06,DE,Software Development,48.2
+2026-11-20,DE,Software Development,47.7
+2026-12-04,DE,Software Development,46.5
+2020-02-07,FR,"IT Infrastructure, Operations & Support",100.1
+2020-02-21,FR,"IT Infrastructure, Operations & Support",102.5
+2020-03-06,FR,"IT Infrastructure, Operations & Support",105.7
+2020-03-20,FR,"IT Infrastructure, Operations & Support",102.6
+2020-04-03,FR,"IT Infrastructure, Operations & Support",90.7
+2020-04-17,FR,"IT Infrastructure, Operations & Support",78.0
+2020-05-01,FR,"IT Infrastructure, Operations & Support",73.7
+2020-05-15,FR,"IT Infrastructure, Operations & Support",69.0
+2020-05-29,FR,"IT Infrastructure, Operations & Support",67.0
+2020-06-12,FR,"IT Infrastructure, Operations & Support",69.4
+2020-06-26,FR,"IT Infrastructure, Operations & Support",69.2
+2020-07-10,FR,"IT Infrastructure, Operations & Support",68.1
+2020-07-24,FR,"IT Infrastructure, Operations & Support",67.2
+2020-08-07,FR,"IT Infrastructure, Operations & Support",71.8
+2020-08-21,FR,"IT Infrastructure, Operations & Support",79.7
+2020-09-04,FR,"IT Infrastructure, Operations & Support",80.8
+2020-09-18,FR,"IT Infrastructure, Operations & Support",81.4
+2020-10-02,FR,"IT Infrastructure, Operations & Support",80.5
+2020-10-16,FR,"IT Infrastructure, Operations & Support",81.2
+2020-10-30,FR,"IT Infrastructure, Operations & Support",81.5
+2020-11-13,FR,"IT Infrastructure, Operations & Support",79.6
+2020-11-27,FR,"IT Infrastructure, Operations & Support",80.0
+2020-12-11,FR,"IT Infrastructure, Operations & Support",79.8
+2020-12-25,FR,"IT Infrastructure, Operations & Support",79.7
+2021-01-08,FR,"IT Infrastructure, Operations & Support",80.0
+2021-01-22,FR,"IT Infrastructure, Operations & Support",81.2
+2021-02-05,FR,"IT Infrastructure, Operations & Support",83.1
+2021-02-19,FR,"IT Infrastructure, Operations & Support",84.7
+2021-03-05,FR,"IT Infrastructure, Operations & Support",85.3
+2021-03-19,FR,"IT Infrastructure, Operations & Support",86.6
+2021-04-02,FR,"IT Infrastructure, Operations & Support",87.7
+2021-04-16,FR,"IT Infrastructure, Operations & Support",86.4
+2021-04-30,FR,"IT Infrastructure, Operations & Support",88.8
+2021-05-14,FR,"IT Infrastructure, Operations & Support",93.8
+2021-05-28,FR,"IT Infrastructure, Operations & Support",95.6
+2021-06-11,FR,"IT Infrastructure, Operations & Support",99.3
+2021-06-25,FR,"IT Infrastructure, Operations & Support",103.3
+2021-07-09,FR,"IT Infrastructure, Operations & Support",105.6
+2021-07-23,FR,"IT Infrastructure, Operations & Support",106.5
+2021-08-06,FR,"IT Infrastructure, Operations & Support",106.4
+2021-08-20,FR,"IT Infrastructure, Operations & Support",108.4
+2021-09-03,FR,"IT Infrastructure, Operations & Support",111.5
+2021-09-17,FR,"IT Infrastructure, Operations & Support",112.0
+2021-10-01,FR,"IT Infrastructure, Operations & Support",112.8
+2021-10-15,FR,"IT Infrastructure, Operations & Support",115.1
+2021-10-29,FR,"IT Infrastructure, Operations & Support",118.1
+2021-11-12,FR,"IT Infrastructure, Operations & Support",121.5
+2021-11-26,FR,"IT Infrastructure, Operations & Support",119.8
+2021-12-10,FR,"IT Infrastructure, Operations & Support",118.6
+2021-12-24,FR,"IT Infrastructure, Operations & Support",122.2
+2022-01-07,FR,"IT Infrastructure, Operations & Support",123.0
+2022-01-21,FR,"IT Infrastructure, Operations & Support",125.1
+2022-02-04,FR,"IT Infrastructure, Operations & Support",126.5
+2022-02-18,FR,"IT Infrastructure, Operations & Support",127.6
+2022-03-04,FR,"IT Infrastructure, Operations & Support",129.8
+2022-03-18,FR,"IT Infrastructure, Operations & Support",131.5
+2022-04-01,FR,"IT Infrastructure, Operations & Support",135.8
+2022-04-15,FR,"IT Infrastructure, Operations & Support",138.1
+2022-04-29,FR,"IT Infrastructure, Operations & Support",136.0
+2022-05-13,FR,"IT Infrastructure, Operations & Support",139.5
+2022-05-27,FR,"IT Infrastructure, Operations & Support",144.7
+2022-06-10,FR,"IT Infrastructure, Operations & Support",143.2
+2022-06-24,FR,"IT Infrastructure, Operations & Support",141.4
+2022-07-08,FR,"IT Infrastructure, Operations & Support",139.8
+2022-07-22,FR,"IT Infrastructure, Operations & Support",141.3
+2022-08-05,FR,"IT Infrastructure, Operations & Support",139.7
+2022-08-19,FR,"IT Infrastructure, Operations & Support",140.8
+2022-09-02,FR,"IT Infrastructure, Operations & Support",140.2
+2022-09-16,FR,"IT Infrastructure, Operations & Support",138.5
+2022-09-30,FR,"IT Infrastructure, Operations & Support",145.0
+2022-10-14,FR,"IT Infrastructure, Operations & Support",146.0
+2022-10-28,FR,"IT Infrastructure, Operations & Support",148.4
+2022-11-11,FR,"IT Infrastructure, Operations & Support",148.4
+2022-11-25,FR,"IT Infrastructure, Operations & Support",146.5
+2022-12-09,FR,"IT Infrastructure, Operations & Support",147.1
+2022-12-23,FR,"IT Infrastructure, Operations & Support",151.9
+2023-01-06,FR,"IT Infrastructure, Operations & Support",153.2
+2023-01-20,FR,"IT Infrastructure, Operations & Support",151.8
+2023-02-03,FR,"IT Infrastructure, Operations & Support",153.3
+2023-02-17,FR,"IT Infrastructure, Operations & Support",150.3
+2023-03-03,FR,"IT Infrastructure, Operations & Support",150.4
+2023-03-17,FR,"IT Infrastructure, Operations & Support",159.4
+2023-03-31,FR,"IT Infrastructure, Operations & Support",160.5
+2023-04-14,FR,"IT Infrastructure, Operations & Support",161.0
+2023-04-28,FR,"IT Infrastructure, Operations & Support",158.9
+2023-05-12,FR,"IT Infrastructure, Operations & Support",154.7
+2023-05-26,FR,"IT Infrastructure, Operations & Support",150.0
+2023-06-09,FR,"IT Infrastructure, Operations & Support",150.2
+2023-06-23,FR,"IT Infrastructure, Operations & Support",146.2
+2023-07-07,FR,"IT Infrastructure, Operations & Support",144.3
+2023-07-21,FR,"IT Infrastructure, Operations & Support",144.6
+2023-08-04,FR,"IT Infrastructure, Operations & Support",145.4
+2023-08-18,FR,"IT Infrastructure, Operations & Support",145.4
+2023-09-01,FR,"IT Infrastructure, Operations & Support",146.3
+2023-09-15,FR,"IT Infrastructure, Operations & Support",143.5
+2023-09-29,FR,"IT Infrastructure, Operations & Support",141.2
+2023-10-13,FR,"IT Infrastructure, Operations & Support",136.8
+2023-10-27,FR,"IT Infrastructure, Operations & Support",135.5
+2023-11-10,FR,"IT Infrastructure, Operations & Support",132.9
+2023-11-24,FR,"IT Infrastructure, Operations & Support",131.0
+2023-12-08,FR,"IT Infrastructure, Operations & Support",130.8
+2023-12-22,FR,"IT Infrastructure, Operations & Support",130.1
+2024-01-05,FR,"IT Infrastructure, Operations & Support",128.9
+2024-01-19,FR,"IT Infrastructure, Operations & Support",128.4
+2024-02-02,FR,"IT Infrastructure, Operations & Support",126.1
+2024-02-16,FR,"IT Infrastructure, Operations & Support",128.7
+2024-03-01,FR,"IT Infrastructure, Operations & Support",128.3
+2024-03-15,FR,"IT Infrastructure, Operations & Support",130.7
+2024-03-29,FR,"IT Infrastructure, Operations & Support",128.7
+2024-04-12,FR,"IT Infrastructure, Operations & Support",129.0
+2024-04-26,FR,"IT Infrastructure, Operations & Support",129.8
+2024-05-10,FR,"IT Infrastructure, Operations & Support",126.8
+2024-05-24,FR,"IT Infrastructure, Operations & Support",119.8
+2024-06-07,FR,"IT Infrastructure, Operations & Support",122.8
+2024-06-21,FR,"IT Infrastructure, Operations & Support",121.0
+2024-07-05,FR,"IT Infrastructure, Operations & Support",119.0
+2024-07-19,FR,"IT Infrastructure, Operations & Support",117.4
+2024-08-02,FR,"IT Infrastructure, Operations & Support",117.9
+2024-08-16,FR,"IT Infrastructure, Operations & Support",119.5
+2024-08-30,FR,"IT Infrastructure, Operations & Support",118.2
+2024-09-13,FR,"IT Infrastructure, Operations & Support",113.6
+2024-09-27,FR,"IT Infrastructure, Operations & Support",109.3
+2024-10-11,FR,"IT Infrastructure, Operations & Support",105.3
+2024-10-25,FR,"IT Infrastructure, Operations & Support",103.0
+2024-11-08,FR,"IT Infrastructure, Operations & Support",102.4
+2024-11-22,FR,"IT Infrastructure, Operations & Support",101.9
+2024-12-06,FR,"IT Infrastructure, Operations & Support",102.4
+2024-12-20,FR,"IT Infrastructure, Operations & Support",100.9
+2025-01-03,FR,"IT Infrastructure, Operations & Support",104.1
+2025-01-17,FR,"IT Infrastructure, Operations & Support",103.0
+2025-01-31,FR,"IT Infrastructure, Operations & Support",100.4
+2025-02-14,FR,"IT Infrastructure, Operations & Support",95.2
+2025-02-28,FR,"IT Infrastructure, Operations & Support",94.7
+2025-03-14,FR,"IT Infrastructure, Operations & Support",93.4
+2025-03-28,FR,"IT Infrastructure, Operations & Support",92.8
+2025-04-11,FR,"IT Infrastructure, Operations & Support",94.1
+2025-04-25,FR,"IT Infrastructure, Operations & Support",93.6
+2025-05-09,FR,"IT Infrastructure, Operations & Support",91.0
+2025-05-23,FR,"IT Infrastructure, Operations & Support",87.9
+2025-06-06,FR,"IT Infrastructure, Operations & Support",88.3
+2025-06-20,FR,"IT Infrastructure, Operations & Support",84.1
+2025-07-04,FR,"IT Infrastructure, Operations & Support",81.9
+2025-07-18,FR,"IT Infrastructure, Operations & Support",79.1
+2025-08-01,FR,"IT Infrastructure, Operations & Support",78.7
+2025-08-15,FR,"IT Infrastructure, Operations & Support",78.9
+2025-08-29,FR,"IT Infrastructure, Operations & Support",80.5
+2025-09-12,FR,"IT Infrastructure, Operations & Support",79.4
+2025-09-26,FR,"IT Infrastructure, Operations & Support",77.3
+2025-10-10,FR,"IT Infrastructure, Operations & Support",77.4
+2025-10-24,FR,"IT Infrastructure, Operations & Support",74.9
+2025-11-07,FR,"IT Infrastructure, Operations & Support",73.5
+2025-11-21,FR,"IT Infrastructure, Operations & Support",73.8
+2025-12-05,FR,"IT Infrastructure, Operations & Support",72.9
+2025-12-19,FR,"IT Infrastructure, Operations & Support",73.9
+2026-01-02,FR,"IT Infrastructure, Operations & Support",74.1
+2026-01-16,FR,"IT Infrastructure, Operations & Support",73.1
+2026-01-30,FR,"IT Infrastructure, Operations & Support",73.5
+2026-02-13,FR,"IT Infrastructure, Operations & Support",74.8
+2026-02-27,FR,"IT Infrastructure, Operations & Support",74.5
+2026-03-13,FR,"IT Infrastructure, Operations & Support",74.2
+2026-03-27,FR,"IT Infrastructure, Operations & Support",74.0
+2026-04-10,FR,"IT Infrastructure, Operations & Support",74.9
+2026-04-24,FR,"IT Infrastructure, Operations & Support",72.0
+2026-05-08,FR,"IT Infrastructure, Operations & Support",71.3
+2026-05-22,FR,"IT Infrastructure, Operations & Support",72.0
+2026-06-05,FR,"IT Infrastructure, Operations & Support",68.8
+2026-06-19,FR,"IT Infrastructure, Operations & Support",69.4
+2026-07-03,FR,"IT Infrastructure, Operations & Support",65.6
+2026-07-17,FR,"IT Infrastructure, Operations & Support",64.5
+2026-07-31,FR,"IT Infrastructure, Operations & Support",63.6
+2026-08-14,FR,"IT Infrastructure, Operations & Support",64.7
+2026-08-28,FR,"IT Infrastructure, Operations & Support",65.4
+2026-09-11,FR,"IT Infrastructure, Operations & Support",65.6
+2026-09-25,FR,"IT Infrastructure, Operations & Support",65.5
+2026-10-09,FR,"IT Infrastructure, Operations & Support",64.7
+2026-10-23,FR,"IT Infrastructure, Operations & Support",64.7
+2026-11-06,FR,"IT Infrastructure, Operations & Support",64.2
+2026-11-20,FR,"IT Infrastructure, Operations & Support",64.4
+2026-12-04,FR,"IT Infrastructure, Operations & Support",64.7
+2020-02-07,FR,IT Systems & Solutions,99.6
+2020-02-21,FR,IT Systems & Solutions,96.5
+2020-03-06,FR,IT Systems & Solutions,95.2
+2020-03-20,FR,IT Systems & Solutions,94.6
+2020-04-03,FR,IT Systems & Solutions,84.8
+2020-04-17,FR,IT Systems & Solutions,77.5
+2020-05-01,FR,IT Systems & Solutions,72.8
+2020-05-15,FR,IT Systems & Solutions,68.7
+2020-05-29,FR,IT Systems & Solutions,67.6
+2020-06-12,FR,IT Systems & Solutions,65.8
+2020-06-26,FR,IT Systems & Solutions,63.8
+2020-07-10,FR,IT Systems & Solutions,64.7
+2020-07-24,FR,IT Systems & Solutions,63.7
+2020-08-07,FR,IT Systems & Solutions,67.5
+2020-08-21,FR,IT Systems & Solutions,72.1
+2020-09-04,FR,IT Systems & Solutions,74.6
+2020-09-18,FR,IT Systems & Solutions,75.5
+2020-10-02,FR,IT Systems & Solutions,75.2
+2020-10-16,FR,IT Systems & Solutions,75.4
+2020-10-30,FR,IT Systems & Solutions,75.4
+2020-11-13,FR,IT Systems & Solutions,74.2
+2020-11-27,FR,IT Systems & Solutions,77.9
+2020-12-11,FR,IT Systems & Solutions,79.5
+2020-12-25,FR,IT Systems & Solutions,80.0
+2021-01-08,FR,IT Systems & Solutions,81.8
+2021-01-22,FR,IT Systems & Solutions,81.9
+2021-02-05,FR,IT Systems & Solutions,84.2
+2021-02-19,FR,IT Systems & Solutions,84.4
+2021-03-05,FR,IT Systems & Solutions,84.8
+2021-03-19,FR,IT Systems & Solutions,87.8
+2021-04-02,FR,IT Systems & Solutions,87.5
+2021-04-16,FR,IT Systems & Solutions,86.2
+2021-04-30,FR,IT Systems & Solutions,88.8
+2021-05-14,FR,IT Systems & Solutions,92.8
+2021-05-28,FR,IT Systems & Solutions,92.9
+2021-06-11,FR,IT Systems & Solutions,94.0
+2021-06-25,FR,IT Systems & Solutions,96.2
+2021-07-09,FR,IT Systems & Solutions,99.4
+2021-07-23,FR,IT Systems & Solutions,102.0
+2021-08-06,FR,IT Systems & Solutions,103.1
+2021-08-20,FR,IT Systems & Solutions,105.7
+2021-09-03,FR,IT Systems & Solutions,108.5
+2021-09-17,FR,IT Systems & Solutions,107.3
+2021-10-01,FR,IT Systems & Solutions,107.0
+2021-10-15,FR,IT Systems & Solutions,111.0
+2021-10-29,FR,IT Systems & Solutions,114.0
+2021-11-12,FR,IT Systems & Solutions,116.3
+2021-11-26,FR,IT Systems & Solutions,118.0
+2021-12-10,FR,IT Systems & Solutions,118.3
+2021-12-24,FR,IT Systems & Solutions,120.3
+2022-01-07,FR,IT Systems & Solutions,121.0
+2022-01-21,FR,IT Systems & Solutions,122.6
+2022-02-04,FR,IT Systems & Solutions,124.6
+2022-02-18,FR,IT Systems & Solutions,125.4
+2022-03-04,FR,IT Systems & Solutions,128.6
+2022-03-18,FR,IT Systems & Solutions,128.7
+2022-04-01,FR,IT Systems & Solutions,132.4
+2022-04-15,FR,IT Systems & Solutions,136.3
+2022-04-29,FR,IT Systems & Solutions,134.0
+2022-05-13,FR,IT Systems & Solutions,136.8
+2022-05-27,FR,IT Systems & Solutions,142.1
+2022-06-10,FR,IT Systems & Solutions,140.3
+2022-06-24,FR,IT Systems & Solutions,142.3
+2022-07-08,FR,IT Systems & Solutions,145.0
+2022-07-22,FR,IT Systems & Solutions,143.5
+2022-08-05,FR,IT Systems & Solutions,142.3
+2022-08-19,FR,IT Systems & Solutions,141.3
+2022-09-02,FR,IT Systems & Solutions,140.8
+2022-09-16,FR,IT Systems & Solutions,141.0
+2022-09-30,FR,IT Systems & Solutions,141.7
+2022-10-14,FR,IT Systems & Solutions,143.3
+2022-10-28,FR,IT Systems & Solutions,142.2
+2022-11-11,FR,IT Systems & Solutions,145.5
+2022-11-25,FR,IT Systems & Solutions,143.8
+2022-12-09,FR,IT Systems & Solutions,144.6
+2022-12-23,FR,IT Systems & Solutions,146.4
+2023-01-06,FR,IT Systems & Solutions,149.3
+2023-01-20,FR,IT Systems & Solutions,150.2
+2023-02-03,FR,IT Systems & Solutions,149.7
+2023-02-17,FR,IT Systems & Solutions,148.9
+2023-03-03,FR,IT Systems & Solutions,147.5
+2023-03-17,FR,IT Systems & Solutions,152.7
+2023-03-31,FR,IT Systems & Solutions,153.0
+2023-04-14,FR,IT Systems & Solutions,151.3
+2023-04-28,FR,IT Systems & Solutions,148.5
+2023-05-12,FR,IT Systems & Solutions,142.7
+2023-05-26,FR,IT Systems & Solutions,142.4
+2023-06-09,FR,IT Systems & Solutions,138.7
+2023-06-23,FR,IT Systems & Solutions,136.7
+2023-07-07,FR,IT Systems & Solutions,136.3
+2023-07-21,FR,IT Systems & Solutions,133.3
+2023-08-04,FR,IT Systems & Solutions,133.9
+2023-08-18,FR,IT Systems & Solutions,134.2
+2023-09-01,FR,IT Systems & Solutions,135.1
+2023-09-15,FR,IT Systems & Solutions,132.6
+2023-09-29,FR,IT Systems & Solutions,133.3
+2023-10-13,FR,IT Systems & Solutions,130.5
+2023-10-27,FR,IT Systems & Solutions,131.2
+2023-11-10,FR,IT Systems & Solutions,127.0
+2023-11-24,FR,IT Systems & Solutions,127.9
+2023-12-08,FR,IT Systems & Solutions,128.2
+2023-12-22,FR,IT Systems & Solutions,128.5
+2024-01-05,FR,IT Systems & Solutions,127.8
+2024-01-19,FR,IT Systems & Solutions,125.0
+2024-02-02,FR,IT Systems & Solutions,127.5
+2024-02-16,FR,IT Systems & Solutions,125.5
+2024-03-01,FR,IT Systems & Solutions,123.5
+2024-03-15,FR,IT Systems & Solutions,120.0
+2024-03-29,FR,IT Systems & Solutions,119.0
+2024-04-12,FR,IT Systems & Solutions,118.2
+2024-04-26,FR,IT Systems & Solutions,118.2
+2024-05-10,FR,IT Systems & Solutions,116.5
+2024-05-24,FR,IT Systems & Solutions,113.2
+2024-06-07,FR,IT Systems & Solutions,113.6
+2024-06-21,FR,IT Systems & Solutions,112.2
+2024-07-05,FR,IT Systems & Solutions,111.8
+2024-07-19,FR,IT Systems & Solutions,109.5
+2024-08-02,FR,IT Systems & Solutions,107.3
+2024-08-16,FR,IT Systems & Solutions,105.5
+2024-08-30,FR,IT Systems & Solutions,104.7
+2024-09-13,FR,IT Systems & Solutions,103.7
+2024-09-27,FR,IT Systems & Solutions,102.1
+2024-10-11,FR,IT Systems & Solutions,100.0
+2024-10-25,FR,IT Systems & Solutions,96.3
+2024-11-08,FR,IT Systems & Solutions,97.6
+2024-11-22,FR,IT Systems & Solutions,94.7
+2024-12-06,FR,IT Systems & Solutions,93.1
+2024-12-20,FR,IT Systems & Solutions,92.0
+2025-01-03,FR,IT Systems & Solutions,91.7
+2025-01-17,FR,IT Systems & Solutions,90.5
+2025-01-31,FR,IT Systems & Solutions,89.4
+2025-02-14,FR,IT Systems & Solutions,89.3
+2025-02-28,FR,IT Systems & Solutions,89.8
+2025-03-14,FR,IT Systems & Solutions,86.8
+2025-03-28,FR,IT Systems & Solutions,85.2
+2025-04-11,FR,IT Systems & Solutions,85.0
+2025-04-25,FR,IT Systems & Solutions,82.8
+2025-05-09,FR,IT Systems & Solutions,80.7
+2025-05-23,FR,IT Systems & Solutions,81.1
+2025-06-06,FR,IT Systems & Solutions,75.8
+2025-06-20,FR,IT Systems & Solutions,74.1
+2025-07-04,FR,IT Systems & Solutions,74.0
+2025-07-18,FR,IT Systems & Solutions,71.3
+2025-08-01,FR,IT Systems & Solutions,70.2
+2025-08-15,FR,IT Systems & Solutions,68.5
+2025-08-29,FR,IT Systems & Solutions,71.9
+2025-09-12,FR,IT Systems & Solutions,72.5
+2025-09-26,FR,IT Systems & Solutions,72.4
+2025-10-10,FR,IT Systems & Solutions,71.2
+2025-10-24,FR,IT Systems & Solutions,69.1
+2025-11-07,FR,IT Systems & Solutions,67.6
+2025-11-21,FR,IT Systems & Solutions,68.5
+2025-12-05,FR,IT Systems & Solutions,67.3
+2025-12-19,FR,IT Systems & Solutions,67.2
+2026-01-02,FR,IT Systems & Solutions,66.6
+2026-01-16,FR,IT Systems & Solutions,66.3
+2026-01-30,FR,IT Systems & Solutions,67.3
+2026-02-13,FR,IT Systems & Solutions,66.8
+2026-02-27,FR,IT Systems & Solutions,67.4
+2026-03-13,FR,IT Systems & Solutions,66.3
+2026-03-27,FR,IT Systems & Solutions,67.1
+2026-04-10,FR,IT Systems & Solutions,67.5
+2026-04-24,FR,IT Systems & Solutions,68.0
+2026-05-08,FR,IT Systems & Solutions,65.2
+2026-05-22,FR,IT Systems & Solutions,65.9
+2026-06-05,FR,IT Systems & Solutions,63.2
+2026-06-19,FR,IT Systems & Solutions,63.2
+2026-07-03,FR,IT Systems & Solutions,63.6
+2026-07-17,FR,IT Systems & Solutions,63.7
+2026-07-31,FR,IT Systems & Solutions,64.2
+2026-08-14,FR,IT Systems & Solutions,63.7
+2026-08-28,FR,IT Systems & Solutions,66.4
+2026-09-11,FR,IT Systems & Solutions,67.0
+2026-09-25,FR,IT Systems & Solutions,66.3
+2026-10-09,FR,IT Systems & Solutions,64.0
+2026-10-23,FR,IT Systems & Solutions,64.3
+2026-11-06,FR,IT Systems & Solutions,64.4
+2026-11-20,FR,IT Systems & Solutions,65.1
+2026-12-04,FR,IT Systems & Solutions,63.5
+2020-02-07,FR,Software Development,99.9
+2020-02-21,FR,Software Development,97.5
+2020-03-06,FR,Software Development,95.1
+2020-03-20,FR,Software Development,92.3
+2020-04-03,FR,Software Development,82.5
+2020-04-17,FR,Software Development,76.7
+2020-05-01,FR,Software Development,73.2
+2020-05-15,FR,Software Development,69.7
+2020-05-29,FR,Software Development,69.4
+2020-06-12,FR,Software Development,67.8
+2020-06-26,FR,Software Development,66.2
+2020-07-10,FR,Software Development,68.8
+2020-07-24,FR,Software Development,68.7
+2020-08-07,FR,Software Development,71.0
+2020-08-21,FR,Software Development,75.8
+2020-09-04,FR,Software Development,77.1
+2020-09-18,FR,Software Development,77.7
+2020-10-02,FR,Software Development,77.6
+2020-10-16,FR,Software Development,77.5
+2020-10-30,FR,Software Development,78.8
+2020-11-13,FR,Software Development,79.4
+2020-11-27,FR,Software Development,81.5
+2020-12-11,FR,Software Development,83.1
+2020-12-25,FR,Software Development,83.0
+2021-01-08,FR,Software Development,83.6
+2021-01-22,FR,Software Development,84.1
+2021-02-05,FR,Software Development,84.7
+2021-02-19,FR,Software Development,85.8
+2021-03-05,FR,Software Development,85.7
+2021-03-19,FR,Software Development,89.2
+2021-04-02,FR,Software Development,88.3
+2021-04-16,FR,Software Development,85.9
+2021-04-30,FR,Software Development,88.6
+2021-05-14,FR,Software Development,93.2
+2021-05-28,FR,Software Development,94.8
+2021-06-11,FR,Software Development,98.2
+2021-06-25,FR,Software Development,100.2
+2021-07-09,FR,Software Development,103.8
+2021-07-23,FR,Software Development,107.8
+2021-08-06,FR,Software Development,108.0
+2021-08-20,FR,Software Development,109.0
+2021-09-03,FR,Software Development,111.1
+2021-09-17,FR,Software Development,110.6
+2021-10-01,FR,Software Development,114.4
+2021-10-15,FR,Software Development,119.3
+2021-10-29,FR,Software Development,123.7
+2021-11-12,FR,Software Development,122.3
+2021-11-26,FR,Software Development,119.0
+2021-12-10,FR,Software Development,119.4
+2021-12-24,FR,Software Development,121.2
+2022-01-07,FR,Software Development,121.2
+2022-01-21,FR,Software Development,121.9
+2022-02-04,FR,Software Development,122.9
+2022-02-18,FR,Software Development,123.4
+2022-03-04,FR,Software Development,125.6
+2022-03-18,FR,Software Development,125.9
+2022-04-01,FR,Software Development,129.0
+2022-04-15,FR,Software Development,130.2
+2022-04-29,FR,Software Development,129.6
+2022-05-13,FR,Software Development,131.4
+2022-05-27,FR,Software Development,135.6
+2022-06-10,FR,Software Development,135.9
+2022-06-24,FR,Software Development,134.5
+2022-07-08,FR,Software Development,135.6
+2022-07-22,FR,Software Development,136.0
+2022-08-05,FR,Software Development,132.7
+2022-08-19,FR,Software Development,131.4
+2022-09-02,FR,Software Development,130.8
+2022-09-16,FR,Software Development,130.6
+2022-09-30,FR,Software Development,131.1
+2022-10-14,FR,Software Development,131.2
+2022-10-28,FR,Software Development,131.3
+2022-11-11,FR,Software Development,133.3
+2022-11-25,FR,Software Development,132.6
+2022-12-09,FR,Software Development,132.8
+2022-12-23,FR,Software Development,133.8
+2023-01-06,FR,Software Development,132.2
+2023-01-20,FR,Software Development,132.6
+2023-02-03,FR,Software Development,128.8
+2023-02-17,FR,Software Development,128.1
+2023-03-03,FR,Software Development,126.6
+2023-03-17,FR,Software Development,128.5
+2023-03-31,FR,Software Development,128.8
+2023-04-14,FR,Software Development,127.9
+2023-04-28,FR,Software Development,127.3
+2023-05-12,FR,Software Development,121.9
+2023-05-26,FR,Software Development,118.9
+2023-06-09,FR,Software Development,115.8
+2023-06-23,FR,Software Development,113.3
+2023-07-07,FR,Software Development,112.8
+2023-07-21,FR,Software Development,114.2
+2023-08-04,FR,Software Development,114.2
+2023-08-18,FR,Software Development,113.7
+2023-09-01,FR,Software Development,114.2
+2023-09-15,FR,Software Development,111.3
+2023-09-29,FR,Software Development,111.7
+2023-10-13,FR,Software Development,111.4
+2023-10-27,FR,Software Development,111.8
+2023-11-10,FR,Software Development,108.8
+2023-11-24,FR,Software Development,108.7
+2023-12-08,FR,Software Development,107.6
+2023-12-22,FR,Software Development,105.5
+2024-01-05,FR,Software Development,105.0
+2024-01-19,FR,Software Development,103.2
+2024-02-02,FR,Software Development,101.6
+2024-02-16,FR,Software Development,99.1
+2024-03-01,FR,Software Development,98.0
+2024-03-15,FR,Software Development,96.7
+2024-03-29,FR,Software Development,95.4
+2024-04-12,FR,Software Development,94.4
+2024-04-26,FR,Software Development,93.8
+2024-05-10,FR,Software Development,93.2
+2024-05-24,FR,Software Development,90.4
+2024-06-07,FR,Software Development,90.1
+2024-06-21,FR,Software Development,87.4
+2024-07-05,FR,Software Development,86.8
+2024-07-19,FR,Software Development,85.8
+2024-08-02,FR,Software Development,84.1
+2024-08-16,FR,Software Development,83.5
+2024-08-30,FR,Software Development,82.6
+2024-09-13,FR,Software Development,80.9
+2024-09-27,FR,Software Development,77.4
+2024-10-11,FR,Software Development,76.6
+2024-10-25,FR,Software Development,72.9
+2024-11-08,FR,Software Development,73.8
+2024-11-22,FR,Software Development,71.5
+2024-12-06,FR,Software Development,71.6
+2024-12-20,FR,Software Development,71.5
+2025-01-03,FR,Software Development,72.0
+2025-01-17,FR,Software Development,71.5
+2025-01-31,FR,Software Development,69.7
+2025-02-14,FR,Software Development,68.9
+2025-02-28,FR,Software Development,69.2
+2025-03-14,FR,Software Development,67.7
+2025-03-28,FR,Software Development,65.9
+2025-04-11,FR,Software Development,65.5
+2025-04-25,FR,Software Development,65.3
+2025-05-09,FR,Software Development,63.4
+2025-05-23,FR,Software Development,63.9
+2025-06-06,FR,Software Development,62.0
+2025-06-20,FR,Software Development,59.8
+2025-07-04,FR,Software Development,59.1
+2025-07-18,FR,Software Development,58.4
+2025-08-01,FR,Software Development,57.9
+2025-08-15,FR,Software Development,56.9
+2025-08-29,FR,Software Development,57.6
+2025-09-12,FR,Software Development,57.2
+2025-09-26,FR,Software Development,58.2
+2025-10-10,FR,Software Development,56.9
+2025-10-24,FR,Software Development,55.4
+2025-11-07,FR,Software Development,55.1
+2025-11-21,FR,Software Development,55.8
+2025-12-05,FR,Software Development,56.0
+2025-12-19,FR,Software Development,55.0
+2026-01-02,FR,Software Development,54.6
+2026-01-16,FR,Software Development,54.3
+2026-01-30,FR,Software Development,56.5
+2026-02-13,FR,Software Development,56.8
+2026-02-27,FR,Software Development,57.6
+2026-03-13,FR,Software Development,56.4
+2026-03-27,FR,Software Development,56.2
+2026-04-10,FR,Software Development,55.8
+2026-04-24,FR,Software Development,56.0
+2026-05-08,FR,Software Development,53.8
+2026-05-22,FR,Software Development,53.9
+2026-06-05,FR,Software Development,52.0
+2026-06-19,FR,Software Development,51.4
+2026-07-03,FR,Software Development,50.6
+2026-07-17,FR,Software Development,52.5
+2026-07-31,FR,Software Development,52.5
+2026-08-14,FR,Software Development,51.4
+2026-08-28,FR,Software Development,52.9
+2026-09-11,FR,Software Development,53.7
+2026-09-25,FR,Software Development,54.2
+2026-10-09,FR,Software Development,52.4
+2026-10-23,FR,Software Development,52.3
+2026-11-06,FR,Software Development,51.6
+2026-11-20,FR,Software Development,51.0
+2026-12-04,FR,Software Development,50.6
+2020-02-07,GB,Data & Analytics,100.4
+2020-02-21,GB,Data & Analytics,102.0
+2020-03-06,GB,Data & Analytics,102.3
+2020-03-20,GB,Data & Analytics,98.1
+2020-04-03,GB,Data & Analytics,62.9
+2020-04-17,GB,Data & Analytics,50.2
+2020-05-01,GB,Data & Analytics,45.4
+2020-05-15,GB,Data & Analytics,42.5
+2020-05-29,GB,Data & Analytics,42.1
+2020-06-12,GB,Data & Analytics,45.7
+2020-06-26,GB,Data & Analytics,43.6
+2020-07-10,GB,Data & Analytics,43.6
+2020-07-24,GB,Data & Analytics,47.0
+2020-08-07,GB,Data & Analytics,48.1
+2020-08-21,GB,Data & Analytics,46.9
+2020-09-04,GB,Data & Analytics,47.6
+2020-09-18,GB,Data & Analytics,50.6
+2020-10-02,GB,Data & Analytics,54.7
+2020-10-16,GB,Data & Analytics,56.2
+2020-10-30,GB,Data & Analytics,57.1
+2020-11-13,GB,Data & Analytics,61.0
+2020-11-27,GB,Data & Analytics,65.0
+2020-12-11,GB,Data & Analytics,70.2
+2020-12-25,GB,Data & Analytics,74.5
+2021-01-08,GB,Data & Analytics,75.8
+2021-01-22,GB,Data & Analytics,75.8
+2021-02-05,GB,Data & Analytics,81.2
+2021-02-19,GB,Data & Analytics,86.2
+2021-03-05,GB,Data & Analytics,89.5
+2021-03-19,GB,Data & Analytics,97.8
+2021-04-02,GB,Data & Analytics,103.6
+2021-04-16,GB,Data & Analytics,104.8
+2021-04-30,GB,Data & Analytics,112.0
+2021-05-14,GB,Data & Analytics,116.1
+2021-05-28,GB,Data & Analytics,118.1
+2021-06-11,GB,Data & Analytics,122.7
+2021-06-25,GB,Data & Analytics,129.8
+2021-07-09,GB,Data & Analytics,135.9
+2021-07-23,GB,Data & Analytics,140.7
+2021-08-06,GB,Data & Analytics,142.5
+2021-08-20,GB,Data & Analytics,148.6
+2021-09-03,GB,Data & Analytics,151.1
+2021-09-17,GB,Data & Analytics,155.0
+2021-10-01,GB,Data & Analytics,161.8
+2021-10-15,GB,Data & Analytics,164.3
+2021-10-29,GB,Data & Analytics,163.8
+2021-11-12,GB,Data & Analytics,166.6
+2021-11-26,GB,Data & Analytics,169.8
+2021-12-10,GB,Data & Analytics,173.1
+2021-12-24,GB,Data & Analytics,171.1
+2022-01-07,GB,Data & Analytics,167.1
+2022-01-21,GB,Data & Analytics,173.1
+2022-02-04,GB,Data & Analytics,177.5
+2022-02-18,GB,Data & Analytics,181.1
+2022-03-04,GB,Data & Analytics,183.3
+2022-03-18,GB,Data & Analytics,186.7
+2022-04-01,GB,Data & Analytics,194.0
+2022-04-15,GB,Data & Analytics,182.8
+2022-04-29,GB,Data & Analytics,180.0
+2022-05-13,GB,Data & Analytics,183.3
+2022-05-27,GB,Data & Analytics,181.6
+2022-06-10,GB,Data & Analytics,176.7
+2022-06-24,GB,Data & Analytics,177.9
+2022-07-08,GB,Data & Analytics,168.1
+2022-07-22,GB,Data & Analytics,168.1
+2022-08-05,GB,Data & Analytics,163.1
+2022-08-19,GB,Data & Analytics,163.4
+2022-09-02,GB,Data & Analytics,159.7
+2022-09-16,GB,Data & Analytics,159.6
+2022-09-30,GB,Data & Analytics,157.4
+2022-10-14,GB,Data & Analytics,153.4
+2022-10-28,GB,Data & Analytics,147.3
+2022-11-11,GB,Data & Analytics,141.3
+2022-11-25,GB,Data & Analytics,137.8
+2022-12-09,GB,Data & Analytics,131.0
+2022-12-23,GB,Data & Analytics,124.2
+2023-01-06,GB,Data & Analytics,124.0
+2023-01-20,GB,Data & Analytics,121.3
+2023-02-03,GB,Data & Analytics,117.6
+2023-02-17,GB,Data & Analytics,113.0
+2023-03-03,GB,Data & Analytics,107.9
+2023-03-17,GB,Data & Analytics,108.3
+2023-03-31,GB,Data & Analytics,104.5
+2023-04-14,GB,Data & Analytics,104.5
+2023-04-28,GB,Data & Analytics,100.7
+2023-05-12,GB,Data & Analytics,96.8
+2023-05-26,GB,Data & Analytics,96.4
+2023-06-09,GB,Data & Analytics,93.4
+2023-06-23,GB,Data & Analytics,91.1
+2023-07-07,GB,Data & Analytics,88.3
+2023-07-21,GB,Data & Analytics,88.0
+2023-08-04,GB,Data & Analytics,82.1
+2023-08-18,GB,Data & Analytics,80.8
+2023-09-01,GB,Data & Analytics,81.6
+2023-09-15,GB,Data & Analytics,81.5
+2023-09-29,GB,Data & Analytics,78.2
+2023-10-13,GB,Data & Analytics,75.8
+2023-10-27,GB,Data & Analytics,75.0
+2023-11-10,GB,Data & Analytics,73.9
+2023-11-24,GB,Data & Analytics,72.1
+2023-12-08,GB,Data & Analytics,72.2
+2023-12-22,GB,Data & Analytics,73.0
+2024-01-05,GB,Data & Analytics,74.2
+2024-01-19,GB,Data & Analytics,69.8
+2024-02-02,GB,Data & Analytics,66.9
+2024-02-16,GB,Data & Analytics,66.5
+2024-03-01,GB,Data & Analytics,66.7
+2024-03-15,GB,Data & Analytics,64.5
+2024-03-29,GB,Data & Analytics,65.8
+2024-04-12,GB,Data & Analytics,64.4
+2024-04-26,GB,Data & Analytics,64.5
+2024-05-10,GB,Data & Analytics,63.7
+2024-05-24,GB,Data & Analytics,61.1
+2024-06-07,GB,Data & Analytics,63.3
+2024-06-21,GB,Data & Analytics,61.2
+2024-07-05,GB,Data & Analytics,61.2
+2024-07-19,GB,Data & Analytics,61.1
+2024-08-02,GB,Data & Analytics,60.8
+2024-08-16,GB,Data & Analytics,59.9
+2024-08-30,GB,Data & Analytics,60.9
+2024-09-13,GB,Data & Analytics,60.2
+2024-09-27,GB,Data & Analytics,58.1
+2024-10-11,GB,Data & Analytics,57.6
+2024-10-25,GB,Data & Analytics,57.0
+2024-11-08,GB,Data & Analytics,57.4
+2024-11-22,GB,Data & Analytics,57.3
+2024-12-06,GB,Data & Analytics,57.3
+2024-12-20,GB,Data & Analytics,57.1
+2025-01-03,GB,Data & Analytics,57.6
+2025-01-17,GB,Data & Analytics,56.6
+2025-01-31,GB,Data & Analytics,55.0
+2025-02-14,GB,Data & Analytics,54.4
+2025-02-28,GB,Data & Analytics,54.3
+2025-03-14,GB,Data & Analytics,52.1
+2025-03-28,GB,Data & Analytics,54.2
+2025-04-11,GB,Data & Analytics,55.0
+2025-04-25,GB,Data & Analytics,54.2
+2025-05-09,GB,Data & Analytics,54.1
+2025-05-23,GB,Data & Analytics,54.0
+2025-06-06,GB,Data & Analytics,53.6
+2025-06-20,GB,Data & Analytics,54.5
+2025-07-04,GB,Data & Analytics,53.6
+2025-07-18,GB,Data & Analytics,53.4
+2025-08-01,GB,Data & Analytics,54.0
+2025-08-15,GB,Data & Analytics,54.3
+2025-08-29,GB,Data & Analytics,52.8
+2025-09-12,GB,Data & Analytics,52.7
+2025-09-26,GB,Data & Analytics,51.9
+2025-10-10,GB,Data & Analytics,53.8
+2025-10-24,GB,Data & Analytics,52.2
+2025-11-07,GB,Data & Analytics,53.2
+2025-11-21,GB,Data & Analytics,55.8
+2025-12-05,GB,Data & Analytics,55.2
+2025-12-19,GB,Data & Analytics,54.8
+2026-01-02,GB,Data & Analytics,55.1
+2026-01-16,GB,Data & Analytics,55.6
+2026-01-30,GB,Data & Analytics,55.4
+2026-02-13,GB,Data & Analytics,57.3
+2026-02-27,GB,Data & Analytics,57.7
+2026-03-13,GB,Data & Analytics,57.1
+2026-03-27,GB,Data & Analytics,59.4
+2026-04-10,GB,Data & Analytics,55.6
+2026-04-24,GB,Data & Analytics,56.2
+2026-05-08,GB,Data & Analytics,56.5
+2026-05-22,GB,Data & Analytics,58.5
+2026-06-05,GB,Data & Analytics,54.8
+2026-06-19,GB,Data & Analytics,53.7
+2026-07-03,GB,Data & Analytics,54.1
+2026-07-17,GB,Data & Analytics,53.6
+2026-07-31,GB,Data & Analytics,52.5
+2026-08-14,GB,Data & Analytics,51.1
+2026-08-28,GB,Data & Analytics,50.8
+2026-09-11,GB,Data & Analytics,51.3
+2026-09-25,GB,Data & Analytics,51.3
+2026-10-09,GB,Data & Analytics,51.7
+2026-10-23,GB,Data & Analytics,50.5
+2026-11-06,GB,Data & Analytics,50.0
+2026-11-20,GB,Data & Analytics,48.5
+2026-12-04,GB,Data & Analytics,48.3
+2020-02-07,GB,"IT Infrastructure, Operations & Support",99.7
+2020-02-21,GB,"IT Infrastructure, Operations & Support",103.4
+2020-03-06,GB,"IT Infrastructure, Operations & Support",104.3
+2020-03-20,GB,"IT Infrastructure, Operations & Support",96.9
+2020-04-03,GB,"IT Infrastructure, Operations & Support",65.5
+2020-04-17,GB,"IT Infrastructure, Operations & Support",51.4
+2020-05-01,GB,"IT Infrastructure, Operations & Support",45.4
+2020-05-15,GB,"IT Infrastructure, Operations & Support",41.3
+2020-05-29,GB,"IT Infrastructure, Operations & Support",39.5
+2020-06-12,GB,"IT Infrastructure, Operations & Support",42.8
+2020-06-26,GB,"IT Infrastructure, Operations & Support",40.6
+2020-07-10,GB,"IT Infrastructure, Operations & Support",40.3
+2020-07-24,GB,"IT Infrastructure, Operations & Support",46.2
+2020-08-07,GB,"IT Infrastructure, Operations & Support",45.4
+2020-08-21,GB,"IT Infrastructure, Operations & Support",46.0
+2020-09-04,GB,"IT Infrastructure, Operations & Support",48.0
+2020-09-18,GB,"IT Infrastructure, Operations & Support",47.8
+2020-10-02,GB,"IT Infrastructure, Operations & Support",50.9
+2020-10-16,GB,"IT Infrastructure, Operations & Support",55.0
+2020-10-30,GB,"IT Infrastructure, Operations & Support",56.9
+2020-11-13,GB,"IT Infrastructure, Operations & Support",56.4
+2020-11-27,GB,"IT Infrastructure, Operations & Support",58.5
+2020-12-11,GB,"IT Infrastructure, Operations & Support",62.2
+2020-12-25,GB,"IT Infrastructure, Operations & Support",64.6
+2021-01-08,GB,"IT Infrastructure, Operations & Support",65.4
+2021-01-22,GB,"IT Infrastructure, Operations & Support",64.4
+2021-02-05,GB,"IT Infrastructure, Operations & Support",66.5
+2021-02-19,GB,"IT Infrastructure, Operations & Support",72.1
+2021-03-05,GB,"IT Infrastructure, Operations & Support",75.4
+2021-03-19,GB,"IT Infrastructure, Operations & Support",83.2
+2021-04-02,GB,"IT Infrastructure, Operations & Support",90.9
+2021-04-16,GB,"IT Infrastructure, Operations & Support",92.4
+2021-04-30,GB,"IT Infrastructure, Operations & Support",95.7
+2021-05-14,GB,"IT Infrastructure, Operations & Support",102.1
+2021-05-28,GB,"IT Infrastructure, Operations & Support",105.2
+2021-06-11,GB,"IT Infrastructure, Operations & Support",107.0
+2021-06-25,GB,"IT Infrastructure, Operations & Support",112.6
+2021-07-09,GB,"IT Infrastructure, Operations & Support",120.3
+2021-07-23,GB,"IT Infrastructure, Operations & Support",128.3
+2021-08-06,GB,"IT Infrastructure, Operations & Support",126.6
+2021-08-20,GB,"IT Infrastructure, Operations & Support",130.5
+2021-09-03,GB,"IT Infrastructure, Operations & Support",128.0
+2021-09-17,GB,"IT Infrastructure, Operations & Support",130.5
+2021-10-01,GB,"IT Infrastructure, Operations & Support",142.0
+2021-10-15,GB,"IT Infrastructure, Operations & Support",146.1
+2021-10-29,GB,"IT Infrastructure, Operations & Support",143.8
+2021-11-12,GB,"IT Infrastructure, Operations & Support",143.9
+2021-11-26,GB,"IT Infrastructure, Operations & Support",147.9
+2021-12-10,GB,"IT Infrastructure, Operations & Support",151.5
+2021-12-24,GB,"IT Infrastructure, Operations & Support",149.6
+2022-01-07,GB,"IT Infrastructure, Operations & Support",144.3
+2022-01-21,GB,"IT Infrastructure, Operations & Support",147.7
+2022-02-04,GB,"IT Infrastructure, Operations & Support",155.1
+2022-02-18,GB,"IT Infrastructure, Operations & Support",160.1
+2022-03-04,GB,"IT Infrastructure, Operations & Support",161.4
+2022-03-18,GB,"IT Infrastructure, Operations & Support",161.1
+2022-04-01,GB,"IT Infrastructure, Operations & Support",166.1
+2022-04-15,GB,"IT Infrastructure, Operations & Support",161.9
+2022-04-29,GB,"IT Infrastructure, Operations & Support",158.9
+2022-05-13,GB,"IT Infrastructure, Operations & Support",161.4
+2022-05-27,GB,"IT Infrastructure, Operations & Support",167.0
+2022-06-10,GB,"IT Infrastructure, Operations & Support",163.5
+2022-06-24,GB,"IT Infrastructure, Operations & Support",162.5
+2022-07-08,GB,"IT Infrastructure, Operations & Support",161.3
+2022-07-22,GB,"IT Infrastructure, Operations & Support",164.9
+2022-08-05,GB,"IT Infrastructure, Operations & Support",159.2
+2022-08-19,GB,"IT Infrastructure, Operations & Support",161.4
+2022-09-02,GB,"IT Infrastructure, Operations & Support",161.6
+2022-09-16,GB,"IT Infrastructure, Operations & Support",154.8
+2022-09-30,GB,"IT Infrastructure, Operations & Support",151.2
+2022-10-14,GB,"IT Infrastructure, Operations & Support",154.1
+2022-10-28,GB,"IT Infrastructure, Operations & Support",152.1
+2022-11-11,GB,"IT Infrastructure, Operations & Support",147.5
+2022-11-25,GB,"IT Infrastructure, Operations & Support",145.8
+2022-12-09,GB,"IT Infrastructure, Operations & Support",141.4
+2022-12-23,GB,"IT Infrastructure, Operations & Support",139.3
+2023-01-06,GB,"IT Infrastructure, Operations & Support",139.2
+2023-01-20,GB,"IT Infrastructure, Operations & Support",138.9
+2023-02-03,GB,"IT Infrastructure, Operations & Support",131.6
+2023-02-17,GB,"IT Infrastructure, Operations & Support",129.9
+2023-03-03,GB,"IT Infrastructure, Operations & Support",128.0
+2023-03-17,GB,"IT Infrastructure, Operations & Support",124.3
+2023-03-31,GB,"IT Infrastructure, Operations & Support",119.0
+2023-04-14,GB,"IT Infrastructure, Operations & Support",119.1
+2023-04-28,GB,"IT Infrastructure, Operations & Support",117.7
+2023-05-12,GB,"IT Infrastructure, Operations & Support",114.7
+2023-05-26,GB,"IT Infrastructure, Operations & Support",113.5
+2023-06-09,GB,"IT Infrastructure, Operations & Support",110.6
+2023-06-23,GB,"IT Infrastructure, Operations & Support",109.9
+2023-07-07,GB,"IT Infrastructure, Operations & Support",107.5
+2023-07-21,GB,"IT Infrastructure, Operations & Support",106.8
+2023-08-04,GB,"IT Infrastructure, Operations & Support",102.5
+2023-08-18,GB,"IT Infrastructure, Operations & Support",100.2
+2023-09-01,GB,"IT Infrastructure, Operations & Support",100.1
+2023-09-15,GB,"IT Infrastructure, Operations & Support",96.2
+2023-09-29,GB,"IT Infrastructure, Operations & Support",94.6
+2023-10-13,GB,"IT Infrastructure, Operations & Support",95.0
+2023-10-27,GB,"IT Infrastructure, Operations & Support",94.9
+2023-11-10,GB,"IT Infrastructure, Operations & Support",91.0
+2023-11-24,GB,"IT Infrastructure, Operations & Support",90.1
+2023-12-08,GB,"IT Infrastructure, Operations & Support",87.5
+2023-12-22,GB,"IT Infrastructure, Operations & Support",86.6
+2024-01-05,GB,"IT Infrastructure, Operations & Support",85.3
+2024-01-19,GB,"IT Infrastructure, Operations & Support",82.2
+2024-02-02,GB,"IT Infrastructure, Operations & Support",81.3
+2024-02-16,GB,"IT Infrastructure, Operations & Support",80.5
+2024-03-01,GB,"IT Infrastructure, Operations & Support",80.7
+2024-03-15,GB,"IT Infrastructure, Operations & Support",80.1
+2024-03-29,GB,"IT Infrastructure, Operations & Support",79.2
+2024-04-12,GB,"IT Infrastructure, Operations & Support",78.0
+2024-04-26,GB,"IT Infrastructure, Operations & Support",76.8
+2024-05-10,GB,"IT Infrastructure, Operations & Support",73.7
+2024-05-24,GB,"IT Infrastructure, Operations & Support",70.8
+2024-06-07,GB,"IT Infrastructure, Operations & Support",71.0
+2024-06-21,GB,"IT Infrastructure, Operations & Support",69.1
+2024-07-05,GB,"IT Infrastructure, Operations & Support",67.7
+2024-07-19,GB,"IT Infrastructure, Operations & Support",67.2
+2024-08-02,GB,"IT Infrastructure, Operations & Support",67.5
+2024-08-16,GB,"IT Infrastructure, Operations & Support",66.9
+2024-08-30,GB,"IT Infrastructure, Operations & Support",66.0
+2024-09-13,GB,"IT Infrastructure, Operations & Support",68.2
+2024-09-27,GB,"IT Infrastructure, Operations & Support",66.8
+2024-10-11,GB,"IT Infrastructure, Operations & Support",65.4
+2024-10-25,GB,"IT Infrastructure, Operations & Support",61.9
+2024-11-08,GB,"IT Infrastructure, Operations & Support",62.4
+2024-11-22,GB,"IT Infrastructure, Operations & Support",62.2
+2024-12-06,GB,"IT Infrastructure, Operations & Support",61.6
+2024-12-20,GB,"IT Infrastructure, Operations & Support",63.2
+2025-01-03,GB,"IT Infrastructure, Operations & Support",64.2
+2025-01-17,GB,"IT Infrastructure, Operations & Support",61.8
+2025-01-31,GB,"IT Infrastructure, Operations & Support",59.6
+2025-02-14,GB,"IT Infrastructure, Operations & Support",59.1
+2025-02-28,GB,"IT Infrastructure, Operations & Support",60.1
+2025-03-14,GB,"IT Infrastructure, Operations & Support",61.1
+2025-03-28,GB,"IT Infrastructure, Operations & Support",61.8
+2025-04-11,GB,"IT Infrastructure, Operations & Support",60.1
+2025-04-25,GB,"IT Infrastructure, Operations & Support",59.2
+2025-05-09,GB,"IT Infrastructure, Operations & Support",59.2
+2025-05-23,GB,"IT Infrastructure, Operations & Support",60.2
+2025-06-06,GB,"IT Infrastructure, Operations & Support",60.3
+2025-06-20,GB,"IT Infrastructure, Operations & Support",61.1
+2025-07-04,GB,"IT Infrastructure, Operations & Support",60.5
+2025-07-18,GB,"IT Infrastructure, Operations & Support",59.6
+2025-08-01,GB,"IT Infrastructure, Operations & Support",61.3
+2025-08-15,GB,"IT Infrastructure, Operations & Support",60.1
+2025-08-29,GB,"IT Infrastructure, Operations & Support",58.0
+2025-09-12,GB,"IT Infrastructure, Operations & Support",56.6
+2025-09-26,GB,"IT Infrastructure, Operations & Support",55.9
+2025-10-10,GB,"IT Infrastructure, Operations & Support",55.7
+2025-10-24,GB,"IT Infrastructure, Operations & Support",53.8
+2025-11-07,GB,"IT Infrastructure, Operations & Support",57.2
+2025-11-21,GB,"IT Infrastructure, Operations & Support",55.6
+2025-12-05,GB,"IT Infrastructure, Operations & Support",56.9
+2025-12-19,GB,"IT Infrastructure, Operations & Support",55.2
+2026-01-02,GB,"IT Infrastructure, Operations & Support",55.4
+2026-01-16,GB,"IT Infrastructure, Operations & Support",55.7
+2026-01-30,GB,"IT Infrastructure, Operations & Support",54.5
+2026-02-13,GB,"IT Infrastructure, Operations & Support",55.7
+2026-02-27,GB,"IT Infrastructure, Operations & Support",57.2
+2026-03-13,GB,"IT Infrastructure, Operations & Support",56.5
+2026-03-27,GB,"IT Infrastructure, Operations & Support",57.2
+2026-04-10,GB,"IT Infrastructure, Operations & Support",55.4
+2026-04-24,GB,"IT Infrastructure, Operations & Support",54.1
+2026-05-08,GB,"IT Infrastructure, Operations & Support",52.7
+2026-05-22,GB,"IT Infrastructure, Operations & Support",53.5
+2026-06-05,GB,"IT Infrastructure, Operations & Support",51.3
+2026-06-19,GB,"IT Infrastructure, Operations & Support",49.5
+2026-07-03,GB,"IT Infrastructure, Operations & Support",49.1
+2026-07-17,GB,"IT Infrastructure, Operations & Support",50.9
+2026-07-31,GB,"IT Infrastructure, Operations & Support",49.7
+2026-08-14,GB,"IT Infrastructure, Operations & Support",48.7
+2026-08-28,GB,"IT Infrastructure, Operations & Support",48.7
+2026-09-11,GB,"IT Infrastructure, Operations & Support",47.9
+2026-09-25,GB,"IT Infrastructure, Operations & Support",47.7
+2026-10-09,GB,"IT Infrastructure, Operations & Support",48.1
+2026-10-23,GB,"IT Infrastructure, Operations & Support",48.4
+2026-11-06,GB,"IT Infrastructure, Operations & Support",49.5
+2026-11-20,GB,"IT Infrastructure, Operations & Support",48.7
+2026-12-04,GB,"IT Infrastructure, Operations & Support",48.6
+2020-02-07,GB,IT Systems & Solutions,99.4
+2020-02-21,GB,IT Systems & Solutions,102.1
+2020-03-06,GB,IT Systems & Solutions,103.7
+2020-03-20,GB,IT Systems & Solutions,97.8
+2020-04-03,GB,IT Systems & Solutions,68.4
+2020-04-17,GB,IT Systems & Solutions,55.3
+2020-05-01,GB,IT Systems & Solutions,48.9
+2020-05-15,GB,IT Systems & Solutions,45.8
+2020-05-29,GB,IT Systems & Solutions,42.7
+2020-06-12,GB,IT Systems & Solutions,46.2
+2020-06-26,GB,IT Systems & Solutions,48.5
+2020-07-10,GB,IT Systems & Solutions,49.5
+2020-07-24,GB,IT Systems & Solutions,51.4
+2020-08-07,GB,IT Systems & Solutions,54.1
+2020-08-21,GB,IT Systems & Solutions,54.3
+2020-09-04,GB,IT Systems & Solutions,54.6
+2020-09-18,GB,IT Systems & Solutions,53.2
+2020-10-02,GB,IT Systems & Solutions,55.2
+2020-10-16,GB,IT Systems & Solutions,58.5
+2020-10-30,GB,IT Systems & Solutions,58.5
+2020-11-13,GB,IT Systems & Solutions,61.1
+2020-11-27,GB,IT Systems & Solutions,66.9
+2020-12-11,GB,IT Systems & Solutions,70.3
+2020-12-25,GB,IT Systems & Solutions,71.2
+2021-01-08,GB,IT Systems & Solutions,72.5
+2021-01-22,GB,IT Systems & Solutions,71.5
+2021-02-05,GB,IT Systems & Solutions,75.0
+2021-02-19,GB,IT Systems & Solutions,80.0
+2021-03-05,GB,IT Systems & Solutions,84.7
+2021-03-19,GB,IT Systems & Solutions,90.7
+2021-04-02,GB,IT Systems & Solutions,99.4
+2021-04-16,GB,IT Systems & Solutions,102.7
+2021-04-30,GB,IT Systems & Solutions,109.8
+2021-05-14,GB,IT Systems & Solutions,112.4
+2021-05-28,GB,IT Systems & Solutions,117.1
+2021-06-11,GB,IT Systems & Solutions,120.8
+2021-06-25,GB,IT Systems & Solutions,127.3
+2021-07-09,GB,IT Systems & Solutions,134.1
+2021-07-23,GB,IT Systems & Solutions,135.9
+2021-08-06,GB,IT Systems & Solutions,136.0
+2021-08-20,GB,IT Systems & Solutions,141.6
+2021-09-03,GB,IT Systems & Solutions,146.8
+2021-09-17,GB,IT Systems & Solutions,147.6
+2021-10-01,GB,IT Systems & Solutions,149.7
+2021-10-15,GB,IT Systems & Solutions,155.2
+2021-10-29,GB,IT Systems & Solutions,157.4
+2021-11-12,GB,IT Systems & Solutions,157.6
+2021-11-26,GB,IT Systems & Solutions,159.0
+2021-12-10,GB,IT Systems & Solutions,162.0
+2021-12-24,GB,IT Systems & Solutions,164.7
+2022-01-07,GB,IT Systems & Solutions,162.0
+2022-01-21,GB,IT Systems & Solutions,164.8
+2022-02-04,GB,IT Systems & Solutions,170.7
+2022-02-18,GB,IT Systems & Solutions,177.1
+2022-03-04,GB,IT Systems & Solutions,178.6
+2022-03-18,GB,IT Systems & Solutions,180.2
+2022-04-01,GB,IT Systems & Solutions,183.1
+2022-04-15,GB,IT Systems & Solutions,181.7
+2022-04-29,GB,IT Systems & Solutions,182.0
+2022-05-13,GB,IT Systems & Solutions,185.1
+2022-05-27,GB,IT Systems & Solutions,179.5
+2022-06-10,GB,IT Systems & Solutions,175.2
+2022-06-24,GB,IT Systems & Solutions,174.6
+2022-07-08,GB,IT Systems & Solutions,172.6
+2022-07-22,GB,IT Systems & Solutions,174.8
+2022-08-05,GB,IT Systems & Solutions,170.0
+2022-08-19,GB,IT Systems & Solutions,167.2
+2022-09-02,GB,IT Systems & Solutions,164.2
+2022-09-16,GB,IT Systems & Solutions,159.2
+2022-09-30,GB,IT Systems & Solutions,155.0
+2022-10-14,GB,IT Systems & Solutions,150.1
+2022-10-28,GB,IT Systems & Solutions,145.3
+2022-11-11,GB,IT Systems & Solutions,144.9
+2022-11-25,GB,IT Systems & Solutions,141.1
+2022-12-09,GB,IT Systems & Solutions,135.8
+2022-12-23,GB,IT Systems & Solutions,129.1
+2023-01-06,GB,IT Systems & Solutions,128.4
+2023-01-20,GB,IT Systems & Solutions,128.4
+2023-02-03,GB,IT Systems & Solutions,123.3
+2023-02-17,GB,IT Systems & Solutions,121.0
+2023-03-03,GB,IT Systems & Solutions,116.6
+2023-03-17,GB,IT Systems & Solutions,116.4
+2023-03-31,GB,IT Systems & Solutions,112.9
+2023-04-14,GB,IT Systems & Solutions,111.0
+2023-04-28,GB,IT Systems & Solutions,110.2
+2023-05-12,GB,IT Systems & Solutions,109.0
+2023-05-26,GB,IT Systems & Solutions,105.7
+2023-06-09,GB,IT Systems & Solutions,102.0
+2023-06-23,GB,IT Systems & Solutions,100.6
+2023-07-07,GB,IT Systems & Solutions,96.9
+2023-07-21,GB,IT Systems & Solutions,96.8
+2023-08-04,GB,IT Systems & Solutions,95.1
+2023-08-18,GB,IT Systems & Solutions,94.5
+2023-09-01,GB,IT Systems & Solutions,93.5
+2023-09-15,GB,IT Systems & Solutions,90.8
+2023-09-29,GB,IT Systems & Solutions,89.0
+2023-10-13,GB,IT Systems & Solutions,87.0
+2023-10-27,GB,IT Systems & Solutions,85.9
+2023-11-10,GB,IT Systems & Solutions,86.4
+2023-11-24,GB,IT Systems & Solutions,84.4
+2023-12-08,GB,IT Systems & Solutions,84.2
+2023-12-22,GB,IT Systems & Solutions,83.8
+2024-01-05,GB,IT Systems & Solutions,83.5
+2024-01-19,GB,IT Systems & Solutions,81.1
+2024-02-02,GB,IT Systems & Solutions,78.0
+2024-02-16,GB,IT Systems & Solutions,77.6
+2024-03-01,GB,IT Systems & Solutions,77.5
+2024-03-15,GB,IT Systems & Solutions,75.6
+2024-03-29,GB,IT Systems & Solutions,75.0
+2024-04-12,GB,IT Systems & Solutions,73.8
+2024-04-26,GB,IT Systems & Solutions,72.6
+2024-05-10,GB,IT Systems & Solutions,72.0
+2024-05-24,GB,IT Systems & Solutions,68.1
+2024-06-07,GB,IT Systems & Solutions,70.8
+2024-06-21,GB,IT Systems & Solutions,70.0
+2024-07-05,GB,IT Systems & Solutions,69.7
+2024-07-19,GB,IT Systems & Solutions,70.0
+2024-08-02,GB,IT Systems & Solutions,68.3
+2024-08-16,GB,IT Systems & Solutions,65.9
+2024-08-30,GB,IT Systems & Solutions,65.0
+2024-09-13,GB,IT Systems & Solutions,65.5
+2024-09-27,GB,IT Systems & Solutions,65.2
+2024-10-11,GB,IT Systems & Solutions,63.1
+2024-10-25,GB,IT Systems & Solutions,60.9
+2024-11-08,GB,IT Systems & Solutions,62.6
+2024-11-22,GB,IT Systems & Solutions,62.0
+2024-12-06,GB,IT Systems & Solutions,61.7
+2024-12-20,GB,IT Systems & Solutions,61.6
+2025-01-03,GB,IT Systems & Solutions,63.0
+2025-01-17,GB,IT Systems & Solutions,61.3
+2025-01-31,GB,IT Systems & Solutions,59.0
+2025-02-14,GB,IT Systems & Solutions,58.6
+2025-02-28,GB,IT Systems & Solutions,58.3
+2025-03-14,GB,IT Systems & Solutions,58.0
+2025-03-28,GB,IT Systems & Solutions,60.1
+2025-04-11,GB,IT Systems & Solutions,61.2
+2025-04-25,GB,IT Systems & Solutions,59.4
+2025-05-09,GB,IT Systems & Solutions,58.7
+2025-05-23,GB,IT Systems & Solutions,61.8
+2025-06-06,GB,IT Systems & Solutions,60.9
+2025-06-20,GB,IT Systems & Solutions,60.5
+2025-07-04,GB,IT Systems & Solutions,61.4
+2025-07-18,GB,IT Systems & Solutions,60.4
+2025-08-01,GB,IT Systems & Solutions,62.4
+2025-08-15,GB,IT Systems & Solutions,62.3
+2025-08-29,GB,IT Systems & Solutions,62.8
+2025-09-12,GB,IT Systems & Solutions,62.6
+2025-09-26,GB,IT Systems & Solutions,60.5
+2025-10-10,GB,IT Systems & Solutions,63.4
+2025-10-24,GB,IT Systems & Solutions,63.7
+2025-11-07,GB,IT Systems & Solutions,64.1
+2025-11-21,GB,IT Systems & Solutions,66.2
+2025-12-05,GB,IT Systems & Solutions,66.6
+2025-12-19,GB,IT Systems & Solutions,65.8
+2026-01-02,GB,IT Systems & Solutions,64.5
+2026-01-16,GB,IT Systems & Solutions,63.4
+2026-01-30,GB,IT Systems & Solutions,62.6
+2026-02-13,GB,IT Systems & Solutions,64.8
+2026-02-27,GB,IT Systems & Solutions,65.3
+2026-03-13,GB,IT Systems & Solutions,65.8
+2026-03-27,GB,IT Systems & Solutions,66.1
+2026-04-10,GB,IT Systems & Solutions,66.8
+2026-04-24,GB,IT Systems & Solutions,65.7
+2026-05-08,GB,IT Systems & Solutions,67.6
+2026-05-22,GB,IT Systems & Solutions,65.8
+2026-06-05,GB,IT Systems & Solutions,63.4
+2026-06-19,GB,IT Systems & Solutions,62.3
+2026-07-03,GB,IT Systems & Solutions,63.4
+2026-07-17,GB,IT Systems & Solutions,64.4
+2026-07-31,GB,IT Systems & Solutions,62.2
+2026-08-14,GB,IT Systems & Solutions,63.1
+2026-08-28,GB,IT Systems & Solutions,61.2
+2026-09-11,GB,IT Systems & Solutions,62.1
+2026-09-25,GB,IT Systems & Solutions,62.5
+2026-10-09,GB,IT Systems & Solutions,62.0
+2026-10-23,GB,IT Systems & Solutions,63.8
+2026-11-06,GB,IT Systems & Solutions,61.4
+2026-11-20,GB,IT Systems & Solutions,62.1
+2026-12-04,GB,IT Systems & Solutions,60.6
+2020-02-07,GB,Software Development,99.9
+2020-02-21,GB,Software Development,101.7
+2020-03-06,GB,Software Development,100.8
+2020-03-20,GB,Software Development,96.6
+2020-04-03,GB,Software Development,72.8
+2020-04-17,GB,Software Development,61.7
+2020-05-01,GB,Software Development,56.4
+2020-05-15,GB,Software Development,51.6
+2020-05-29,GB,Software Development,48.1
+2020-06-12,GB,Software Development,49.5
+2020-06-26,GB,Software Development,50.1
+2020-07-10,GB,Software Development,50.3
+2020-07-24,GB,Software Development,52.3
+2020-08-07,GB,Software Development,54.4
+2020-08-21,GB,Software Development,54.8
+2020-09-04,GB,Software Development,56.5
+2020-09-18,GB,Software Development,57.4
+2020-10-02,GB,Software Development,61.1
+2020-10-16,GB,Software Development,61.8
+2020-10-30,GB,Software Development,65.8
+2020-11-13,GB,Software Development,68.0
+2020-11-27,GB,Software Development,72.8
+2020-12-11,GB,Software Development,77.2
+2020-12-25,GB,Software Development,79.4
+2021-01-08,GB,Software Development,80.6
+2021-01-22,GB,Software Development,82.4
+2021-02-05,GB,Software Development,86.1
+2021-02-19,GB,Software Development,90.7
+2021-03-05,GB,Software Development,93.6
+2021-03-19,GB,Software Development,98.1
+2021-04-02,GB,Software Development,104.4
+2021-04-16,GB,Software Development,106.5
+2021-04-30,GB,Software Development,111.7
+2021-05-14,GB,Software Development,116.0
+2021-05-28,GB,Software Development,117.1
+2021-06-11,GB,Software Development,119.6
+2021-06-25,GB,Software Development,124.1
+2021-07-09,GB,Software Development,128.4
+2021-07-23,GB,Software Development,130.8
+2021-08-06,GB,Software Development,132.8
+2021-08-20,GB,Software Development,136.2
+2021-09-03,GB,Software Development,140.3
+2021-09-17,GB,Software Development,142.7
+2021-10-01,GB,Software Development,145.1
+2021-10-15,GB,Software Development,149.7
+2021-10-29,GB,Software Development,151.8
+2021-11-12,GB,Software Development,155.2
+2021-11-26,GB,Software Development,157.0
+2021-12-10,GB,Software Development,159.5
+2021-12-24,GB,Software Development,162.6
+2022-01-07,GB,Software Development,162.3
+2022-01-21,GB,Software Development,165.1
+2022-02-04,GB,Software Development,168.5
+2022-02-18,GB,Software Development,174.4
+2022-03-04,GB,Software Development,174.7
+2022-03-18,GB,Software Development,175.3
+2022-04-01,GB,Software Development,180.5
+2022-04-15,GB,Software Development,176.3
+2022-04-29,GB,Software Development,175.2
+2022-05-13,GB,Software Development,177.6
+2022-05-27,GB,Software Development,175.8
+2022-06-10,GB,Software Development,171.7
+2022-06-24,GB,Software Development,168.2
+2022-07-08,GB,Software Development,167.1
+2022-07-22,GB,Software Development,166.6
+2022-08-05,GB,Software Development,164.0
+2022-08-19,GB,Software Development,160.4
+2022-09-02,GB,Software Development,158.4
+2022-09-16,GB,Software Development,154.5
+2022-09-30,GB,Software Development,152.6
+2022-10-14,GB,Software Development,145.4
+2022-10-28,GB,Software Development,142.0
+2022-11-11,GB,Software Development,138.9
+2022-11-25,GB,Software Development,135.0
+2022-12-09,GB,Software Development,129.2
+2022-12-23,GB,Software Development,124.8
+2023-01-06,GB,Software Development,123.3
+2023-01-20,GB,Software Development,122.1
+2023-02-03,GB,Software Development,118.0
+2023-02-17,GB,Software Development,114.3
+2023-03-03,GB,Software Development,109.0
+2023-03-17,GB,Software Development,107.5
+2023-03-31,GB,Software Development,104.3
+2023-04-14,GB,Software Development,104.6
+2023-04-28,GB,Software Development,102.0
+2023-05-12,GB,Software Development,97.9
+2023-05-26,GB,Software Development,92.5
+2023-06-09,GB,Software Development,87.9
+2023-06-23,GB,Software Development,85.5
+2023-07-07,GB,Software Development,82.2
+2023-07-21,GB,Software Development,82.5
+2023-08-04,GB,Software Development,80.3
+2023-08-18,GB,Software Development,78.4
+2023-09-01,GB,Software Development,80.4
+2023-09-15,GB,Software Development,79.0
+2023-09-29,GB,Software Development,79.8
+2023-10-13,GB,Software Development,77.3
+2023-10-27,GB,Software Development,76.2
+2023-11-10,GB,Software Development,75.6
+2023-11-24,GB,Software Development,72.4
+2023-12-08,GB,Software Development,72.9
+2023-12-22,GB,Software Development,72.5
+2024-01-05,GB,Software Development,72.7
+2024-01-19,GB,Software Development,70.3
+2024-02-02,GB,Software Development,68.3
+2024-02-16,GB,Software Development,67.5
+2024-03-01,GB,Software Development,67.9
+2024-03-15,GB,Software Development,69.0
+2024-03-29,GB,Software Development,69.3
+2024-04-12,GB,Software Development,67.3
+2024-04-26,GB,Software Development,65.3
+2024-05-10,GB,Software Development,65.8
+2024-05-24,GB,Software Development,64.2
+2024-06-07,GB,Software Development,62.0
+2024-06-21,GB,Software Development,59.4
+2024-07-05,GB,Software Development,60.7
+2024-07-19,GB,Software Development,60.3
+2024-08-02,GB,Software Development,57.7
+2024-08-16,GB,Software Development,55.7
+2024-08-30,GB,Software Development,57.1
+2024-09-13,GB,Software Development,58.5
+2024-09-27,GB,Software Development,59.0
+2024-10-11,GB,Software Development,57.1
+2024-10-25,GB,Software Development,56.2
+2024-11-08,GB,Software Development,57.2
+2024-11-22,GB,Software Development,57.7
+2024-12-06,GB,Software Development,58.2
+2024-12-20,GB,Software Development,57.6
+2025-01-03,GB,Software Development,58.0
+2025-01-17,GB,Software Development,57.8
+2025-01-31,GB,Software Development,56.3
+2025-02-14,GB,Software Development,55.6
+2025-02-28,GB,Software Development,55.6
+2025-03-14,GB,Software Development,53.7
+2025-03-28,GB,Software Development,53.8
+2025-04-11,GB,Software Development,55.0
+2025-04-25,GB,Software Development,54.5
+2025-05-09,GB,Software Development,54.1
+2025-05-23,GB,Software Development,55.2
+2025-06-06,GB,Software Development,58.5
+2025-06-20,GB,Software Development,59.6
+2025-07-04,GB,Software Development,59.4
+2025-07-18,GB,Software Development,59.4
+2025-08-01,GB,Software Development,61.4
+2025-08-15,GB,Software Development,60.5
+2025-08-29,GB,Software Development,59.5
+2025-09-12,GB,Software Development,59.4
+2025-09-26,GB,Software Development,59.1
+2025-10-10,GB,Software Development,60.3
+2025-10-24,GB,Software Development,58.8
+2025-11-07,GB,Software Development,59.2
+2025-11-21,GB,Software Development,61.3
+2025-12-05,GB,Software Development,63.5
+2025-12-19,GB,Software Development,63.5
+2026-01-02,GB,Software Development,63.4
+2026-01-16,GB,Software Development,64.0
+2026-01-30,GB,Software Development,64.4
+2026-02-13,GB,Software Development,64.6
+2026-02-27,GB,Software Development,65.5
+2026-03-13,GB,Software Development,64.3
+2026-03-27,GB,Software Development,64.2
+2026-04-10,GB,Software Development,62.9
+2026-04-24,GB,Software Development,64.7
+2026-05-08,GB,Software Development,64.5
+2026-05-22,GB,Software Development,63.4
+2026-06-05,GB,Software Development,61.1
+2026-06-19,GB,Software Development,60.3
+2026-07-03,GB,Software Development,60.8
+2026-07-17,GB,Software Development,61.3
+2026-07-31,GB,Software Development,60.5
+2026-08-14,GB,Software Development,60.0
+2026-08-28,GB,Software Development,61.5
+2026-09-11,GB,Software Development,62.9
+2026-09-25,GB,Software Development,63.3
+2026-10-09,GB,Software Development,60.5
+2026-10-23,GB,Software Development,62.4
+2026-11-06,GB,Software Development,61.4
+2026-11-20,GB,Software Development,60.9
+2026-12-04,GB,Software Development,61.4
+2020-02-07,US,Data & Analytics,99.6
+2020-02-21,US,Data & Analytics,99.7
+2020-03-06,US,Data & Analytics,100.7
+2020-03-20,US,Data & Analytics,97.6
+2020-04-03,US,Data & Analytics,79.0
+2020-04-17,US,Data & Analytics,68.1
+2020-05-01,US,Data & Analytics,61.5
+2020-05-15,US,Data & Analytics,57.3
+2020-05-29,US,Data & Analytics,55.1
+2020-06-12,US,Data & Analytics,57.0
+2020-06-26,US,Data & Analytics,57.5
+2020-07-10,US,Data & Analytics,59.5
+2020-07-24,US,Data & Analytics,61.5
+2020-08-07,US,Data & Analytics,61.7
+2020-08-21,US,Data & Analytics,61.6
+2020-09-04,US,Data & Analytics,63.1
+2020-09-18,US,Data & Analytics,65.9
+2020-10-02,US,Data & Analytics,67.7
+2020-10-16,US,Data & Analytics,70.2
+2020-10-30,US,Data & Analytics,71.8
+2020-11-13,US,Data & Analytics,75.4
+2020-11-27,US,Data & Analytics,80.5
+2020-12-11,US,Data & Analytics,82.0
+2020-12-25,US,Data & Analytics,83.8
+2021-01-08,US,Data & Analytics,84.0
+2021-01-22,US,Data & Analytics,86.6
+2021-02-05,US,Data & Analytics,90.0
+2021-02-19,US,Data & Analytics,95.0
+2021-03-05,US,Data & Analytics,98.0
+2021-03-19,US,Data & Analytics,103.2
+2021-04-02,US,Data & Analytics,107.9
+2021-04-16,US,Data & Analytics,109.5
+2021-04-30,US,Data & Analytics,113.5
+2021-05-14,US,Data & Analytics,117.9
+2021-05-28,US,Data & Analytics,120.6
+2021-06-11,US,Data & Analytics,123.5
+2021-06-25,US,Data & Analytics,125.0
+2021-07-09,US,Data & Analytics,130.4
+2021-07-23,US,Data & Analytics,134.5
+2021-08-06,US,Data & Analytics,137.0
+2021-08-20,US,Data & Analytics,140.4
+2021-09-03,US,Data & Analytics,149.4
+2021-09-17,US,Data & Analytics,152.6
+2021-10-01,US,Data & Analytics,157.5
+2021-10-15,US,Data & Analytics,160.3
+2021-10-29,US,Data & Analytics,164.1
+2021-11-12,US,Data & Analytics,172.6
+2021-11-26,US,Data & Analytics,180.2
+2021-12-10,US,Data & Analytics,187.5
+2021-12-24,US,Data & Analytics,191.4
+2022-01-07,US,Data & Analytics,185.3
+2022-01-21,US,Data & Analytics,189.6
+2022-02-04,US,Data & Analytics,194.3
+2022-02-18,US,Data & Analytics,195.2
+2022-03-04,US,Data & Analytics,199.0
+2022-03-18,US,Data & Analytics,199.8
+2022-04-01,US,Data & Analytics,202.3
+2022-04-15,US,Data & Analytics,196.7
+2022-04-29,US,Data & Analytics,198.8
+2022-05-13,US,Data & Analytics,198.6
+2022-05-27,US,Data & Analytics,196.7
+2022-06-10,US,Data & Analytics,191.6
+2022-06-24,US,Data & Analytics,187.2
+2022-07-08,US,Data & Analytics,184.9
+2022-07-22,US,Data & Analytics,178.6
+2022-08-05,US,Data & Analytics,173.1
+2022-08-19,US,Data & Analytics,169.6
+2022-09-02,US,Data & Analytics,164.1
+2022-09-16,US,Data & Analytics,160.4
+2022-09-30,US,Data & Analytics,155.8
+2022-10-14,US,Data & Analytics,150.7
+2022-10-28,US,Data & Analytics,146.5
+2022-11-11,US,Data & Analytics,143.7
+2022-11-25,US,Data & Analytics,138.4
+2022-12-09,US,Data & Analytics,134.4
+2022-12-23,US,Data & Analytics,129.8
+2023-01-06,US,Data & Analytics,126.0
+2023-01-20,US,Data & Analytics,124.9
+2023-02-03,US,Data & Analytics,121.3
+2023-02-17,US,Data & Analytics,115.9
+2023-03-03,US,Data & Analytics,111.1
+2023-03-17,US,Data & Analytics,105.8
+2023-03-31,US,Data & Analytics,102.6
+2023-04-14,US,Data & Analytics,100.7
+2023-04-28,US,Data & Analytics,98.0
+2023-05-12,US,Data & Analytics,94.6
+2023-05-26,US,Data & Analytics,92.4
+2023-06-09,US,Data & Analytics,89.0
+2023-06-23,US,Data & Analytics,85.9
+2023-07-07,US,Data & Analytics,83.5
+2023-07-21,US,Data & Analytics,84.8
+2023-08-04,US,Data & Analytics,82.2
+2023-08-18,US,Data & Analytics,80.8
+2023-09-01,US,Data & Analytics,78.4
+2023-09-15,US,Data & Analytics,80.7
+2023-09-29,US,Data & Analytics,77.1
+2023-10-13,US,Data & Analytics,76.9
+2023-10-27,US,Data & Analytics,74.9
+2023-11-10,US,Data & Analytics,73.4
+2023-11-24,US,Data & Analytics,74.6
+2023-12-08,US,Data & Analytics,73.4
+2023-12-22,US,Data & Analytics,74.1
+2024-01-05,US,Data & Analytics,74.7
+2024-01-19,US,Data & Analytics,73.6
+2024-02-02,US,Data & Analytics,72.8
+2024-02-16,US,Data & Analytics,71.6
+2024-03-01,US,Data & Analytics,71.4
+2024-03-15,US,Data & Analytics,70.7
+2024-03-29,US,Data & Analytics,69.5
+2024-04-12,US,Data & Analytics,70.5
+2024-04-26,US,Data & Analytics,70.3
+2024-05-10,US,Data & Analytics,70.3
+2024-05-24,US,Data & Analytics,69.8
+2024-06-07,US,Data & Analytics,71.0
+2024-06-21,US,Data & Analytics,69.9
+2024-07-05,US,Data & Analytics,70.2
+2024-07-19,US,Data & Analytics,69.7
+2024-08-02,US,Data & Analytics,68.5
+2024-08-16,US,Data & Analytics,68.1
+2024-08-30,US,Data & Analytics,68.3
+2024-09-13,US,Data & Analytics,70.2
+2024-09-27,US,Data & Analytics,68.8
+2024-10-11,US,Data & Analytics,70.1
+2024-10-25,US,Data & Analytics,68.8
+2024-11-08,US,Data & Analytics,68.4
+2024-11-22,US,Data & Analytics,68.5
+2024-12-06,US,Data & Analytics,67.5
+2024-12-20,US,Data & Analytics,67.6
+2025-01-03,US,Data & Analytics,68.1
+2025-01-17,US,Data & Analytics,66.8
+2025-01-31,US,Data & Analytics,66.3
+2025-02-14,US,Data & Analytics,66.0
+2025-02-28,US,Data & Analytics,64.7
+2025-03-14,US,Data & Analytics,63.7
+2025-03-28,US,Data & Analytics,63.1
+2025-04-11,US,Data & Analytics,64.0
+2025-04-25,US,Data & Analytics,63.1
+2025-05-09,US,Data & Analytics,61.1
+2025-05-23,US,Data & Analytics,61.3
+2025-06-06,US,Data & Analytics,62.0
+2025-06-20,US,Data & Analytics,63.3
+2025-07-04,US,Data & Analytics,61.1
+2025-07-18,US,Data & Analytics,61.7
+2025-08-01,US,Data & Analytics,62.4
+2025-08-15,US,Data & Analytics,61.4
+2025-08-29,US,Data & Analytics,60.2
+2025-09-12,US,Data & Analytics,60.2
+2025-09-26,US,Data & Analytics,58.3
+2025-10-10,US,Data & Analytics,59.1
+2025-10-24,US,Data & Analytics,59.3
+2025-11-07,US,Data & Analytics,59.8
+2025-11-21,US,Data & Analytics,60.1
+2025-12-05,US,Data & Analytics,60.4
+2025-12-19,US,Data & Analytics,58.4
+2026-01-02,US,Data & Analytics,58.2
+2026-01-16,US,Data & Analytics,59.2
+2026-01-30,US,Data & Analytics,60.3
+2026-02-13,US,Data & Analytics,61.2
+2026-02-27,US,Data & Analytics,62.5
+2026-03-13,US,Data & Analytics,62.0
+2026-03-27,US,Data & Analytics,62.7
+2026-04-10,US,Data & Analytics,63.0
+2026-04-24,US,Data & Analytics,63.1
+2026-05-08,US,Data & Analytics,63.2
+2026-05-22,US,Data & Analytics,62.6
+2026-06-05,US,Data & Analytics,61.8
+2026-06-19,US,Data & Analytics,61.7
+2026-07-03,US,Data & Analytics,61.7
+2026-07-17,US,Data & Analytics,63.3
+2026-07-31,US,Data & Analytics,61.2
+2026-08-14,US,Data & Analytics,60.9
+2026-08-28,US,Data & Analytics,60.1
+2026-09-11,US,Data & Analytics,62.1
+2026-09-25,US,Data & Analytics,62.3
+2026-10-09,US,Data & Analytics,64.5
+2026-10-23,US,Data & Analytics,62.7
+2026-11-06,US,Data & Analytics,62.3
+2026-11-20,US,Data & Analytics,62.2
+2026-12-04,US,Data & Analytics,62.3
+2020-02-07,US,"IT Infrastructure, Operations & Support",99.5
+2020-02-21,US,"IT Infrastructure, Operations & Support",99.2
+2020-03-06,US,"IT Infrastructure, Operations & Support",98.2
+2020-03-20,US,"IT Infrastructure, Operations & Support",95.8
+2020-04-03,US,"IT Infrastructure, Operations & Support",80.6
+2020-04-17,US,"IT Infrastructure, Operations & Support",71.7
+2020-05-01,US,"IT Infrastructure, Operations & Support",67.6
+2020-05-15,US,"IT Infrastructure, Operations & Support",65.8
+2020-05-29,US,"IT Infrastructure, Operations & Support",65.9
+2020-06-12,US,"IT Infrastructure, Operations & Support",67.7
+2020-06-26,US,"IT Infrastructure, Operations & Support",68.2
+2020-07-10,US,"IT Infrastructure, Operations & Support",70.3
+2020-07-24,US,"IT Infrastructure, Operations & Support",71.6
+2020-08-07,US,"IT Infrastructure, Operations & Support",73.6
+2020-08-21,US,"IT Infrastructure, Operations & Support",72.8
+2020-09-04,US,"IT Infrastructure, Operations & Support",74.2
+2020-09-18,US,"IT Infrastructure, Operations & Support",75.4
+2020-10-02,US,"IT Infrastructure, Operations & Support",77.5
+2020-10-16,US,"IT Infrastructure, Operations & Support",78.2
+2020-10-30,US,"IT Infrastructure, Operations & Support",78.3
+2020-11-13,US,"IT Infrastructure, Operations & Support",80.6
+2020-11-27,US,"IT Infrastructure, Operations & Support",82.7
+2020-12-11,US,"IT Infrastructure, Operations & Support",82.2
+2020-12-25,US,"IT Infrastructure, Operations & Support",84.2
+2021-01-08,US,"IT Infrastructure, Operations & Support",84.7
+2021-01-22,US,"IT Infrastructure, Operations & Support",85.8
+2021-02-05,US,"IT Infrastructure, Operations & Support",87.8
+2021-02-19,US,"IT Infrastructure, Operations & Support",91.3
+2021-03-05,US,"IT Infrastructure, Operations & Support",93.8
+2021-03-19,US,"IT Infrastructure, Operations & Support",97.8
+2021-04-02,US,"IT Infrastructure, Operations & Support",100.0
+2021-04-16,US,"IT Infrastructure, Operations & Support",102.2
+2021-04-30,US,"IT Infrastructure, Operations & Support",105.9
+2021-05-14,US,"IT Infrastructure, Operations & Support",110.3
+2021-05-28,US,"IT Infrastructure, Operations & Support",111.8
+2021-06-11,US,"IT Infrastructure, Operations & Support",114.3
+2021-06-25,US,"IT Infrastructure, Operations & Support",117.3
+2021-07-09,US,"IT Infrastructure, Operations & Support",120.4
+2021-07-23,US,"IT Infrastructure, Operations & Support",123.3
+2021-08-06,US,"IT Infrastructure, Operations & Support",125.1
+2021-08-20,US,"IT Infrastructure, Operations & Support",127.8
+2021-09-03,US,"IT Infrastructure, Operations & Support",132.0
+2021-09-17,US,"IT Infrastructure, Operations & Support",134.8
+2021-10-01,US,"IT Infrastructure, Operations & Support",137.7
+2021-10-15,US,"IT Infrastructure, Operations & Support",140.6
+2021-10-29,US,"IT Infrastructure, Operations & Support",142.1
+2021-11-12,US,"IT Infrastructure, Operations & Support",145.2
+2021-11-26,US,"IT Infrastructure, Operations & Support",148.2
+2021-12-10,US,"IT Infrastructure, Operations & Support",151.9
+2021-12-24,US,"IT Infrastructure, Operations & Support",154.0
+2022-01-07,US,"IT Infrastructure, Operations & Support",149.8
+2022-01-21,US,"IT Infrastructure, Operations & Support",151.1
+2022-02-04,US,"IT Infrastructure, Operations & Support",154.9
+2022-02-18,US,"IT Infrastructure, Operations & Support",154.7
+2022-03-04,US,"IT Infrastructure, Operations & Support",156.2
+2022-03-18,US,"IT Infrastructure, Operations & Support",156.4
+2022-04-01,US,"IT Infrastructure, Operations & Support",157.9
+2022-04-15,US,"IT Infrastructure, Operations & Support",156.1
+2022-04-29,US,"IT Infrastructure, Operations & Support",156.7
+2022-05-13,US,"IT Infrastructure, Operations & Support",158.0
+2022-05-27,US,"IT Infrastructure, Operations & Support",158.2
+2022-06-10,US,"IT Infrastructure, Operations & Support",159.2
+2022-06-24,US,"IT Infrastructure, Operations & Support",157.4
+2022-07-08,US,"IT Infrastructure, Operations & Support",155.4
+2022-07-22,US,"IT Infrastructure, Operations & Support",152.8
+2022-08-05,US,"IT Infrastructure, Operations & Support",148.8
+2022-08-19,US,"IT Infrastructure, Operations & Support",148.1
+2022-09-02,US,"IT Infrastructure, Operations & Support",146.2
+2022-09-16,US,"IT Infrastructure, Operations & Support",143.0
+2022-09-30,US,"IT Infrastructure, Operations & Support",140.2
+2022-10-14,US,"IT Infrastructure, Operations & Support",137.3
+2022-10-28,US,"IT Infrastructure, Operations & Support",135.3
+2022-11-11,US,"IT Infrastructure, Operations & Support",133.7
+2022-11-25,US,"IT Infrastructure, Operations & Support",132.1
+2022-12-09,US,"IT Infrastructure, Operations & Support",128.4
+2022-12-23,US,"IT Infrastructure, Operations & Support",127.0
+2023-01-06,US,"IT Infrastructure, Operations & Support",123.8
+2023-01-20,US,"IT Infrastructure, Operations & Support",121.8
+2023-02-03,US,"IT Infrastructure, Operations & Support",118.2
+2023-02-17,US,"IT Infrastructure, Operations & Support",114.5
+2023-03-03,US,"IT Infrastructure, Operations & Support",110.8
+2023-03-17,US,"IT Infrastructure, Operations & Support",112.5
+2023-03-31,US,"IT Infrastructure, Operations & Support",111.1
+2023-04-14,US,"IT Infrastructure, Operations & Support",111.2
+2023-04-28,US,"IT Infrastructure, Operations & Support",110.6
+2023-05-12,US,"IT Infrastructure, Operations & Support",107.4
+2023-05-26,US,"IT Infrastructure, Operations & Support",104.6
+2023-06-09,US,"IT Infrastructure, Operations & Support",101.1
+2023-06-23,US,"IT Infrastructure, Operations & Support",99.0
+2023-07-07,US,"IT Infrastructure, Operations & Support",96.6
+2023-07-21,US,"IT Infrastructure, Operations & Support",96.4
+2023-08-04,US,"IT Infrastructure, Operations & Support",94.9
+2023-08-18,US,"IT Infrastructure, Operations & Support",93.8
+2023-09-01,US,"IT Infrastructure, Operations & Support",93.2
+2023-09-15,US,"IT Infrastructure, Operations & Support",91.8
+2023-09-29,US,"IT Infrastructure, Operations & Support",88.7
+2023-10-13,US,"IT Infrastructure, Operations & Support",88.7
+2023-10-27,US,"IT Infrastructure, Operations & Support",87.3
+2023-11-10,US,"IT Infrastructure, Operations & Support",86.7
+2023-11-24,US,"IT Infrastructure, Operations & Support",87.1
+2023-12-08,US,"IT Infrastructure, Operations & Support",85.6
+2023-12-22,US,"IT Infrastructure, Operations & Support",85.7
+2024-01-05,US,"IT Infrastructure, Operations & Support",85.2
+2024-01-19,US,"IT Infrastructure, Operations & Support",85.1
+2024-02-02,US,"IT Infrastructure, Operations & Support",84.9
+2024-02-16,US,"IT Infrastructure, Operations & Support",84.1
+2024-03-01,US,"IT Infrastructure, Operations & Support",84.3
+2024-03-15,US,"IT Infrastructure, Operations & Support",84.1
+2024-03-29,US,"IT Infrastructure, Operations & Support",83.1
+2024-04-12,US,"IT Infrastructure, Operations & Support",82.3
+2024-04-26,US,"IT Infrastructure, Operations & Support",81.7
+2024-05-10,US,"IT Infrastructure, Operations & Support",80.7
+2024-05-24,US,"IT Infrastructure, Operations & Support",78.5
+2024-06-07,US,"IT Infrastructure, Operations & Support",79.2
+2024-06-21,US,"IT Infrastructure, Operations & Support",78.7
+2024-07-05,US,"IT Infrastructure, Operations & Support",79.1
+2024-07-19,US,"IT Infrastructure, Operations & Support",78.4
+2024-08-02,US,"IT Infrastructure, Operations & Support",77.2
+2024-08-16,US,"IT Infrastructure, Operations & Support",76.8
+2024-08-30,US,"IT Infrastructure, Operations & Support",76.9
+2024-09-13,US,"IT Infrastructure, Operations & Support",76.1
+2024-09-27,US,"IT Infrastructure, Operations & Support",75.0
+2024-10-11,US,"IT Infrastructure, Operations & Support",74.6
+2024-10-25,US,"IT Infrastructure, Operations & Support",74.1
+2024-11-08,US,"IT Infrastructure, Operations & Support",74.1
+2024-11-22,US,"IT Infrastructure, Operations & Support",73.8
+2024-12-06,US,"IT Infrastructure, Operations & Support",74.2
+2024-12-20,US,"IT Infrastructure, Operations & Support",74.0
+2025-01-03,US,"IT Infrastructure, Operations & Support",74.3
+2025-01-17,US,"IT Infrastructure, Operations & Support",75.8
+2025-01-31,US,"IT Infrastructure, Operations & Support",73.6
+2025-02-14,US,"IT Infrastructure, Operations & Support",73.2
+2025-02-28,US,"IT Infrastructure, Operations & Support",71.7
+2025-03-14,US,"IT Infrastructure, Operations & Support",71.0
+2025-03-28,US,"IT Infrastructure, Operations & Support",71.2
+2025-04-11,US,"IT Infrastructure, Operations & Support",71.0
+2025-04-25,US,"IT Infrastructure, Operations & Support",69.0
+2025-05-09,US,"IT Infrastructure, Operations & Support",68.3
+2025-05-23,US,"IT Infrastructure, Operations & Support",69.0
+2025-06-06,US,"IT Infrastructure, Operations & Support",69.4
+2025-06-20,US,"IT Infrastructure, Operations & Support",68.4
+2025-07-04,US,"IT Infrastructure, Operations & Support",67.0
+2025-07-18,US,"IT Infrastructure, Operations & Support",66.7
+2025-08-01,US,"IT Infrastructure, Operations & Support",67.7
+2025-08-15,US,"IT Infrastructure, Operations & Support",68.2
+2025-08-29,US,"IT Infrastructure, Operations & Support",67.0
+2025-09-12,US,"IT Infrastructure, Operations & Support",66.5
+2025-09-26,US,"IT Infrastructure, Operations & Support",64.1
+2025-10-10,US,"IT Infrastructure, Operations & Support",65.1
+2025-10-24,US,"IT Infrastructure, Operations & Support",64.9
+2025-11-07,US,"IT Infrastructure, Operations & Support",64.1
+2025-11-21,US,"IT Infrastructure, Operations & Support",64.5
+2025-12-05,US,"IT Infrastructure, Operations & Support",64.2
+2025-12-19,US,"IT Infrastructure, Operations & Support",64.6
+2026-01-02,US,"IT Infrastructure, Operations & Support",64.6
+2026-01-16,US,"IT Infrastructure, Operations & Support",65.2
+2026-01-30,US,"IT Infrastructure, Operations & Support",65.3
+2026-02-13,US,"IT Infrastructure, Operations & Support",67.1
+2026-02-27,US,"IT Infrastructure, Operations & Support",68.3
+2026-03-13,US,"IT Infrastructure, Operations & Support",70.7
+2026-03-27,US,"IT Infrastructure, Operations & Support",71.8
+2026-04-10,US,"IT Infrastructure, Operations & Support",70.3
+2026-04-24,US,"IT Infrastructure, Operations & Support",70.0
+2026-05-08,US,"IT Infrastructure, Operations & Support",71.4
+2026-05-22,US,"IT Infrastructure, Operations & Support",70.8
+2026-06-05,US,"IT Infrastructure, Operations & Support",68.9
+2026-06-19,US,"IT Infrastructure, Operations & Support",71.5
+2026-07-03,US,"IT Infrastructure, Operations & Support",70.8
+2026-07-17,US,"IT Infrastructure, Operations & Support",71.8
+2026-07-31,US,"IT Infrastructure, Operations & Support",72.2
+2026-08-14,US,"IT Infrastructure, Operations & Support",71.6
+2026-08-28,US,"IT Infrastructure, Operations & Support",71.1
+2026-09-11,US,"IT Infrastructure, Operations & Support",71.2
+2026-09-25,US,"IT Infrastructure, Operations & Support",69.3
+2026-10-09,US,"IT Infrastructure, Operations & Support",70.6
+2026-10-23,US,"IT Infrastructure, Operations & Support",70.6
+2026-11-06,US,"IT Infrastructure, Operations & Support",70.2
+2026-11-20,US,"IT Infrastructure, Operations & Support",72.1
+2026-12-04,US,"IT Infrastructure, Operations & Support",72.7
+2020-02-07,US,IT Systems & Solutions,98.9
+2020-02-21,US,IT Systems & Solutions,98.5
+2020-03-06,US,IT Systems & Solutions,99.2
+2020-03-20,US,IT Systems & Solutions,96.3
+2020-04-03,US,IT Systems & Solutions,78.4
+2020-04-17,US,IT Systems & Solutions,69.5
+2020-05-01,US,IT Systems & Solutions,61.8
+2020-05-15,US,IT Systems & Solutions,58.2
+2020-05-29,US,IT Systems & Solutions,56.7
+2020-06-12,US,IT Systems & Solutions,59.2
+2020-06-26,US,IT Systems & Solutions,59.7
+2020-07-10,US,IT Systems & Solutions,62.1
+2020-07-24,US,IT Systems & Solutions,63.7
+2020-08-07,US,IT Systems & Solutions,64.4
+2020-08-21,US,IT Systems & Solutions,65.1
+2020-09-04,US,IT Systems & Solutions,67.6
+2020-09-18,US,IT Systems & Solutions,68.0
+2020-10-02,US,IT Systems & Solutions,69.1
+2020-10-16,US,IT Systems & Solutions,71.1
+2020-10-30,US,IT Systems & Solutions,72.2
+2020-11-13,US,IT Systems & Solutions,75.4
+2020-11-27,US,IT Systems & Solutions,78.8
+2020-12-11,US,IT Systems & Solutions,79.2
+2020-12-25,US,IT Systems & Solutions,80.5
+2021-01-08,US,IT Systems & Solutions,81.1
+2021-01-22,US,IT Systems & Solutions,84.2
+2021-02-05,US,IT Systems & Solutions,89.0
+2021-02-19,US,IT Systems & Solutions,93.6
+2021-03-05,US,IT Systems & Solutions,95.9
+2021-03-19,US,IT Systems & Solutions,100.7
+2021-04-02,US,IT Systems & Solutions,104.7
+2021-04-16,US,IT Systems & Solutions,104.2
+2021-04-30,US,IT Systems & Solutions,108.4
+2021-05-14,US,IT Systems & Solutions,112.8
+2021-05-28,US,IT Systems & Solutions,115.3
+2021-06-11,US,IT Systems & Solutions,118.8
+2021-06-25,US,IT Systems & Solutions,120.9
+2021-07-09,US,IT Systems & Solutions,125.6
+2021-07-23,US,IT Systems & Solutions,129.0
+2021-08-06,US,IT Systems & Solutions,131.2
+2021-08-20,US,IT Systems & Solutions,135.8
+2021-09-03,US,IT Systems & Solutions,150.0
+2021-09-17,US,IT Systems & Solutions,151.4
+2021-10-01,US,IT Systems & Solutions,155.1
+2021-10-15,US,IT Systems & Solutions,157.6
+2021-10-29,US,IT Systems & Solutions,161.8
+2021-11-12,US,IT Systems & Solutions,168.9
+2021-11-26,US,IT Systems & Solutions,175.1
+2021-12-10,US,IT Systems & Solutions,181.3
+2021-12-24,US,IT Systems & Solutions,186.5
+2022-01-07,US,IT Systems & Solutions,176.2
+2022-01-21,US,IT Systems & Solutions,178.0
+2022-02-04,US,IT Systems & Solutions,185.7
+2022-02-18,US,IT Systems & Solutions,187.1
+2022-03-04,US,IT Systems & Solutions,191.1
+2022-03-18,US,IT Systems & Solutions,192.3
+2022-04-01,US,IT Systems & Solutions,194.9
+2022-04-15,US,IT Systems & Solutions,194.2
+2022-04-29,US,IT Systems & Solutions,195.8
+2022-05-13,US,IT Systems & Solutions,196.2
+2022-05-27,US,IT Systems & Solutions,193.1
+2022-06-10,US,IT Systems & Solutions,189.3
+2022-06-24,US,IT Systems & Solutions,184.5
+2022-07-08,US,IT Systems & Solutions,178.1
+2022-07-22,US,IT Systems & Solutions,171.9
+2022-08-05,US,IT Systems & Solutions,166.6
+2022-08-19,US,IT Systems & Solutions,160.6
+2022-09-02,US,IT Systems & Solutions,157.9
+2022-09-16,US,IT Systems & Solutions,154.6
+2022-09-30,US,IT Systems & Solutions,151.8
+2022-10-14,US,IT Systems & Solutions,146.7
+2022-10-28,US,IT Systems & Solutions,140.7
+2022-11-11,US,IT Systems & Solutions,138.9
+2022-11-25,US,IT Systems & Solutions,134.6
+2022-12-09,US,IT Systems & Solutions,129.9
+2022-12-23,US,IT Systems & Solutions,125.2
+2023-01-06,US,IT Systems & Solutions,122.0
+2023-01-20,US,IT Systems & Solutions,120.4
+2023-02-03,US,IT Systems & Solutions,117.7
+2023-02-17,US,IT Systems & Solutions,113.8
+2023-03-03,US,IT Systems & Solutions,109.3
+2023-03-17,US,IT Systems & Solutions,108.5
+2023-03-31,US,IT Systems & Solutions,106.1
+2023-04-14,US,IT Systems & Solutions,105.9
+2023-04-28,US,IT Systems & Solutions,103.5
+2023-05-12,US,IT Systems & Solutions,99.4
+2023-05-26,US,IT Systems & Solutions,96.1
+2023-06-09,US,IT Systems & Solutions,92.9
+2023-06-23,US,IT Systems & Solutions,89.0
+2023-07-07,US,IT Systems & Solutions,89.5
+2023-07-21,US,IT Systems & Solutions,88.3
+2023-08-04,US,IT Systems & Solutions,86.0
+2023-08-18,US,IT Systems & Solutions,87.0
+2023-09-01,US,IT Systems & Solutions,87.4
+2023-09-15,US,IT Systems & Solutions,89.3
+2023-09-29,US,IT Systems & Solutions,86.0
+2023-10-13,US,IT Systems & Solutions,86.6
+2023-10-27,US,IT Systems & Solutions,85.0
+2023-11-10,US,IT Systems & Solutions,82.7
+2023-11-24,US,IT Systems & Solutions,83.9
+2023-12-08,US,IT Systems & Solutions,81.9
+2023-12-22,US,IT Systems & Solutions,81.8
+2024-01-05,US,IT Systems & Solutions,82.0
+2024-01-19,US,IT Systems & Solutions,80.6
+2024-02-02,US,IT Systems & Solutions,80.1
+2024-02-16,US,IT Systems & Solutions,79.5
+2024-03-01,US,IT Systems & Solutions,78.6
+2024-03-15,US,IT Systems & Solutions,79.3
+2024-03-29,US,IT Systems & Solutions,79.1
+2024-04-12,US,IT Systems & Solutions,80.2
+2024-04-26,US,IT Systems & Solutions,79.7
+2024-05-10,US,IT Systems & Solutions,79.1
+2024-05-24,US,IT Systems & Solutions,78.5
+2024-06-07,US,IT Systems & Solutions,79.8
+2024-06-21,US,IT Systems & Solutions,80.0
+2024-07-05,US,IT Systems & Solutions,78.4
+2024-07-19,US,IT Systems & Solutions,79.2
+2024-08-02,US,IT Systems & Solutions,78.8
+2024-08-16,US,IT Systems & Solutions,78.3
+2024-08-30,US,IT Systems & Solutions,78.1
+2024-09-13,US,IT Systems & Solutions,78.6
+2024-09-27,US,IT Systems & Solutions,77.7
+2024-10-11,US,IT Systems & Solutions,77.4
+2024-10-25,US,IT Systems & Solutions,76.3
+2024-11-08,US,IT Systems & Solutions,78.6
+2024-11-22,US,IT Systems & Solutions,80.4
+2024-12-06,US,IT Systems & Solutions,80.9
+2024-12-20,US,IT Systems & Solutions,81.4
+2025-01-03,US,IT Systems & Solutions,82.5
+2025-01-17,US,IT Systems & Solutions,80.2
+2025-01-31,US,IT Systems & Solutions,78.2
+2025-02-14,US,IT Systems & Solutions,74.8
+2025-02-28,US,IT Systems & Solutions,71.7
+2025-03-14,US,IT Systems & Solutions,70.3
+2025-03-28,US,IT Systems & Solutions,70.7
+2025-04-11,US,IT Systems & Solutions,71.2
+2025-04-25,US,IT Systems & Solutions,70.8
+2025-05-09,US,IT Systems & Solutions,69.2
+2025-05-23,US,IT Systems & Solutions,67.1
+2025-06-06,US,IT Systems & Solutions,68.5
+2025-06-20,US,IT Systems & Solutions,69.7
+2025-07-04,US,IT Systems & Solutions,70.4
+2025-07-18,US,IT Systems & Solutions,70.4
+2025-08-01,US,IT Systems & Solutions,70.0
+2025-08-15,US,IT Systems & Solutions,70.2
+2025-08-29,US,IT Systems & Solutions,70.7
+2025-09-12,US,IT Systems & Solutions,69.9
+2025-09-26,US,IT Systems & Solutions,70.0
+2025-10-10,US,IT Systems & Solutions,69.4
+2025-10-24,US,IT Systems & Solutions,69.1
+2025-11-07,US,IT Systems & Solutions,68.5
+2025-11-21,US,IT Systems & Solutions,68.6
+2025-12-05,US,IT Systems & Solutions,68.7
+2025-12-19,US,IT Systems & Solutions,70.2
+2026-01-02,US,IT Systems & Solutions,69.3
+2026-01-16,US,IT Systems & Solutions,67.5
+2026-01-30,US,IT Systems & Solutions,69.7
+2026-02-13,US,IT Systems & Solutions,71.2
+2026-02-27,US,IT Systems & Solutions,71.9
+2026-03-13,US,IT Systems & Solutions,72.4
+2026-03-27,US,IT Systems & Solutions,72.3
+2026-04-10,US,IT Systems & Solutions,72.1
+2026-04-24,US,IT Systems & Solutions,73.8
+2026-05-08,US,IT Systems & Solutions,73.6
+2026-05-22,US,IT Systems & Solutions,72.8
+2026-06-05,US,IT Systems & Solutions,69.1
+2026-06-19,US,IT Systems & Solutions,70.2
+2026-07-03,US,IT Systems & Solutions,71.2
+2026-07-17,US,IT Systems & Solutions,72.3
+2026-07-31,US,IT Systems & Solutions,73.2
+2026-08-14,US,IT Systems & Solutions,73.0
+2026-08-28,US,IT Systems & Solutions,73.4
+2026-09-11,US,IT Systems & Solutions,75.8
+2026-09-25,US,IT Systems & Solutions,76.4
+2026-10-09,US,IT Systems & Solutions,77.4
+2026-10-23,US,IT Systems & Solutions,78.0
+2026-11-06,US,IT Systems & Solutions,77.7
+2026-11-20,US,IT Systems & Solutions,79.2
+2026-12-04,US,IT Systems & Solutions,79.0
+2020-02-07,US,Software Development,99.4
+2020-02-21,US,Software Development,99.7
+2020-03-06,US,Software Development,100.8
+2020-03-20,US,Software Development,99.3
+2020-04-03,US,Software Development,84.8
+2020-04-17,US,Software Development,76.2
+2020-05-01,US,Software Development,70.3
+2020-05-15,US,Software Development,66.1
+2020-05-29,US,Software Development,64.8
+2020-06-12,US,Software Development,65.2
+2020-06-26,US,Software Development,65.6
+2020-07-10,US,Software Development,66.4
+2020-07-24,US,Software Development,68.4
+2020-08-07,US,Software Development,69.6
+2020-08-21,US,Software Development,70.2
+2020-09-04,US,Software Development,71.5
+2020-09-18,US,Software Development,73.3
+2020-10-02,US,Software Development,75.2
+2020-10-16,US,Software Development,77.6
+2020-10-30,US,Software Development,80.3
+2020-11-13,US,Software Development,82.2
+2020-11-27,US,Software Development,86.9
+2020-12-11,US,Software Development,89.6
+2020-12-25,US,Software Development,90.8
+2021-01-08,US,Software Development,90.8
+2021-01-22,US,Software Development,95.1
+2021-02-05,US,Software Development,99.2
+2021-02-19,US,Software Development,104.4
+2021-03-05,US,Software Development,108.7
+2021-03-19,US,Software Development,113.2
+2021-04-02,US,Software Development,117.1
+2021-04-16,US,Software Development,119.5
+2021-04-30,US,Software Development,125.3
+2021-05-14,US,Software Development,131.6
+2021-05-28,US,Software Development,133.3
+2021-06-11,US,Software Development,136.7
+2021-06-25,US,Software Development,139.1
+2021-07-09,US,Software Development,143.8
+2021-07-23,US,Software Development,147.8
+2021-08-06,US,Software Development,152.2
+2021-08-20,US,Software Development,158.5
+2021-09-03,US,Software Development,169.9
+2021-09-17,US,Software Development,173.7
+2021-10-01,US,Software Development,178.9
+2021-10-15,US,Software Development,186.4
+2021-10-29,US,Software Development,192.3
+2021-11-12,US,Software Development,199.7
+2021-11-26,US,Software Development,209.1
+2021-12-10,US,Software Development,212.9
+2021-12-24,US,Software Development,215.5
+2022-01-07,US,Software Development,210.0
+2022-01-21,US,Software Development,219.3
+2022-02-04,US,Software Development,226.8
+2022-02-18,US,Software Development,229.3
+2022-03-04,US,Software Development,232.8
+2022-03-18,US,Software Development,227.8
+2022-04-01,US,Software Development,225.6
+2022-04-15,US,Software Development,223.2
+2022-04-29,US,Software Development,223.8
+2022-05-13,US,Software Development,228.2
+2022-05-27,US,Software Development,226.6
+2022-06-10,US,Software Development,218.5
+2022-06-24,US,Software Development,216.4
+2022-07-08,US,Software Development,207.0
+2022-07-22,US,Software Development,198.4
+2022-08-05,US,Software Development,192.9
+2022-08-19,US,Software Development,185.3
+2022-09-02,US,Software Development,179.8
+2022-09-16,US,Software Development,173.6
+2022-09-30,US,Software Development,168.4
+2022-10-14,US,Software Development,161.0
+2022-10-28,US,Software Development,155.4
+2022-11-11,US,Software Development,148.2
+2022-11-25,US,Software Development,143.2
+2022-12-09,US,Software Development,137.5
+2022-12-23,US,Software Development,132.2
+2023-01-06,US,Software Development,128.2
+2023-01-20,US,Software Development,126.1
+2023-02-03,US,Software Development,120.3
+2023-02-17,US,Software Development,113.1
+2023-03-03,US,Software Development,105.0
+2023-03-17,US,Software Development,102.1
+2023-03-31,US,Software Development,99.6
+2023-04-14,US,Software Development,98.2
+2023-04-28,US,Software Development,99.0
+2023-05-12,US,Software Development,98.7
+2023-05-26,US,Software Development,96.1
+2023-06-09,US,Software Development,90.3
+2023-06-23,US,Software Development,84.1
+2023-07-07,US,Software Development,82.3
+2023-07-21,US,Software Development,85.4
+2023-08-04,US,Software Development,80.4
+2023-08-18,US,Software Development,79.1
+2023-09-01,US,Software Development,78.6
+2023-09-15,US,Software Development,77.9
+2023-09-29,US,Software Development,75.2
+2023-10-13,US,Software Development,75.3
+2023-10-27,US,Software Development,74.6
+2023-11-10,US,Software Development,73.1
+2023-11-24,US,Software Development,72.7
+2023-12-08,US,Software Development,72.5
+2023-12-22,US,Software Development,72.5
+2024-01-05,US,Software Development,72.3
+2024-01-19,US,Software Development,71.8
+2024-02-02,US,Software Development,71.2
+2024-02-16,US,Software Development,71.1
+2024-03-01,US,Software Development,70.8
+2024-03-15,US,Software Development,70.7
+2024-03-29,US,Software Development,70.8
+2024-04-12,US,Software Development,70.6
+2024-04-26,US,Software Development,69.6
+2024-05-10,US,Software Development,69.0
+2024-05-24,US,Software Development,68.8
+2024-06-07,US,Software Development,70.2
+2024-06-21,US,Software Development,69.5
+2024-07-05,US,Software Development,70.2
+2024-07-19,US,Software Development,70.3
+2024-08-02,US,Software Development,69.7
+2024-08-16,US,Software Development,68.2
+2024-08-30,US,Software Development,68.1
+2024-09-13,US,Software Development,69.3
+2024-09-27,US,Software Development,69.7
+2024-10-11,US,Software Development,69.0
+2024-10-25,US,Software Development,68.3
+2024-11-08,US,Software Development,67.9
+2024-11-22,US,Software Development,66.5
+2024-12-06,US,Software Development,67.6
+2024-12-20,US,Software Development,67.3
+2025-01-03,US,Software Development,67.5
+2025-01-17,US,Software Development,68.0
+2025-01-31,US,Software Development,66.9
+2025-02-14,US,Software Development,65.1
+2025-02-28,US,Software Development,62.8
+2025-03-14,US,Software Development,61.7
+2025-03-28,US,Software Development,62.6
+2025-04-11,US,Software Development,64.1
+2025-04-25,US,Software Development,63.6
+2025-05-09,US,Software Development,62.8
+2025-05-23,US,Software Development,62.4
+2025-06-06,US,Software Development,65.1
+2025-06-20,US,Software Development,65.6
+2025-07-04,US,Software Development,64.8
+2025-07-18,US,Software Development,65.7
+2025-08-01,US,Software Development,66.2
+2025-08-15,US,Software Development,66.0
+2025-08-29,US,Software Development,65.7
+2025-09-12,US,Software Development,65.5
+2025-09-26,US,Software Development,64.2
+2025-10-10,US,Software Development,64.3
+2025-10-24,US,Software Development,65.3
+2025-11-07,US,Software Development,66.0
+2025-11-21,US,Software Development,66.3
+2025-12-05,US,Software Development,66.5
+2025-12-19,US,Software Development,67.2
+2026-01-02,US,Software Development,67.2
+2026-01-16,US,Software Development,68.2
+2026-01-30,US,Software Development,69.3
+2026-02-13,US,Software Development,70.3
+2026-02-27,US,Software Development,71.0
+2026-03-13,US,Software Development,71.5
+2026-03-27,US,Software Development,73.1
+2026-04-10,US,Software Development,72.6
+2026-04-24,US,Software Development,74.1
+2026-05-08,US,Software Development,75.0
+2026-05-22,US,Software Development,74.7
+2026-06-05,US,Software Development,73.8
+2026-06-19,US,Software Development,73.0
+2026-07-03,US,Software Development,74.1
+2026-07-17,US,Software Development,76.0
+2026-07-31,US,Software Development,75.8
+2026-08-14,US,Software Development,74.7
+2026-08-28,US,Software Development,74.9
+2026-09-11,US,Software Development,77.0
+2026-09-25,US,Software Development,78.4
+2026-10-09,US,Software Development,78.5
+2026-10-23,US,Software Development,81.2
+2026-11-06,US,Software Development,81.7
+2026-11-20,US,Software Development,81.8
+2026-12-04,US,Software Development,82.0
