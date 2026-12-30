@@ -1,5 +1,7 @@
 # Deployment
 
+Live application: https://skillmap-ai-czu4.onrender.com (Render, free plan)
+
 ## Render
 
 `render.yaml` holds the configuration: Python web service, free plan, Singapore region, health check at `/_stcore/health`.
@@ -20,4 +22,12 @@ The free plan stops the service after a period without visitors. The next visit 
 
 ## After deploying
 
-Open every page, load the sample resume and the sample job description, upload `data/sample/synthetic_job_listings.csv`, and check that charts appear.
+Run the **Live check** workflow under the repository's Actions tab, or run it locally:
+
+```bash
+pip install playwright pymupdf && playwright install chromium
+python scripts/check_live.py https://skillmap-ai-czu4.onrender.com
+```
+
+It opens the public site in Chromium and checks the homepage, a PDF resume upload, the dashboard, skill gap, job description, roadmap, demand, comparison, salaries and a CSV upload.
+All ten checks passed on 30 December 2026. Wait until Render has finished deploying, because a new version ends open sessions.

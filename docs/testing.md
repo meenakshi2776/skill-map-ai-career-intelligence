@@ -18,3 +18,5 @@ ruff check .
 | `test_app.py` | Every page with no skills, with skills, with uploaded data and with a single listing; uploads, buttons and saved progress |
 
 `test_app.py` runs the real pages through Streamlit's testing framework. The pages were also walked through in Chromium at desktop and phone widths to check charts and layout, which automated tests do not judge.
+
+GitHub Actions runs the tests on every push to `main`. The separate **Live check** workflow tests the deployed site, as described in [deployment.md](deployment.md).

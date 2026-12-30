@@ -2,7 +2,9 @@
 
 **Understand the Job Market. Identify Skill Gaps. Build Your Career.**
 
-<!-- live-url -->
+**Live application: [skillmap-ai-czu4.onrender.com](https://skillmap-ai-czu4.onrender.com)**
+
+It runs on a free server that sleeps when unused, so the first visit can take a minute or more.
 
 ![Skill map with the skills from a sample resume](docs/screenshots/overview.png)
 
@@ -178,7 +180,7 @@ Uploads stay in memory for the session. The app does not save them or send them 
 
 ## Deployment
 
-See [docs/deployment.md](docs/deployment.md).
+Deployed on Render at https://skillmap-ai-czu4.onrender.com. Setup steps: [docs/deployment.md](docs/deployment.md).
 
 ## Author
 
