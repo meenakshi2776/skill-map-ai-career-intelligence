@@ -4,7 +4,7 @@ import streamlit as st
 
 from src import data_loader, visualizations as viz
 from src.job_analyser import ALL, experience_distribution, filter_jobs, options
-from src.skill_demand import demand_by_group, emerging_skills, monthly_trend, skill_combinations, skill_demand
+from src.skill_demand import demand_by_group, emerging_skills, skill_demand
 from src.utils import CORE_ROLES, EXPERIENCE_LEVELS, NOT_STATED, PROFESSIONAL, categories, expand_skills
 from views import common
 
@@ -71,7 +71,7 @@ if not ranking.empty:
     left, right = st.columns([3, 2], gap="large")
     with left:
         st.header("Skills requested together", anchor=False)
-        pairs = skill_combinations(selected, minimum=max(3, min(20, len(selected) // 40)))
+        pairs = common.skill_pairs(selected, (role, country, location, experience, employment), max(3, min(20, len(selected) // 40)))
         if pairs.empty:
             st.info("There are too few postings here to find reliable pairs.")
         else:
@@ -115,7 +115,7 @@ dated = jobs.dropna(subset=["posted"])
 if len(dated) >= 500:
     st.subheader("Month by month in the dated postings", anchor=False)
     picks = st.multiselect("Skills to plot", common.skill_options(), default=["Java", "JavaScript", "Python"], max_selections=4)
-    trend = monthly_trend(jobs, picks)
+    trend = common.skill_trend(jobs, picks)
     if picks and len(trend):
         common.chart(viz.trend_lines(trend, "month", "share", "skill", percent=True), "monthly")
         common.note(f"Months with at least 80 postings, from {len(dated):,} dated postings. Dice postings carry no exact date and are left out. "

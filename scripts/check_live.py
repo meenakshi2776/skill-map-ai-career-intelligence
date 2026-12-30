@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import sys
+import time
 from pathlib import Path
 
 import pymupdf
@@ -31,9 +32,7 @@ def go(page: Page, name: str, heading: str) -> None:
 
 def charts(page: Page, minimum: int) -> None:
     expect(page.locator(".js-plotly-plot .main-svg").first).to_be_visible(timeout=60_000)
-    page.wait_for_timeout(4000)
-    count = page.locator(".js-plotly-plot").count()
-    assert count >= minimum, f"expected {minimum} charts, found {count}"
+    expect(page.locator(".js-plotly-plot").nth(minimum - 1)).to_be_visible(timeout=60_000)
 
 
 def home(page: Page) -> None:
@@ -113,10 +112,11 @@ def main() -> int:
         page = browser.new_page(viewport={"width": 1360, "height": 1000})
         page.goto(args.url, timeout=SLOW)
         for number, (name, check) in enumerate(CHECKS, start=1):
+            started = time.monotonic()
             try:
                 check(page)
                 assert page.locator("[data-testid=stException]").count() == 0, "the page shows an exception"
-                print(f"::notice title=Live check::PASS {name}")
+                print(f"::notice title=Live check::PASS {name} ({time.monotonic() - started:.0f} s)")
             except (AssertionError, Exception) as error:  # noqa: B014 - report every check instead of stopping at the first
                 failures += 1
                 print(f"::error title=Live check::FAIL {name}: {str(error).splitlines()[0]}")

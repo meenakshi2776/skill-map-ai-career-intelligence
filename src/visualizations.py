@@ -79,11 +79,12 @@ def heatmap(matrix: pd.DataFrame) -> go.Figure:
         xgap=2, ygap=2, showscale=False,
         hovertemplate="<b>%{y}</b><br>%{x}: %{z:.1%} of postings<extra></extra>",
     ))
-    for row, name in enumerate(matrix.index):
-        for column, group in enumerate(matrix.columns):
-            v = values[row, column]
-            figure.add_annotation(x=group, y=name, text=f"{v:.0%}", showarrow=False,
-                                  font={"size": 12, "color": "#FFFFFF" if v > 0.6 * ceiling else INK})
+    # Setting all annotations at once is many times faster than add_annotation in a loop.
+    figure.layout.annotations = [
+        {"x": group, "y": name, "text": f"{values[row, column]:.0%}", "showarrow": False,
+         "font": {"size": 12, "color": "#FFFFFF" if values[row, column] > 0.6 * ceiling else INK}}
+        for row, name in enumerate(matrix.index) for column, group in enumerate(matrix.columns)
+    ]
     wide = len(matrix.columns) > 5
     figure.update_yaxes(autorange="reversed", showgrid=False, ticksuffix=" ")
     figure.update_xaxes(side="top", showgrid=False, tickangle=-35 if wide else 0)
@@ -122,9 +123,10 @@ def salary_ranges(table: pd.DataFrame, label: str, currency: str) -> go.Figure:
     figure.add_scatter(x=data["median"] / scale, y=names, mode="markers",
                        marker={"color": DATA, "size": 12, "line": {"color": "#FFFFFF", "width": 2}},
                        customdata=hover, hovertemplate="%{customdata}<extra></extra>")
-    for name, high, median in zip(names, data["p75"], data["median"]):
-        figure.add_annotation(x=high / scale, y=name, text=format_money(median, currency), showarrow=False, xanchor="left",
-                              xshift=8, font={"size": 13, "color": INK})
+    figure.layout.annotations = [
+        {"x": high / scale, "y": name, "text": format_money(median, currency), "showarrow": False, "xanchor": "left", "xshift": 8,
+         "font": {"size": 13, "color": INK}} for name, high, median in zip(names, data["p75"], data["median"])
+    ]
     figure.update_xaxes(title=title, range=[0, float(data["p75"].max()) / scale * 1.16])
     figure.update_yaxes(showgrid=False)
     return _layout(figure, max(150, 34 * len(data) + 60))
@@ -145,6 +147,8 @@ def place_labels(table: pd.DataFrame, order: list[str], reserved=(), on_dot=(), 
     Coordinates are in pixels at the reference map width. Hovering still names every dot.
     """
     dots = {r.skill: (r.x, r.y, r.size / 2) for r in table.itertuples()}
+    xs, ys, radii = (np.array(column) for column in zip(*dots.values()))
+    names = np.array(list(dots))
     boxes, placed = list(reserved), {}
     for name in order:
         x, y, r = dots[name]
@@ -157,9 +161,8 @@ def place_labels(table: pd.DataFrame, order: list[str], reserved=(), on_dot=(), 
             if box[0] < 0 or box[2] > width:
                 continue
             hits_label = any(box[0] < b[2] and b[0] < box[2] and box[1] < b[3] and b[1] < box[3] for b in boxes)
-            hits_dot = any(
-                other != name and np.hypot(max(box[0] - ox, 0, ox - box[2]), max(box[1] - oy, 0, oy - box[3])) < 0.8 * radius
-                for other, (ox, oy, radius) in dots.items())
+            gap = np.hypot(np.maximum(np.maximum(box[0] - xs, xs - box[2]), 0), np.maximum(np.maximum(box[1] - ys, ys - box[3]), 0))
+            hits_dot = bool(((gap < 0.8 * radii) & (names != name)).any())
             if not hits_label and (not hits_dot or (cx, cy) == (x, y)):
                 boxes.append(box)
                 placed[name] = (cx, cy)
@@ -175,7 +178,7 @@ def skill_map(table: pd.DataFrame, have=(), target=()) -> go.Figure:
     have, target = set(have), set(target)
     figure = go.Figure()
     width, height = float(table.attrs["width"]), float(table.attrs["height"])
-    reserved = []
+    reserved, annotations = [], []
     for region, members in table.groupby("region_name"):
         points = members[["x", "y"]].to_numpy()
         for radius, colour in ((34, "#F2F6F9"), (22, LAND)):
@@ -184,7 +187,7 @@ def skill_map(table: pd.DataFrame, have=(), target=()) -> go.Figure:
                                line={"color": "#C5D6DF", "width": 1, "shape": "spline", "smoothing": 0.7})
         cx, cy = (points[:, 0].min() + points[:, 0].max()) / 2, points[:, 1].max() + 42
         reserved.append((cx - 4.4 * len(region), cy - 11, cx + 4.4 * len(region), cy + 11))
-        figure.add_annotation(x=cx, y=cy, text=f"<b>{region}</b>", showarrow=False, font={"size": 16, "color": "#2C4A5E"})
+        annotations.append({"x": cx, "y": cy, "text": f"<b>{region}</b>", "showarrow": False, "font": {"size": 16, "color": "#2C4A5E"}})
     outline = {"color": "#FFFFFF", "width": 1}
     groups = (
         (table[~table["skill"].isin(have | target)], "Skill in demand", {"color": "#6FA9CB", "line": outline}),
@@ -206,7 +209,9 @@ def skill_map(table: pd.DataFrame, have=(), target=()) -> go.Figure:
     order = sorted(ranked, key=lambda s: 0 if s in have else 1 if s in target else 2)
     for name, (x, y) in place_labels(table, order, reserved, on_dot=set(ranked[:45]) - have, width=width).items():
         mine = name in have or name in target or (x, y) == centres[name]
-        figure.add_annotation(x=x, y=y, text=name, showarrow=False, borderpad=0, font={"size": 12, "color": INK if mine else MUTED})
+        annotations.append({"x": x, "y": y, "text": name, "showarrow": False, "borderpad": 0,
+                            "font": {"size": 12, "color": INK if mine else MUTED}})
+    figure.layout.annotations = annotations
     figure.update_xaxes(visible=False, range=[0, width])
     figure.update_yaxes(visible=False, range=[-6, height + 6])
     return _layout(figure, int(height) + 40, showlegend=bool(have or target), margin={"l": 0, "r": 0, "t": 4, "b": 36},

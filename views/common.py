@@ -9,7 +9,8 @@ import streamlit as st
 
 from src import data_loader
 from src.career_recommender import CareerRecommender
-from src.job_analyser import ALL
+from src.job_analyser import ALL, filter_jobs
+from src.skill_demand import monthly_trend, skill_combinations
 from src.skill_gap import RoleProfile, analyse_gap, build_role_profile
 from src.utils import EXPERIENCE_LEVELS, PLANNING_ROLES, SMALL_SAMPLE, categories, load_catalogue
 
@@ -91,6 +92,24 @@ def target_profile() -> RoleProfile:
 
 def target_gap(profile: RoleProfile):
     return analyse_gap(profile, st.session_state["skills"], data_loader.load_onet())
+
+
+@st.cache_data(show_spinner=False, max_entries=64)
+def _bundled_pairs(filters: tuple, minimum: int) -> pd.DataFrame:
+    return skill_combinations(filter_jobs(data_loader.load_bundled_jobs(), *filters), minimum=minimum)
+
+
+def skill_pairs(selected: pd.DataFrame, filters: tuple, minimum: int) -> pd.DataFrame:
+    return _bundled_pairs(filters, minimum) if uses_bundled_only() else skill_combinations(selected, minimum=minimum)
+
+
+@st.cache_data(show_spinner=False, max_entries=32)
+def _bundled_trend(skills: tuple) -> pd.DataFrame:
+    return monthly_trend(data_loader.load_bundled_jobs(), list(skills))
+
+
+def skill_trend(jobs: pd.DataFrame, skills: list[str]) -> pd.DataFrame:
+    return _bundled_trend(tuple(skills)) if uses_bundled_only() else monthly_trend(jobs, skills)
 
 
 # --- Inputs ---------------------------------------------------------------------------------------
