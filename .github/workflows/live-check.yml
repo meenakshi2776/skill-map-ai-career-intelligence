@@ -3,6 +3,10 @@ name: Live check
 # Opens the deployed app in Chromium and walks through every page. Run it by hand after a deployment.
 on:
   workflow_dispatch:
+    inputs:
+      url:
+        description: Address to check. For Streamlit Community Cloud, add /~/+/ to the app address.
+        default: https://skillmap-ai-czu4.onrender.com
 
 permissions:
   contents: read
@@ -18,7 +22,9 @@ jobs:
           python-version: "3.13"
       - run: pip install playwright pymupdf==2.3
       - run: playwright install --with-deps chromium
-      - run: python scripts/check_live.py https://skillmap-ai-czu4.onrender.com --screenshots live
+      - run: python scripts/check_live.py "$APP_URL" --screenshots live
+        env:
+          APP_URL: ${{ inputs.url }}
       - uses: actions/upload-artifact@v5
         if: always()
         with:
