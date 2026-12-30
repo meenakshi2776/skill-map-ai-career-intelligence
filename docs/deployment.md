@@ -1,6 +1,9 @@
 # Deployment
 
-Live application: https://skillmap-ai-czu4.onrender.com (Render, free plan)
+- Main: https://skill-map-ai-career-intelligence.streamlit.app/ (Streamlit Community Cloud)
+- Backup: https://skillmap-ai-czu4.onrender.com (Render, free plan)
+
+Both redeploy on each push to `main`.
 
 ## Render
 
@@ -30,4 +33,6 @@ python scripts/check_live.py https://skillmap-ai-czu4.onrender.com
 ```
 
 It opens the public site in Chromium and checks the homepage, a PDF resume upload, the dashboard, skill gap, job description, roadmap, demand, comparison, salaries and a CSV upload.
-All ten checks passed on 30 December 2026. Wait until Render has finished deploying, because a new version ends open sessions.
+Streamlit Community Cloud shows apps inside a frame, so check `https://skill-map-ai-career-intelligence.streamlit.app/~/+/`, which opens the app directly.
+
+All ten checks passed on both sites on 30 December 2026. Wait until a deployment has finished before checking, because a new version ends open sessions.
